@@ -27,7 +27,7 @@ LCD Backcolor  | <img width="40" alt="image" src="https://github.com/ludwich66/Q
 FirmwareNrs ° | v2.* |   |   | v3.* |   |   |   |   |    |    |  |v4.* |
 Hardware | 1.00 |   |   | 1.00 |   |   |   |   |    |    |  |1.00|
 Diffs |  |   |   | Sound ++ |   |   |   |   |    |    |  | |
-Case |<img width="50" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/041794f2-4eb5-4797-a996-63dce7b8086f">|<img width="50" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/000d365e-dcb8-4128-b03f-823dfa4e1999">|   |<img width="50" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/207db9d9-5172-459f-ba49-37b32d762f2f">|   |   |   |   |    |    |  |<img width="50" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/770efd56-47f0-4d62-b917-71396c20fbbf">
+Case | <img width="50" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/041794f2-4eb5-4797-a996-63dce7b8086f"> | <img width="50" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/000d365e-dcb8-4128-b03f-823dfa4e1999"> |   | <img width="50" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/207db9d9-5172-459f-ba49-37b32d762f2f"> |   |   |   |   |    |    |  | <img width="50" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/770efd56-47f0-4d62-b917-71396c20fbbf">
 
 ° presumably
 
