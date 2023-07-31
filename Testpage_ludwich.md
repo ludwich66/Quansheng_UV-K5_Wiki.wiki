@@ -1,4 +1,8 @@
-Looks good! ODT simple copy & paste
+Copys & Fakes
+
+***
+
+Motorola-X8-Walkie-talkies
 
 <img width="469" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/e375b5a8-d810-4c9f-8ea5-4575c0b8ab67">
 
@@ -6,19 +10,26 @@ https://shopee.co.id/Motorola-X8-Walkie-talkies-10W-High-Power-5500mAh-200-Chann
 
 
 ***
+BERLIN-BL-558-i
+
 <img width="350" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/65d71208-746e-43ce-b3e7-c91ccde00d70">
 
 https://shopee.co.id/BERLIN-BL-558-i.106102461.18791247936?sp_atk=901804ef-1d19-40a2-9843-f173411b1998&xptdk=901804ef-1d19-40a2-9843-f173411b1998
 
 https://www.youtube.com/watch?v=oRwAdhf1XZU
 ***
+WEIERWEI-UV-5R-i
+
 <img width="388" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/588892e2-e61a-4e31-8511-275844612801">
 
+https://shopee.co.id/WEIERWEI-UV-5R-i.106102461.18789152972?sp_atk=ed3d01ae-17c2-49ea-adb3-c172a1a83aac&xptdk=ed3d01ae-17c2-49ea-adb3-c172a1a83aac
+
 ***
+SUNSHINE HT TSSD QUANSHENG UV-5R PLUS | HANDY TALKY | WALKY TALKY |
+
 <img width="353" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/acc05f90-8249-41b5-83b8-aaf3b522da75">
 
 
-https://shopee.co.id/WEIERWEI-UV-5R-i.106102461.18789152972?sp_atk=ed3d01ae-17c2-49ea-adb3-c172a1a83aac&xptdk=ed3d01ae-17c2-49ea-adb3-c172a1a83aac
 
 ***
 
