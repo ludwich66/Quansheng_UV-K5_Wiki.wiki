@@ -488,9 +488,9 @@ RX Receive |  Empfangen
 TX Transmit  |  Senden
 VFO |  
 VOX |  
-  |  
-  |  
-  |  
+TO|  TimeOut
+CO|  CarrierOff
+SE|  ScanEnd
 
 
 
