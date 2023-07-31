@@ -475,22 +475,22 @@ E:XX gibt die Anzahl der Fehler der kopierten Daten an. Wenn der Kopiervorgang a
 
 **Abkürzungen:** |  
 -- | --
-CTCSS |  
-DCS |  
-DTMF |  
+CTCSS |  Continuous Tone Coded Squelch System / Continuous Tone Coded Subaudio Squelch
+DCS | Digital Coded Squelch
+DTMF | Dual Tone Multifrequency
 MR Memory  | Speicherplatz 
-NOAA |  
+NOAA |  National Oceanic and Atmospheric Administration Weather
 Output Power  | Sendeleistung (1W=L LOW / 3W=M MID / 5W=H HIGH)
-PTT |  
-PTT-ID |  
-RDY |  
+PTT | Push-to-Talk
+PTT-ID | Push-to-Talk-ID
+RDY | Ready
 RX Receive |  Empfangen 
 TX Transmit  |  Senden
-VFO |  
-VOX |  
-TO|  TimeOut
-CO|  CarrierOff
-SE|  ScanEnd
+VFO | Variable Frequency Oscillator
+VOX | Voice Operated Exchange / Sendung erfolgt Lautstärkegesteuert (Babyfon-Freisprech-Funktion)
+TO | TimeOut
+CO | CarrierOff
+SE | ScanEnd
 
 
 
