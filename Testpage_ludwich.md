@@ -11,3 +11,9 @@ https://shopee.co.id/Motorola-X8-Walkie-talkies-10W-High-Power-5500mAh-200-Chann
 https://shopee.co.id/BERLIN-BL-558-i.106102461.18791247936?sp_atk=901804ef-1d19-40a2-9843-f173411b1998&xptdk=901804ef-1d19-40a2-9843-f173411b1998
 
 ***
+<img width="388" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/588892e2-e61a-4e31-8511-275844612801">
+
+https://shopee.co.id/WEIERWEI-UV-5R-i.106102461.18789152972?sp_atk=ed3d01ae-17c2-49ea-adb3-c172a1a83aac&xptdk=ed3d01ae-17c2-49ea-adb3-c172a1a83aac
+
+***
+
