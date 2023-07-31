@@ -26,6 +26,6 @@
 * [Accesories](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Accesories)
 # [Software](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Software)
 *  [Configuration-and-Update](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Configuration-and-Update)
-*  [Official Firmware](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Firmware-official)
 *  [Official Configtool (Portable Radio CPS)](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Official_Config-Tool)
+*  [Official Firmware](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Firmware-official)
 *  [Modded Firmwares](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Modded-Firmwares)
