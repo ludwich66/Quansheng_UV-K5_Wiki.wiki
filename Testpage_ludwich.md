@@ -14,6 +14,10 @@ https://www.youtube.com/watch?v=oRwAdhf1XZU
 ***
 <img width="388" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/588892e2-e61a-4e31-8511-275844612801">
 
+***
+<img width="353" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/acc05f90-8249-41b5-83b8-aaf3b522da75">
+
+
 https://shopee.co.id/WEIERWEI-UV-5R-i.106102461.18789152972?sp_atk=ed3d01ae-17c2-49ea-adb3-c172a1a83aac&xptdk=ed3d01ae-17c2-49ea-adb3-c172a1a83aac
 
 ***
