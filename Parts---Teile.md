@@ -15,6 +15,7 @@ AN26.0 |   | 26Mhz Quartz |   |   |   |   | https://github.com/amnemonic/Qu
 AO8814 |   | Mosfet |   |   |   | Alpha & Omega Semiconductor, Ltd. | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/AO8814_AlphaOmegaSemiconductors.pdf |   |   |  
 BK1080 |   | FM Receiver IC V2.7 | BK1080 Beken | 2x4 |   | Beken | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/BK1080_Datasheet_V2.7.pdf |   |   |  
 BK1080 |   | FM Receiver IC V2.1 | BK1080 Beken | 2x4 |   | Beken | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/BK1080_Datasheet_V2.1.pdf |   |   |  
+BK4819 |   | Analog two Way Radio IC | BK1080 Beken | QFN 4x4 32 Pin |   | Beken | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/BK4819_Datasheet_V1.0.pdf |   |   |  
 BL24C64 |   | EEPROM | Two-wire Serial EEPROM | 2x4 | JEDEC SOIC | Shanghai Belling Corp., Ltd | https://github.com/ludwich66/Quansheng_UV-K5_Firmware/blob/main/hardware/BL24C64_Datasheet.pdf | 64K 8192*8 |   |  
 C4 | CDEFK | LDO TLV700 | TLV70031DSER | 5 | SC-70, SOT | TI | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/C4_TLV700_TI_Datasheet.pdf | 1,8 V |   |  
 DP32G030 |   | Microcontroler |   |   |   | Action Dynamic Tech.(HK) Trading Co. |   |   |   |  
