@@ -8,7 +8,7 @@ Label | Typ | Web
 <img width="260" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Firmware/assets/12202733/2ac0fd52-da16-4d49-8288-1c4e214cac26">  | handy-todo-radio-multibanda-2023<br>UV-5K |  https://todoradio.cl/producto/handy-todo-radio-multibanda-2023/
 <img width="260" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Firmware/assets/12202733/0c8d070d-3076-4da8-82e5-bc9d6853a3fd">  | UV-K5,<br>  UV-K5(8)  | https://www.alafone.com
 <img width="260" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/48a75ca6-310f-4ac3-87c5-40c72357c526">  | LSENG K5<br>UV-K5  | 
-<img width="260" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Firmware/assets/12202733/b03e00f7-21aa-40eb-9837-6e6ef41cd3d8">  | K5  | 
+<img width="260" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Firmware/assets/12202733/b03e00f7-21aa-40eb-9837-6e6ef41cd3d8">  | Wurui K5<br>UV-K5  | 
 <img width="260" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/c3f098ed-3405-4717-8049-de5bd1a8273f">  | UV-K9  | https://handytron.com/es/emisoras/walkies-vhf-uhf/uv-k9-handytron-walkie-vhf-uhf-5-watts-am-airband-receiver-scrambler-200-ch
 <img width="260" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/1e97d783-bee6-4cdf-9636-92e6d900760f">  | SCOM FC9 Pro<br>UV-K6 = UV-K5(8)    | 07/2023 Indonesian 399000 rupiah
 <img width="260" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/ef0c39b8-f44a-4548-92bb-2b43d93bb817">| HT Berlin BL-558<br>UV-K5    | 07/2023 Berlin Audio Teknologi Indonesia, Jakarta
