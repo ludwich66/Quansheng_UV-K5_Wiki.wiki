@@ -20,6 +20,7 @@ BERLIN-BL-558-i
 https://shopee.co.id/BERLIN-BL-558-i.106102461.18791247936?sp_atk=901804ef-1d19-40a2-9843-f173411b1998&xptdk=901804ef-1d19-40a2-9843-f173411b1998
 
 https://www.youtube.com/watch?v=oRwAdhf1XZU
+https://www.youtube.com/watch?v=Pmtfy3Dx9GE
 ***
 WEIERWEI-UV-5R-i
 
