@@ -45,4 +45,5 @@ https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Hardware_Mods
 
 <img width="260" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/72efd7b1-4b1b-4dbf-b356-44b30ea3ac93">
 <img width="260" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/a2275598-9a10-4b51-ad8f-58012de7763f">
+<img width="260" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/f42a5356-1a0f-44f7-8579-3000cae77b8c">
 
