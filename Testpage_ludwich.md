@@ -14,6 +14,7 @@ https://shopee.co.id/Motorola-X8-Walkie-talkies-10W-High-Power-5500mAh-200-Chann
 BERLIN-BL-558-i
 
 <img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/65d71208-746e-43ce-b3e7-c91ccde00d70">
+<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/fcfc3772-c2d1-4f52-b7ed-bb50ffa52d80">
 
 https://shopee.co.id/BERLIN-BL-558-i.106102461.18791247936?sp_atk=901804ef-1d19-40a2-9843-f173411b1998&xptdk=901804ef-1d19-40a2-9843-f173411b1998
 
