@@ -42,3 +42,6 @@ BERLIN Modelnumber Unknown, different speaker cabinet, amber screen<br>
 
 ++ Minimal differences in speaker line (2 capacitors)<br>
 https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Hardware_Mods
+
+<img width="260" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/72efd7b1-4b1b-4dbf-b356-44b30ea3ac93">
+
