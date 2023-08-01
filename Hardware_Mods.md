@@ -7,6 +7,7 @@
 1. violet ⇅ 1nF (Part 526)<br>
 2. red ⇅ 1µF (Part 528)
 
+[YouTube Quansheng UV K5 Poprawa audio Audio Fix](https://www.youtube.com/watch?v=DYbe7PVnCsc&t=5s)
 
 ***
 
