@@ -12,7 +12,7 @@ Label | Typ | Web
 <img width="260" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/c3f098ed-3405-4717-8049-de5bd1a8273f">  | UV-K9  | https://handytron.com/es/emisoras/walkies-vhf-uhf/uv-k9-handytron-walkie-vhf-uhf-5-watts-am-airband-receiver-scrambler-200-ch
 <img width="260" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/d6e36234-6e6b-4879-b451-02af24497d4f">  | SCOM FC9 Pro<br>UV-K6 = UV-K5(8)    | 07/2023 Indonesian 399000 rupiah
 <img width="260" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/ef0c39b8-f44a-4548-92bb-2b43d93bb817">| HT Berlin BL-558<br>UV-K5    | 07/2023 Berlin Audio Teknologi Indonesia, Jakarta
-
+<img width="260" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/212114ef-950a-4c6f-a0a5-023469d14a13">| Retevis RA79 Multi-Band Receiving Air Band Amateur Radio<br>UV-5K  | 08/2023 https://www.youtube.com/watch?v=bWAvj3Whovg
 
 
 
