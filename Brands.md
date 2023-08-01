@@ -19,7 +19,7 @@ Label | Typ | Web
 
 
 
-Registered models | UV-K5 | UV-K5(2) | UV-K5(6) | UV-K5(8) | UV-K5(9) | UV-K5(11) | UV-K5(22) | UV-K5(66) | UV-K5(88) | UV-K5(99) | UV-5R | UV-5R PLUS |  UV-82
+Registered models | UV-<br>K5 | UV-K5(2) | UV-K5(6) | UV-K5(8) | UV-K5(9) | UV-K5(11) | UV-K5(22) | UV-K5(66) | UV-K5(88) | UV-K5(99) | UV-5R | UV-<br>5R PLUS |  UV-82
 -- |-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --  |  --  | --  |
 Name | UV-K5  |   |   | UV-K6 |   |   |   |   |   |     | |||
 Akku BPK5 (mAh) |1600 11,52Wh|   |   |1600 11,52Wh|   |   |   |   |     | ||2200 15,84Wh|
