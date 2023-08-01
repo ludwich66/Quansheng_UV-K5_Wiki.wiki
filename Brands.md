@@ -14,6 +14,9 @@ Label | Typ | Web
 <img width="260" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/ef0c39b8-f44a-4548-92bb-2b43d93bb817">| HT Berlin BL-558<br>UV-K5    | 07/2023 Berlin Audio Teknologi Indonesia, Jakarta
 <img width="260" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/212114ef-950a-4c6f-a0a5-023469d14a13">| Retevis RA79,<br>UV-5K  | 08/2023 https://www.youtube.com/watch?v=bWAvj3Whovg
 
+****[Specials ;-)](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Testpage_ludwich)
+
+
 
 
 Registered models | UV-K5 | UV-K5(2) | UV-K5(6) | UV-K5(8) | UV-K5(9) | UV-K5(11) | UV-K5(22) | UV-K5(66) | UV-K5(88) | UV-K5(99) | UV-5R | UV-5R PLUS |  UV-82
