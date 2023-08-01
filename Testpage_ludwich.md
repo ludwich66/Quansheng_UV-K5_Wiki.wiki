@@ -5,6 +5,7 @@ Copys & Fakes
 Motorola-X8-Walkie-talkies
 
 <img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/e375b5a8-d810-4c9f-8ea5-4575c0b8ab67">
+<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/2996e3a7-7380-4dc3-af3f-60c96419d5c1">
 
 https://shopee.co.id/Motorola-X8-Walkie-talkies-10W-High-Power-5500mAh-200-Channel-136-430-MhZ-Two-Way-Radio-i.994766862.20591221747?sp_atk=c0a47e2a-dd8f-47b1-8e17-af95ed43d2cf&xptdk=c0a47e2a-dd8f-47b1-8e17-af95ed43d2cf
 
