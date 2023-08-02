@@ -170,7 +170,7 @@ Benutzerhandbuch | 1
 
 Symbol | Description
 -- | --
-![image](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/edac12b1-eac3-4c60-aca0-52b34f48511a)  | Je kleiner die Anzahl der Gitter, desto schwächer das Signal.
+![image](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/edac12b1-eac3-4c60-aca0-52b34f48511a)  | Je kleiner die Anzahl der Balken, desto schwächer das Signal.
 HML | Anzeige des aktuellen Übertragungsausgangs. Der aktuelle Übertragungsausgang ist hoch (H), mittel (M) oder niedrig (L).
 CT DCS | CT erscheint, wenn der aktuelle Code ein CTCSS-Code ist. DCS erscheint, wenn der aktuelle Code ein DCS-Code ist.
 ![image](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/639f246e-9d2d-416a-87b5-449ba556f751) | Voice prompt is on.
