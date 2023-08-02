@@ -33,6 +33,7 @@ SUNSHINE HT TSSD QUANSHENG UV-5R PLUS | HANDY TALKY | WALKY TALKY |
 
 <img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/acc05f90-8249-41b5-83b8-aaf3b522da75">
 
+<img width="157" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/9ba28482-95fb-494b-ab84-f5f367158980">
 
 
 ***
