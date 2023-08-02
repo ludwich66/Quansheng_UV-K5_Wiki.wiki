@@ -175,7 +175,7 @@ HML | Anzeige des aktuellen Übertragungsausgangs. Der aktuelle Übertragungsaus
 CT DCS | CT erscheint, wenn der aktuelle Code ein CTCSS-Code ist. DCS erscheint, wenn der aktuelle Code ein DCS-Code ist.
 ![image](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/639f246e-9d2d-416a-87b5-449ba556f751) | Voice prompt is on.
 N | The radio work in narrow band mode.
-VOX | VOX Function. When the sound pressure reaches the set value, the transmission is started. This function can be set through the menu.Wenn der Schalldruck den eingestellten Wert erreicht, wird die Übertragung gestartet. Diese Funktion kann im Menü eingestellt werden.
+VOX | VOX Function. Wenn der Schalldruck den eingestellten Wert erreicht, wird die Übertragung gestartet. Diese Funktion kann im Menü eingestellt werden.
 ![image](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/43efc859-b2e0-408b-964b-6bf019b58b71)| Es bedeutet, dass die Übertragungsfrequenz der Empfangsfrequenz plus einer Frequenzabweichung entspricht. – Es bedeutet, dass die Übertragungsfrequenz der Empfangsfrequenz minus einer Frequenzabweichung entspricht.
 DTMF | Die Decodierung des DTMF-Signals ist aktiviert.
 DW | Die Frequenz-Dual-Watch ist aktiviert. Es können die beiden Frequenzbänder, die auf dem Display angezeigt werden, überwacht werden.
