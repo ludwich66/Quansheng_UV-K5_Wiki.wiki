@@ -119,7 +119,7 @@ Dieses Radio verfügt über eine hervorragende Konstruktion und die neueste fort
 * Sprachansage
 * Erinnerungsschalter
 * Multi-Anzeige von Kanalnummer/Kanalfrequenz/Kanalname
-* Ausgangsleistung in drei Stufen wählbar, L (Low) 1W, M (Medium) 3W, H (High) 5W
+* Ausgangsleistung in drei Stufen wählbar, L (Low) 1W, M (Medium) 3W oder H (High) 5W
 * Multi-Band-Senden & 50∽600 MHz Empfangen
 * Empfangs-/Übertragungscode getrennt einstellbar
 * Hochleistungsakku mit langer Standby-Zeit
