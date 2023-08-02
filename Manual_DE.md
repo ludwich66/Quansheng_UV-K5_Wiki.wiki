@@ -213,7 +213,7 @@ FM UKW Radio | Ein- oder Ausschalten des FM-Radio-Modus.
 Scan Ein / Aus | Erlaubt dem Benutzer die Scanfunktion ein- oder auszuschalten.
 VOX Ein / Aus | Erlaubt dem Benutzer die VOX-Funktion ein- oder auszuschalten.
 1750 Hz Übertragung | Schaltet eine kontinuierliche 1750-Hz Ton-Übertragung ein.
-Jack-Licht | Schaltet die Taschenlampe ein oder aus.
+Jack-Light | Schaltet die Taschenlampe ein oder aus.
 
 ## Tastaturtasten
 * Menü / Bestätigungstaste: MENÜ
