@@ -119,10 +119,10 @@ Dieses Radio verfügt über eine hervorragende Konstruktion und die neueste fort
 * Sprachansage
 * Erinnerungsschalter
 * Multi-Anzeige von Kanalnummer/Kanalfrequenz/Kanalname
-* H (High), M (Medium), L (Low) Ausgangsleistung wählbar
+* Ausgangsleistung in drei Stufen wählbar, H (High), M (Medium), L (Low) 
 * Multi-Band-Senden & 50∽600 MHz Empfangen
 * Empfangs-/Übertragungscode getrennt einstellbar
-* Hochleistungsakku/Lange Standby-Zeit
+* Hochleistungsakku mit langer Standby-Zeit
 * Schnelles Kopieren eines Kanals
 * 10 Notfall-Wetterkanäle
 * Passwortschutz beim Einschalten
