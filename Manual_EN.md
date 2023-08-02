@@ -1,5 +1,16 @@
-# Menu Explanations
+# Using the Menu
 The radio includes a menu system that uses a short term to describe a function that can be somewhat unclear to users, especially users for whom this is their first radio. This explanation of the menu items should help all users understand each menu item.
+## Entering the Menu
+The large key labeled M on the radio serves to enter the menu of the radio. A short press will open the menu to the first item. A long press will open the menu to the last item accessed in the menu.
+## Exiting the Menu
+The large key labeled EXIT on the radio serves to exit the menu of the radio. A short press will exit the menu. A long press registers as a short press and exits the menu.
+## Selecting a Menu Item
+Once in the main menu, the menu items will be displayed on the left-hand side of the screen. The currently selected menu item will be highlighted. The currently selected value for that menu item will be shown on the right. Also, at the bottom of the left-hand side is shown the number of the menu item, ranging from 01 to 51. To find the menu item to access, the up and down arrow keys may be used, or the menu item number may be entered on the keypad. For instance, to access the VOX settings, the down arrow can be pressed 14 times, or the number 15 can be entered on the keypad.
+## Accessing a Menu Item
+Once the desired menu item is highlighted, pressing the menu key will enter into that menu item. This is shown by a small black arrowhead at the top left of the right-hand panel.
+## Adjusting a Menu Item
+Once the menu item is selected, pressing the up and down arrow keys will adjust the setting for that menu item. To confirm the selection, press the Menu key. To cancel the selection, press the exit key. To cancel the selection and return to the top of the menu, long press the exit key.
+# Menu Explanations
 * **01 SQL** – Squelch Level – 0-9 – Squelch is a feature of a radio that cuts the speaker when there is no transmission. It usually uses the presence of a carrier signal to detect a transmission and turn the speaker back on. In some cases, it can use an audio frequency as well. The squelch level determines how strong the detected carrier signal has to be before turning the speaker back on and ranges from 0 (off) to 9 (very strong) with the default being 4.
 * **02 STEP** – Step Frequency – 2.5K/5K/6.25K/10K/12.5K/25K – Step frequency is the step from one frequency to the next when the up or down key is pressed in frequency mode. If you are at 300MHz and the step is 25K (Khz), then pressing the UP key once will give you a frequency of 300.025MHz. Smaller STEP sizes allow for finer control but require more key presses to make large changes in frequency. The default is 12.5Khz.
 * **03 TXP** – Output Power – LOW/MID/HIGH – This is the Transmit Power of the radio. While the actual values vary depending on the frequency, the basic values are Low - 1.25W, Medium - 2.5W, High – 5W. The default value is H.
