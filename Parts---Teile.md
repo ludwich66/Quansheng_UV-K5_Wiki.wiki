@@ -33,7 +33,7 @@ Q533 | C | LDO 3v3 | AQ533 | 3 | [SOT89](https://en.wikipedia.org/wiki/Small-out
 R24 |   | Small | 2SC3356 |   | SOT-23 |   | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/R24_2SC4226_Datasheet.PDF |   |   |  
 R24 |   | Big | 2SC4226 |   | SOT-323 |   | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/R24_2SC4226_Datasheet.PDF |   |   |  
 SS14 |   | Schottkydiode | SS14 | 2 | DO-214AC |   |   | 40V | 1A |  
-FG12864390-FKFW |   | LCD | FG12864390-FKFW | 12 | Modul |   |   | 132x64 px |   |  
+FG12864390-FKFW |   | LCD | FG12864390-FKFW | 12 | Modul |   |   | Hardware 132x65 px | The Firmware uses only 128x64 px  |  
 ST7565P |   | Sitronix ST7565 | 65 x 132 Dot Matrix LCD Controller/Driver |   |   | Sitronix | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/ST7565P_Datasheet_V2.3.pdf |   |   |  
 ST7565R |   | Sitronix ST7566 | 65 x 132 Dot Matrix LCD Controller/Driver |   |   | Sitronix | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/ST7565R_Datasheet_V1.7.pdf |   |   |  
 TY |   | Zenerdiode 20V | BZX84J-C20 TY | 2 |   | NXP |   |   |   |  
