@@ -16,7 +16,7 @@ BERLIN-BL-558-i
 <img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/65d71208-746e-43ce-b3e7-c91ccde00d70">
 <img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/fcfc3772-c2d1-4f52-b7ed-bb50ffa52d80">
 <img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/10637809-2ef8-4e44-ba9c-a6c425903129">
-<img width="194" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/d97bc5d9-1239-4bc7-90dc-a54c7e78a81c">
+<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/750a637b-08a3-46a2-b287-8b6ca1a582ad">
 
 https://shopee.co.id/BERLIN-BL-558-i.106102461.18791247936?sp_atk=901804ef-1d19-40a2-9843-f173411b1998&xptdk=901804ef-1d19-40a2-9843-f173411b1998
 
