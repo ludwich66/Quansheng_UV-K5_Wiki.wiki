@@ -30,7 +30,7 @@ Deep-Discharge-Protection: 5,3V Cutoff
 ***
 @Matt<br>
 Mod: Usage of bigger UV-5R-Plus Battery on UV-K5(others) (normal BPK5 1600 mAh Battery)<br>
-ToDo: Cut middle "Nose" to fit in Standart Socket.
+ToDo: Cut middle "Nose" to fit in Standart Socket.<br>
 <img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/9616380a-d341-4d4b-a9be-46a516ffc9a3">
 
 Bigger Battery on UV-K5<br>
