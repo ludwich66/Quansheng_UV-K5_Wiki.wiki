@@ -5,6 +5,7 @@
 
 
 
+
 Manufacturer | Chiptyp | Class VCP | Windows | W10/11 | Mac | Linux | Android
 -- | -- | -- | -- | -- | -- | -- | --
 www.wch-ic.com | CH340/CH341 | USB to UART |   |   |   |   |  
