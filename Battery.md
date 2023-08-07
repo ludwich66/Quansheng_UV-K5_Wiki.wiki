@@ -19,3 +19,16 @@ Deep-Discharge-Protection: 5,3V Cutoff
 ![Akku_Discharge-Curve](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/assets/12202733/872c3f03-8eda-488f-af33-71b078159b89)
 
 (Chart from MARCOS)
+
+
+
+
+
+***
+@Matt<br>
+Usage of bigger UV5R-Plus Battery on UV-K5 (normal BPK5 1600 mAh Battery)<br>
+<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/9616380a-d341-4d4b-a9be-46a516ffc9a3">
+
+
+Bigger Battery on UV-K5<br>
+<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/fc77e4de-d0d7-493c-8436-211a0c605a47">
