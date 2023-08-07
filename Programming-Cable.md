@@ -9,7 +9,7 @@ Manufacturer | Chiptyp | Class VCP | Windows | W10/11 | Mac | Linux | Android
 -- | -- | -- | -- | -- | -- | -- | --
 www.wch-ic.com | CH340/CH341 | USB to UART |   |   |   |   |  
 www.silabs.com | CP210x | USB to UART Bridge |   |   |   |   |  
-ftdichip.com/drivers/vcp-drivers/ |   | Virtual COM port (VCP) |   |   |   |   |  
+ftdichip.com/drivers/vcp-drivers/ | FT232x  | Virtual COM port (VCP) |   |   |   |   |  
 www.prolific.com.tw/US/ | PL2303 | Virtual COM port (VCP) |   |   |   |   |  
 
 Please leave information about operating system / driver / UV-K5 family problems.
