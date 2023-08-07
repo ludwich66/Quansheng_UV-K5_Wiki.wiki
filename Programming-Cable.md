@@ -2,8 +2,11 @@
 ## To program the radio, you need a Kennwood cable with an integrated USB-SERIAL converter.
 
 <img width="756" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Firmware/assets/12202733/44988faa-4011-4bc2-8140-051f5d1906a7">
+<br>
+<br>
+<br>
 
-
+**Please leave information about operating system / driver / UV-K5 family problems.**
 
 
 Manufacturer | Chiptyp | Class VCP | Windows | W10/11 | Mac | Linux | Android
