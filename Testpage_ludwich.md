@@ -46,4 +46,4 @@ SUNSHINE HT TSSD QUANSHENG UV-5R PLUS | HANDY TALKY | WALKY TALKY |
 ***
 Comoflage UV-K5
 
-<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/dc28c0d1-5f7c-42cb-88a9-89b482a84c05">
+<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/e265723c-10f6-4558-b85c-2f50279eccec">
