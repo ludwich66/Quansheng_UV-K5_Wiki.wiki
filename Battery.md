@@ -1,4 +1,7 @@
-BPK5 Battery nominal 7,2V / 1600mAh / 11,52 Wh<br>
+# Two Models of Battery
+* BPK5 Battery nominal 7,2V / 1600mAh / 11,52 Wh <br>
+* BPK5 Battery nominal 7,2V / 2200mAh / 15,84 Wh (Standart on UV-5R Plus, only with Modification on other Models usable)
+
 <img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/20c74b2d-8bb1-4722-a5f6-0fd1aec3181a"><br>
 Battery real 7,2V / 1400mAh (see Teardown) 
 
@@ -26,10 +29,9 @@ Deep-Discharge-Protection: 5,3V Cutoff
 
 ***
 @Matt<br>
-Usage of bigger UV5R-Plus Battery on UV-K5 (normal BPK5 1600 mAh Battery)<br>
+Mod: Usage of bigger UV-5R-Plus Battery on UV-K5(others) (normal BPK5 1600 mAh Battery)<br>
 ToDo: Cut middle "Nose" to fit in Standart Socket.
 <img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/9616380a-d341-4d4b-a9be-46a516ffc9a3">
-
 
 Bigger Battery on UV-K5<br>
 <img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/fc77e4de-d0d7-493c-8436-211a0c605a47">
