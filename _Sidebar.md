@@ -13,7 +13,7 @@
 * [PCB_Backside](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/PCB_Backside)
 * [Antenna](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Antenna)
 * [Battery](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Battery)
-* [Schematic_Kicad_sym](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Schematic_Kicad_sym)
+* [KiCad Symbol for UV-K5 Family](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Schematic_Kicad_sym)
 * [Schematic's from Gabi](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Schematics)
 * [Schematic_RX](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Schematic_RX)
 * [Schematic_TX](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Schematic_TX)
