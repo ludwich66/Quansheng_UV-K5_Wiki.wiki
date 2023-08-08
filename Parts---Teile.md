@@ -44,7 +44,7 @@ WA |   | Zenerdiode 1,0V |   | 2 |   | NXP |   | 1,0V |   |  
 WD |   | Zenerdiode 8,2V | BZT52C8V2 | 2 |   | NXP |   | 8,2V |   |  
 WL |   | Zenerdiode 1,2V | PZU12*A/DG | 2 |   | NXP |   | 1,2V |   |  
 XS5822 |   | Charge IC | 2-4 Cell Bat Charger | 2 x 4 + 1 | E SOP8 | ShenZen ChipSourceTek | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/XS5822_Datasheet_V1.0.pdf |   |   |  
-  |   | Speaker   |   |   |   |   | https://www.youtube.com/watch?v=RkBp0VZXWgU  | Dia 36mm | 16Ω/1W  |  
+  |   | Speaker   |   |   |   |AEC   | https://www.youtube.com/watch?v=RkBp0VZXWgU  | Dia 36mm | 16Ω/1W  |  
   | 001 |   |   |   |   |   |   |   |   |  
   | 002 |   |   |   |   |   |   |   |   |  
   | 003 |   |   |   |   |   |   |   |   |  
