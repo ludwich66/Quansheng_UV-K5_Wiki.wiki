@@ -7,6 +7,10 @@
 1. violet ⇅ 1nF (Part 526)<br>
 2. red ⇅ 1µF (Part 528)
 
+Original Speaker AEC 16Ω / 1W / dia 36mm<br>
+<img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/4031ce96-7302-4f5e-b03c-41d835e79f2a">
+
+
 [YouTube Quansheng UV K5 Poprawa audio Audio Fix](https://www.youtube.com/watch?v=DYbe7PVnCsc&t=5s)
 
 ***
