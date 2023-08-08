@@ -14,3 +14,6 @@ https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/xs582
 
 **ln4898**
 https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/ln4898.kicad_sym
+
+**bl24c64**
+https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/bl24c64.kicad_sym
