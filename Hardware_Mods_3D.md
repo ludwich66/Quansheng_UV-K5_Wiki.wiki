@@ -15,6 +15,8 @@ https://www.tinkercad.com/things/iq14o6kCUAR
 Box für Batterie 18650 für Radiosender<br>
 UV-K5 Case for 2 x 18650 Battery's<br>
 
+[YouTube Video from UA9081SWL](https://www.youtube.com/shorts/KJcZEA4ZSW8)
+
 @Роман UA9081SWL / UV-K5 Case for 2 x 18650 Battery's / 2023-08-09
 
 https://www.thingiverse.com/thing:6162203
