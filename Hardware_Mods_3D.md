@@ -19,4 +19,4 @@ UV-K5 Case for 2 x 18650 Battery's<br>
 
 https://www.thingiverse.com/thing:6162203
 
-<img width="198" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/e463bb36-819e-468f-a3b5-5308ae144384">
+[<img width="198" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/e463bb36-819e-468f-a3b5-5308ae144384">](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/3D/Batterycase_2x18650_for_Quansheng_uv-k5_6162203.zip)
