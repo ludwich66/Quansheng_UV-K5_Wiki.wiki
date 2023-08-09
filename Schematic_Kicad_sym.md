@@ -1,5 +1,10 @@
 # KiCad Symbol for UV-K5 Family
 
+**All-in-One UV-K5**
+https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/UV-K5.kicad_sym
+
+***
+
 **bk1080vb**
 https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/bk1080vb.kicad_sym
 
