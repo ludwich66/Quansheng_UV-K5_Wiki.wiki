@@ -8,8 +8,7 @@ I try to name sources as possible, but often I can't assign who was diligent. Co
 
 ## [Links to many people working on the UV-K5](https://github.com/ludwich66/Quansheng_UV-K5_Wiki)
 
-## News & History
-[📝 UV-K5 Wiki-News]
+## [📝 UV-K5 Wiki-News]
 
 * [2023-08-09 Added 3D STL Files for Accucase, Knob](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Hardware_Mods_3D)
 * [2023-08-08 Create page with special KiCad_sym components](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Schematic_Kicad_sym)
