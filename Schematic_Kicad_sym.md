@@ -31,7 +31,7 @@ https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/xs582
 **ln4898**
 https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/ln4898.kicad_sym
 
-<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/6747d6e7-e7cd-4d87-bcc3-8d5a26c9b55f">
+<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/ad316bb3-9c5a-4818-b4ac-a46262e9c7f9">
 
 ***
 
