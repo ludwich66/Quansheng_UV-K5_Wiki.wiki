@@ -10,5 +10,6 @@ I try to name sources as possible, but often I can't assign who was diligent. Co
 
 ## News & History
 * [2023-08-08 Create page with special KiCad_sym components](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Schematic_Kicad_sym)
+* [2023-08-07 Opend discussion about USB2UART Connectors](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/discussions/11)
 * [2023-07-30 Rod, welcome on board! I appreciate your support with the English manual.](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Manual_EN)
 * [2023-07-30 NEW Group for Discussions opened](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/discussions)
