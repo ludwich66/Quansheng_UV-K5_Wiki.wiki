@@ -24,7 +24,7 @@ https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/dp32g
 **xs5822**
 https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/xs5822.kicad_sym
 
-<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/785c3327-cf41-4d5a-a92c-827891c5068a">
+<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/057fafb5-a0af-43bc-ab9b-cebc20bc4f8d">
 
 ***
 
