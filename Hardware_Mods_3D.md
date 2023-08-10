@@ -13,8 +13,6 @@ https://www.tinkercad.com/things/iq14o6kCUAR
 ***
 @Oli 
 
-https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/3D/uvk5-knob-low-profile.stl
-
 [<img width="229" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/f57f008f-3122-45f1-828d-a9430cebdc0f">](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/3D/uvk5-knob-low-profile.stl)
 
 ***
