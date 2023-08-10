@@ -21,6 +21,7 @@
 * [Schematic_Charger KiCad](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Schematic_Charger)
 * [Schematic_Akku](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Schematic_Akku)
 * [Programming-Cable](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Programming-Cable)
+* [Charging-Cable](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Charging%E2%80%90Cable)
 * [Parts](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Parts---Teile)
 * [Measurements](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Measurements)
 * [Hardware_Mods](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Hardware_Mods)
