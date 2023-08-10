@@ -11,6 +11,11 @@ https://www.tinkercad.com/things/iq14o6kCUAR
 
 [<img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/127ba4b6-01b3-4466-928e-bee9d127dd18">](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/3D/Quansheng%20UV-K5%20volume%20karusell.stl)
 ***
+@Oli 
+<img width="229" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/f57f008f-3122-45f1-828d-a9430cebdc0f">
+
+***
+
 Бокс под АКБ 18650 для радиостанций Quansheng uv-k5<br>
 Box für Batterie 18650 für Radiosender<br>
 UV-K5 Case for 2 x 18650 Battery's<br>
