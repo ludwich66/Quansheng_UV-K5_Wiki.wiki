@@ -11,13 +11,12 @@ https://www.tinkercad.com/things/iq14o6kCUAR
 
 [<img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/127ba4b6-01b3-4466-928e-bee9d127dd18">](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/3D/Quansheng%20UV-K5%20volume%20karusell.stl)
 ***
-@Oli 
+@Oli / SWF / 2023-08-10
 
-https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/3D/uvk5-knob-low-profile.stl
+https://www.thingiverse.com/thing:6163862
 
 [<img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/f57f008f-3122-45f1-828d-a9430cebdc0f">](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/3D/uvk5-knob-low-profile.stl)
 <img width="180" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/9d248f8b-be83-4770-b4d4-2ef6a7222596">
-
 
 ***
 
