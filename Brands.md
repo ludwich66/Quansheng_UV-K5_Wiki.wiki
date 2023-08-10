@@ -44,6 +44,7 @@ BERLIN Modelnumber Unknown, different speaker cabinet, amber screen<br>
 https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Hardware_Mods
 
 <img width="260" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/72efd7b1-4b1b-4dbf-b356-44b30ea3ac93">
-<img width="260" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/a2275598-9a10-4b51-ad8f-58012de7763f">
+<img width="260" alt="UV-K5(8)" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/a2275598-9a10-4b51-ad8f-58012de7763f">
 <img width="260" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/f42a5356-1a0f-44f7-8579-3000cae77b8c">
+<img width="260" alt="Standart UV-K5" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/d5ba7c57-512e-4d3c-8045-2eaf6ac96759">
 
