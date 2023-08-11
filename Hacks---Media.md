@@ -15,3 +15,29 @@ https://mikhail-yudin.ru/notes/quansheng-uv-k5-opyt-raboty/
 
 [pu2clr - About BEKEN Chip](https://github.com/pu2clr/BK108X)
 
+**German Channel Funkwelle
+
+[YT "Funkwelle" Arthur Konze, Quansheng UV-K5 📱 Unboxing & Lieferumfang](https://www.youtube.com/watch?v=-urJQhxyLyo&list=PLWAeqPvx0ZI1O6u7HYKfBdQeMn5mCw62j&index=1)
+
+[YT "Funkwelle" Arthur Konze, Quansheng UV-K5 📱 Bedienung und Funktionen](https://www.youtube.com/watch?v=CEXuKqcql2k&list=PLWAeqPvx0ZI1O6u7HYKfBdQeMn5mCw62j&index=2)
+
+[YT "Funkwelle" Arthur Konze, Quansheng UV-K5 📱 Programmierung](https://www.youtube.com/watch?v=WaKqxcOT8cg&list=PLWAeqPvx0ZI1O6u7HYKfBdQeMn5mCw62j&index=3)
+
+[YT "Funkwelle" Arthur Konze, Quansheng UV-K5 📱 Sinnvolles Zubehör](https://www.youtube.com/watch?v=aCcqxfNklS0&list=PLWAeqPvx0ZI1O6u7HYKfBdQeMn5mCw62j&index=4)
+
+[YT "Funkwelle" Arthur Konze, Quansheng UV-K5 📱 AirCopy, MARS Mod. & andere Tipps](https://www.youtube.com/watch?v=NBWqhi_vn7g&list=PLWAeqPvx0ZI1O6u7HYKfBdQeMn5mCw62j&index=5)
+
+[YT "Funkwelle" Arthur Konze, Quansheng UV-K5 📱 Firmware Update](https://www.youtube.com/watch?v=p2wfP3_id4I&list=PLWAeqPvx0ZI1O6u7HYKfBdQeMn5mCw62j&index=6)
+
+[YT "Funkwelle" Arthur Konze, Quansheng UV-K5 📱 Modding & eigene Firmware](https://www.youtube.com/watch?v=JTWhbUbat_4&list=PLWAeqPvx0ZI1O6u7HYKfBdQeMn5mCw62j&index=7
+
+[YT "Funkwelle" Arthur Konze, Quansheng UV-K5 📱 Programmierung mit CHIRP](https://www.youtube.com/watch?v=QAG_2e1UTSw&list=PLWAeqPvx0ZI1O6u7HYKfBdQeMn5mCw62j&index=8)
+
+[YT "Funkwelle" Arthur Konze, Squelch Shoot-Out 🤠 Rauschsperre bei Handfunkgeräten im Test](https://www.youtube.com/watch?v=aMjnSp8__QI&list=PLWAeqPvx0ZI1O6u7HYKfBdQeMn5mCw62j&index=9)
+
+
+
+
+
+
+
