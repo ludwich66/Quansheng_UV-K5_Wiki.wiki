@@ -15,7 +15,7 @@ https://mikhail-yudin.ru/notes/quansheng-uv-k5-opyt-raboty/
 
 [pu2clr - About BEKEN Chip](https://github.com/pu2clr/BK108X)
 
-**German Channel Funkwelle
+**German Channel Funkwelle**
 
 [YT "Funkwelle" Arthur Konze, Quansheng UV-K5 📱 Unboxing & Lieferumfang](https://www.youtube.com/watch?v=-urJQhxyLyo&list=PLWAeqPvx0ZI1O6u7HYKfBdQeMn5mCw62j&index=1)
 
