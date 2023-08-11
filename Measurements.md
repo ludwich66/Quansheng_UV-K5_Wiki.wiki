@@ -32,6 +32,30 @@ Creator: FofografAle<br>
 <img width="800" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/d61ccc5a-e1e8-4835-b7ff-44926680f1e0">
 
 
+***
+[DL2ART - Funkwelle, Squelch Shoot-Out 🤠 Rauschsperre bei Handfunkgeräten im Test 2023-08-11](https://www.youtube.com/watch?v=aMjnSp8__QI)
+
+Testparameter TinySa Ultra@ <br>
+Modulation 700 Hz Tone <br>
+Frequency deviation 2.5 Khz <br>
+Carrier 145 Mhz <br>
+
+**Table 5**<br>
+SL |dBm|Setting
+-- | -- | --
+S4-S5 | -119 dBm | SQL 9
+  |   | SQL 8
+  |   | SQL 7
+  |   | SQL 6
+  |   | SQL 5
+  |   | SQL 4
+  |   | SQL 3
+  |   | SQL 2
+S3 | -129 dBm | SQL 1
+  | Open | SQL 0
+
+
+
 
 
 
