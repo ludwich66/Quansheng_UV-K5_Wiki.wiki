@@ -6,11 +6,15 @@
 "Description"<br>
 Creator: FofografAle<br>
 <img width="800" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/0e7e06f6-2261-421f-abb2-bb32150bc94c">
-<br>
+
+***
+
 **Chart2**<br>
 "The main transmission frequency with the effective transmission power is shown in the left column. The adjacent columns show the harmonics with their transmission power. In the case of unmatched ranges, more power is generated on the image frequencies than on the main transmission frequency!! These frequencies are useless."<br>
 <img width="800" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/180ff043-5449-4912-ad4e-56aee508bc0b">
-<br>
+
+***
+
 **Chart3**<br>
 "Description"<br>
 <img width="885" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/d7e1fdd9-f481-43ea-b8a6-6b4964360af9">
