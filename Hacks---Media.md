@@ -29,7 +29,7 @@ https://mikhail-yudin.ru/notes/quansheng-uv-k5-opyt-raboty/
 
 [YT "Funkwelle" Arthur Konze, Quansheng UV-K5 📱 Firmware Update](https://www.youtube.com/watch?v=p2wfP3_id4I&list=PLWAeqPvx0ZI1O6u7HYKfBdQeMn5mCw62j&index=6)
 
-[YT "Funkwelle" Arthur Konze, Quansheng UV-K5 📱 Modding & eigene Firmware](https://www.youtube.com/watch?v=JTWhbUbat_4&list=PLWAeqPvx0ZI1O6u7HYKfBdQeMn5mCw62j&index=7
+[YT "Funkwelle" Arthur Konze, Quansheng UV-K5 📱 Modding & eigene Firmware](https://www.youtube.com/watch?v=JTWhbUbat_4&list=PLWAeqPvx0ZI1O6u7HYKfBdQeMn5mCw62j&index=7)
 
 [YT "Funkwelle" Arthur Konze, Quansheng UV-K5 📱 Programmierung mit CHIRP](https://www.youtube.com/watch?v=QAG_2e1UTSw&list=PLWAeqPvx0ZI1O6u7HYKfBdQeMn5mCw62j&index=8)
 
