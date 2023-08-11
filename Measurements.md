@@ -41,18 +41,22 @@ Frequency deviation 2.5 Khz <br>
 Carrier 145 Mhz <br>
 
 **Table 5**<br>
-SL |dBm|Setting
+S-Level | dBm | Setting
 -- | -- | --
-S4-S5 | -119 dBm | SQL 9
-  |   | SQL 8
-  |   | SQL 7
-  |   | SQL 6
-  |   | SQL 5
-  |   | SQL 4
-  |   | SQL 3
-  |   | SQL 2
+S5 | -117 dBm | 
+S   | -118 dBm | 
+S   | -119 dBm | SQL 9
+S   | -120 dBm | SQL 
+S   | -121 dBm | SQL 
+S   | -122 dBm | SQL 
+S4 | -123 dBm  | SQL 
+S  | -124 dBm  | SQL 
+S  | -125 dBm  | SQL 
+S  | -126 dBm  | SQL 
+S  | -127 dBm   | SQL 
+S  | - 128 dBm  | SQL 
 S3 | -129 dBm | SQL 1
-  | Open | SQL 0
+S   | Open | SQL 0
 
 
 
