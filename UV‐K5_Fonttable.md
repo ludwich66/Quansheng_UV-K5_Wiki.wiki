@@ -15,6 +15,8 @@ Example Page with first 128 Symbols
 <img width="312" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/8a419c93-1f07-454a-8eea-30fc7bbad7e1">
 
 
+{"33":[0,0,0,12,12,12,12,12,12,0,12,12,0,0,0,0]
+
 
 
 **Exported data with some test symbols for the UV-K5.
