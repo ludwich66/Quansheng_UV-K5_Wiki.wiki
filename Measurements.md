@@ -60,8 +60,8 @@ S   | Open | SQL 0
 
 
 ***
-
-BK4819 PA Gain Tuning is fixed, it corresponds to dBm values.
+**Table 6**<br>
+BK4819 PA Gain is fixed, it corresponds to dBm values.
 
 Power(dBm) |  |   | <-  |  PA Gain1 | ->  |   |   |  
 -- | -- | -- | -- | -- | -- | -- | -- | --
