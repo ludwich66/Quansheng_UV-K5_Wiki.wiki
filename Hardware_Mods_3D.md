@@ -33,6 +33,7 @@ https://www.thingiverse.com/thing:6162203
 [<img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/e463bb36-819e-468f-a3b5-5308ae144384">](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/3D/Batterycase_2x18650_for_Quansheng_uv-k5_6162203.zip)
 
 <img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/addc3482-f332-4a88-8580-3037e152562b">
-<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/ed647326-02e2-4cb4-9f51-3942f1794a1c">
-<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/ec44761a-e1ac-4508-9ea9-63f86a393f42">
-<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/8aa5caac-e479-45a1-acea-259df2a985dc">
+<img width="220" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/ed647326-02e2-4cb4-9f51-3942f1794a1c">
+<br>
+<img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/ec44761a-e1ac-4508-9ea9-63f86a393f42">
+<img width="220" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/8aa5caac-e479-45a1-acea-259df2a985dc">
