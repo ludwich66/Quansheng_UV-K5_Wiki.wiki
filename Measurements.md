@@ -40,7 +40,7 @@ Modulation 700 Hz Tone <br>
 Frequency deviation 2.5 Khz <br>
 Carrier 145 Mhz <br>
 
-## **Table 5**<br>
+## **Table 5 A**<br>
 S-Level | dBm | Setting
 -- | -- | --
 S5 | -117 dBm | 
@@ -58,8 +58,10 @@ S  | - 128 dBm  | SQL
 S3 | -129 dBm | SQL 1
 S   | Open | SQL 0
 
-
+## **Table 5 B**<br>
 @Andrej / 2023-08-12<br>
+
+VHF (<280MHz) and UHF(>280MHz)
 Supplementary measurement for the squelsh levels
 
 UHF Squelch Open RSSI Thresholds: | UHF Squelch Close RSSI Thresholds: | VHF Squelch Open RSSI Thresholds: | VHF Squelch Close RSSI Thresholds:
