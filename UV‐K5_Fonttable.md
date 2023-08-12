@@ -20,15 +20,11 @@ Example Page with first 128 Symbols
 Description:
 
 33 = Ascii Place
-[Column, ..]
+[Columnpos+Bitmap, ..]
 I = "73":[0,0,0,60,60,24,24,24,24,24,60,60,0,0,0,0]<br>
-60 = Reverse 0011 1100 0000 0000
-
-24 = Reverse 0001 1000 0000 0000
-
+60 = Reverse 0011 1100 0000 0000<br>
+24 = Reverse 0001 1000 0000 0000<br>
 <img width="150" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/65d62330-b004-4660-83fe-0b28089c1bc3">
-
-
 
 
 **Exported data with some test symbols for the UV-K5.
