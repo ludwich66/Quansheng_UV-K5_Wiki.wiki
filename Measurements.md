@@ -61,7 +61,7 @@ S   | Open | SQL 0
 ## **Table 5 B**<br>
 @Andrej / 2023-08-12<br>
 
-VHF (<280MHz) and UHF(>280MHz)
+VHF (<280MHz) and UHF(>280MHz) in dBm
 Supplementary measurement for the squelsh levels
 
 UHF Squelch Open RSSI Thresholds: | UHF Squelch Close RSSI Thresholds: | VHF Squelch Open RSSI Thresholds: | VHF Squelch Close RSSI Thresholds:
