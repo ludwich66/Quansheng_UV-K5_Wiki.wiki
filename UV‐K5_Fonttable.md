@@ -4,6 +4,8 @@ Under Construction
 Is the data that useful?
 Which characters / symbols should I still "build"
 
+Toolpage: https://www.pentacom.jp/pentacom/bitfontmaker2/editfont.php?id=338
+
 <img width="800" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/e0b4d96d-acc5-4321-ac74-39c291434fe4">
 
 <img width="414" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/69b77748-84f2-49cc-bf72-290371f129ab">
