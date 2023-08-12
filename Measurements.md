@@ -59,6 +59,24 @@ S3 | -129 dBm | SQL 1
 S   | Open | SQL 0
 
 
+@Andrej / 2023-08-12<br>
+Supplementary measurement for the squelsh levels
+
+UHF Squelch Open RSSI Thresholds: | UHF Squelch Close RSSI Thresholds: | VHF Squelch Open RSSI Thresholds: | VHF Squelch Close RSSI Thresholds:
+-- | -- | -- | --
+SQL 0: -155.0 | SQL 0: -157.5 | SQL 0: -135.0 | SQL 0: -140.0
+SQL 1: -122.5 | SQL 1: -125.0 | SQL 1: -108.0 | SQL 1: -110.0
+SQL 2: -118.5 | SQL 2: -120.0 | SQL 2: -106.5 | SQL 2: -108.5
+SQL 3: -117.0 | SQL 3: -118.5 | SQL 3: -105.0 | SQL 3: -107.0
+SQL 4: -115.5 | SQL 4: -117.0 | SQL 4: -104.5 | SQL 4: -106.0
+SQL 5: -114.0 | SQL 5: -115.5 | SQL 5: -103.0 | SQL 5: -105.0
+SQL 6: -112.5 | SQL 6: -114.0 | SQL 6: -101.5 | SQL 6: -103.5
+SQL 7: -111.0 | SQL 7: -112.5 | SQL 7: -100.5 | SQL 7: -102.5
+SQL 8: -110.0 | SQL 8: -111.0 | SQL 8: -99.5 | SQL 8: -101.0
+SQL 9: -109.0 | SQL 9: -110.0 | SQL 9: -98.5 | SQL 9: -100.0
+
+
+
 ***
 ## **Table 6**<br>
 BK4819 PA Gain is fixed, it corresponds to dBm values.
