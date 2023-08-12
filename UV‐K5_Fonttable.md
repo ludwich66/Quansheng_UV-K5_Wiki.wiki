@@ -4,9 +4,17 @@ Under Construction
 Is the data that useful?
 Which characters / symbols should I still "build"
 
+***
+
+[Download UV-K5 TTF-FONT v0.1](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/Software/UVK5Font.ttf)<br>
+<img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/41b530a6-c2c0-466b-b7e3-dd6daff54001">
+
+***
+
 Toolpage: https://www.pentacom.jp/pentacom/bitfontmaker2/editfont.php?id=338
 
-[Download UV-K5 TTF-FONT v0.1](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/Software/UVK5Font.ttf)
+
+
 
 Example Page with first 128 Symbols
 
@@ -19,8 +27,8 @@ Example Page with first 128 Symbols
 
 Description:
 
-33 = Ascii Place
-[Columnpos+Bitmap, ..]
+33 = Ascii Place, Higher Numbers = ??
+[Columnpos+Bitmap, ..]<br>
 I = "73":[0,0,0,60,60,24,24,24,24,24,60,60,0,0,0,0]<br>
 60 = Reverse 0011 1100 0000 0000<br>
 24 = Reverse 0001 1000 0000 0000<br>
