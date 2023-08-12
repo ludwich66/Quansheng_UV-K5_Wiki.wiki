@@ -31,7 +31,7 @@ Description:
 ANSI 161<br>
 LOW BAT "161":[0,0,0,0,65528,37448,37452,37452,37452,37448,65528,0,0,0,0,0],
 
-**Exported data with some test symbols for the UV-K5.
+**RAW Exported data with some test symbols for the UV-K5.
 If it's that useful, I'll continue modeling on it.
 So please formulate wishes ;-)**
 
