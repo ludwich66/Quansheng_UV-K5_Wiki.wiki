@@ -20,20 +20,16 @@ Example Page with first 128 Symbols
 
 <img width="800" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/e0b4d96d-acc5-4321-ac74-39c291434fe4">
 
-<img width="414" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/69b77748-84f2-49cc-bf72-290371f129ab">
+<img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/69b77748-84f2-49cc-bf72-290371f129ab">
 
-<img width="312" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/8a419c93-1f07-454a-8eea-30fc7bbad7e1">
+ANSI TABLE<br>
+<img width="800" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/cf2020fb-4559-40d8-9e5e-96b08d25a084">
 
 
 Description:
 
-33 = Ascii Place, Higher Numbers = ??
-[Columnpos+Bitmap, ..]<br>
-I = "73":[0,0,0,60,60,24,24,24,24,24,60,60,0,0,0,0]<br>
-60 = Reverse 0011 1100 0000 0000<br>
-24 = Reverse 0001 1000 0000 0000<br>
-<img width="150" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/65d62330-b004-4660-83fe-0b28089c1bc3">
-
+ANSI 161<br>
+LOW BAT "161":[0,0,0,0,65528,37448,37452,37452,37452,37448,65528,0,0,0,0,0],
 
 **Exported data with some test symbols for the UV-K5.
 If it's that useful, I'll continue modeling on it.
