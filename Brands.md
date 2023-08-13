@@ -1,4 +1,4 @@
-
+# Brands and Label
 Label | Typ | Web
 -- | -- | --
 <img width="260" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Firmware/assets/12202733/ffcd4c9e-cfe0-4b04-9add-a54a0a8512c5"> | Quansheng UV-K5<br>UV-K5  | http://en.qsfj.com/products/3002 
@@ -15,12 +15,9 @@ Label | Typ | Web
 <img width="260" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/212114ef-950a-4c6f-a0a5-023469d14a13">| Retevis RA79<br>UV-K5 | 08/2023 https://www.youtube.com/watch?v=bWAvj3Whovg
 <img width="260" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/01f4a366-f091-4e0a-aed8-4fef9fa479b5">| WEIERWEI UV-5R<br>UV-K5 | 08/2023 https://www.weierwei.co.id (fake same number is Baofengclone?)
 
-
 **[Specials ;-)](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Testpage_ludwich)**
 
-
-
-
+# Differences in UV-K5 Family
 
 Registered models | UV-<br>K5 | UV-K5(2) | UV-K5(6) | UV-K5(8) | UV-K5(9) | UV-K5(11) | UV-K5(22) | UV-K5(66) | UV-K5(88) | UV-K5(99) | UV-5R | UV-<br>5R PLUS |  UV-82
 -- |-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --  |  --  | --  |
