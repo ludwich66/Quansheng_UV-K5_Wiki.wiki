@@ -1,8 +1,10 @@
 # Welcome to the Quansheng UV-K5 Wiki!
 
-<img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/19823838-7a3f-4ba4-b943-df7f01d16527">
 
-<img width="200" alt="Frog by konstantinrotkevich(https://pixabay.com/de/users/konstantinrotkevich-1628152/)" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/1b459f50-7685-4ec6-bd44-a8bfcd3bbb25">
+
+<img width="400" alt="Frog by konstantinrotkevich(https://pixabay.com/de/users/konstantinrotkevich-1628152/)" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/1b459f50-7685-4ec6-bd44-a8bfcd3bbb25">
+
+<img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/19823838-7a3f-4ba4-b943-df7f01d16527">
 
 I have collected information about the amateur radio from various sources (Telegram Groups, You Tube, Github) and tried to bundle the information.
 I would like to thank everyone who works on this "project".
