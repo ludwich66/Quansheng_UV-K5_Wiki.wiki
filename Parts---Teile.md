@@ -29,7 +29,7 @@ N9 |   | P-Channel 60-V (D-S) MOSFET | Si2309CDS | 3 | SOT-24 | Vishay Siliconi
 NJ |   | Trans with Resistors | KRC109S | 3 | SOT-23 | KEC | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/NJ_KRC109S_KEC_Datasheet.pdf |   |   |  
 NP6003 |   | NMOSFET | NP6003MR | 3 | SOT-23-3L | Natlinear | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/NP6003_NP6003MR_Datasheet.pdf |   |   |  
 O4S |   | SoundSamples?? |   | 2x4 |   |   |   |   |   |  
-Q533 | C | LDO 3v3 | MD53U33  | 3 | [SOT89](https://en.wikipedia.org/wiki/Small-outline_transistor#SOT89-3)| acutechnoligy | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/Q533_Shanghai-Mingda-Microelectronics-MD53U33_C111686.pdf | 3,3V | 500mA  |<img width="142" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/b743a5e2-7bef-4da2-8635-0512787b4cf0">
+Q533 | C | LDO 3v3 | MD53U33  | 3 | [SOT89](https://en.wikipedia.org/wiki/Small-outline_transistor#SOT89-3)| Shanghai-Mingda-Microelectronics | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/Q533_Shanghai-Mingda-Microelectronics-MD53U33_C111686.pdf | 3,3V | 500mA  |<img width="142" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/b743a5e2-7bef-4da2-8635-0512787b4cf0">
 R24 |   | Small | 2SC3356 |   | SOT-23 |   | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/R24_2SC4226_Datasheet.PDF |   |   |  
 R24 |   | Big | 2SC4226 |   | SOT-323 |   | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/R24_2SC4226_Datasheet.PDF |   |   |  
 SS14 |   | Schottkydiode | SS14 | 2 | DO-214AC |   |   | 40V | 1A |  
