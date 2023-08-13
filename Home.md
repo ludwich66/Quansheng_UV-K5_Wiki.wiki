@@ -13,6 +13,7 @@ I try to name sources as possible, but often I can't assign who was diligent. Co
 ## [Links to many people working on the UV-K5](https://github.com/ludwich66/Quansheng_UV-K5_Wiki)
 
 ## [🐸📝 UV-K5 Wiki-News]
+* [2023-08-13 Parts Overview Rev.15, Poti/Switch, O4S Power-Pins](ttps://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Parts---Teile)
 * [2023-08-13 Replace LDO Q533 Datasheet](https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/Q533_Shanghai-Mingda-Microelectronics-MD53U33_C111686.pdf)
 * [2023-08-11 Added Printsamples for Accucase](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Hardware_Mods_3D)
 * [2023-08-10 Added 3D STL File for another Knob](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Hardware_Mods_3D)
