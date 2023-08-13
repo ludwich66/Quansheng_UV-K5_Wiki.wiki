@@ -23,8 +23,8 @@ Registered models | UV-<br>K5 | UV-<br>K5 | UV-K5(2) | UV-K5(6) | UV-K5(8) | UV-
 -- |-- |-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --  |  --  | --  |
 Name | UV-K5  | BERLIN<br>BL-558  |   | UV-K6 |   |   |   |   |   |     | |||
 Akku BPK5 (mAh) |1600 11,52Wh|7.2V 3000mAH (21.6Wh) |  |   |1600 11,52Wh|   |   |   |   |     | ||2200 15,84Wh|
-Power  | 5W  | |  |   | 5W  |   |   |   |   |    | ||Real 5W (Lblt. 8W)|
-USB-Carge  | yes  | |  |   | yes  |   |   |   |   |    | ||opt.|
+Power  | 5W  | 5W |  |   | 5W  |   |   |   |   |    | ||Real 5W (Lblt. 8W)|
+USB-Carge  | yes | yes |  |   | yes  |   |   |   |   |    | | |opt.|
 LCD Backcolor  | white  | amber |  |   | amber |   |   |   |   |    | | |blue|
 LCD Backcolor  | <img width="40" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/eaa33d37-414e-4214-92ff-4d6817d80e95"> | <img width="40" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/9afffd33-89af-4253-bd86-efe88ef3070e"> |  |   | <img width="40" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/9afffd33-89af-4253-bd86-efe88ef3070e"> |   |   |   |   |    | | |<img width="40" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/fb1e5ca6-2929-4a9b-b1eb-953f418a98ab">|
 FirmwareNrs ° | v2.* | |  |   | v3.* |   |   |   |   |    |    |  |v4.* |
