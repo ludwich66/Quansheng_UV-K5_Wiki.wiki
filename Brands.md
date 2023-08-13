@@ -19,21 +19,18 @@ Label | Typ | Web
 
 # Differences in UV-K5 Family
 
-Registered models | UV-<br>K5 | UV-K5(2) | UV-K5(6) | UV-K5(8) | UV-K5(9) | UV-K5(11) | UV-K5(22) | UV-K5(66) | UV-K5(88) | UV-K5(99) | UV-5R | UV-<br>5R PLUS |  UV-82
--- |-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --  |  --  | --  |
-Name | UV-K5  |   |   | UV-K6 |   |   |   |   |   |     | |||
-Akku BPK5 (mAh) |1600 11,52Wh|   |   |1600 11,52Wh|   |   |   |   |     | ||2200 15,84Wh|
-Power  | 5W  |   |   | 5W  |   |   |   |   |    | ||Real 5W (Lblt. 8W)|
-USB-Carge  | yes  |   |   | yes  |   |   |   |   |    | ||opt.|
-LCD Backcolor  | white  |   |   | amber  |   |   |   |   |    | | |blue|
-LCD Backcolor  | <img width="40" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/eaa33d37-414e-4214-92ff-4d6817d80e95"> |   |   | <img width="40" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/9afffd33-89af-4253-bd86-efe88ef3070e"> |   |   |   |   |    | | |<img width="40" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/fb1e5ca6-2929-4a9b-b1eb-953f418a98ab">|
-FirmwareNrs ° | v2.* |   |   | v3.* |   |   |   |   |    |    |  |v4.* |
-Hardware | 1.00 |   |   | 1.00 |   |   |   |   |    |    |  |1.00|
-Diffs |  |   |   | Sound ++ <br>[Two modified Caps](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Hardware_Mods#1-sound) |   |   |   |   |    |    |  | |
-Case | <img width="50" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/041794f2-4eb5-4797-a996-63dce7b8086f"> |  |   | <img width="50" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/207db9d9-5172-459f-ba49-37b32d762f2f"> |   |   |   |   |    |    |  | <img width="50" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/770efd56-47f0-4d62-b917-71396c20fbbf">
-
-BERLIN Modelnumber Unknown, different speaker cabinet, amber screen<br>
-<img width="70" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/4f779fa4-d3c9-44fa-aebd-a3460583901c">
+Registered models | UV-<br>K5 | UV-<br>K5 | UV-K5(2) | UV-K5(6) | UV-K5(8) | UV-K5(9) | UV-K5(11) | UV-K5(22) | UV-K5(66) | UV-K5(88) | UV-K5(99) | UV-5R | UV-<br>5R PLUS |  UV-82
+-- |-- |-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --  |  --  | --  |
+Name | UV-K5  | BERLIN<br>BL-558  |   | UV-K6 |   |   |   |   |   |     | |||
+Akku BPK5 (mAh) |1600 11,52Wh| |  |   |1600 11,52Wh|   |   |   |   |     | ||2200 15,84Wh|
+Power  | 5W  | |  |   | 5W  |   |   |   |   |    | ||Real 5W (Lblt. 8W)|
+USB-Carge  | yes  | |  |   | yes  |   |   |   |   |    | ||opt.|
+LCD Backcolor  | white  | amber |  |   | amber |   |   |   |   |    | | |blue|
+LCD Backcolor  | <img width="40" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/eaa33d37-414e-4214-92ff-4d6817d80e95"> | |  |   | <img width="40" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/9afffd33-89af-4253-bd86-efe88ef3070e"> |   |   |   |   |    | | |<img width="40" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/fb1e5ca6-2929-4a9b-b1eb-953f418a98ab">|
+FirmwareNrs ° | v2.* | |  |   | v3.* |   |   |   |   |    |    |  |v4.* |
+Hardware | 1.00 |  | |   | 1.00 |   |   |   |   |    |    |  |1.00|
+Diffs |  |  | |   | Sound ++ <br>[Two modified Caps](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Hardware_Mods#1-sound) |   |   |   |   |    |    |  | |
+Case | <img width="50" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/041794f2-4eb5-4797-a996-63dce7b8086f"> | <img width="70" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/4f779fa4-d3c9-44fa-aebd-a3460583901c"> | |   | <img width="50" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/207db9d9-5172-459f-ba49-37b32d762f2f"> |   |   |   |   |    |    |  | <img width="50" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/770efd56-47f0-4d62-b917-71396c20fbbf">
 
 ° presumably
 
