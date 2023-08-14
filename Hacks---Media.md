@@ -4,6 +4,8 @@ http://en.qsfj.com/
 
 **Hackaday**
 
+https://hackaday.com/2023/08/13/update-your-chinese-radio-without-the-pain/
+
 https://hackaday.com/2023/07/06/inexpensive-ham-radio-gets-upgrades-thanks-to-a-trojan/
 
 https://hackaday.com/2023/06/23/easy-modifications-for-inexpensive-radios/
