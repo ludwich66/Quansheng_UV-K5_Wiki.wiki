@@ -191,6 +191,7 @@ TX | Übertragung.
 ![image](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/c8454e8b-4278-45ec-ba64-1ade540b990f)| Type-C Ladeanzeige
 AM | AM Empfangssymbol
 NS | Automatisches Scannen des NOAA-Kanals (National Oceanic and Atmospheric Administration)
+S  | Save Powersave Mode
 
 ## Tasten
 
