@@ -1,9 +1,9 @@
 
 ![QS_UV_K5_export_15](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/6fd808c3-fac3-4d4e-8f06-e03e12510cec)
 
-(Version 2023-07-24_QS_UV_K5_export_15.svg)
+(Version 2023-07-24_QS_UV_K5_export_16.svg)
 
-https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/QS_UV_K5_export_11.svg
+https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/QS_UV_K5_export_16.svg
 
 Label | Part | Typ | Name | Pin | Case | Manufacturer | Datasheet-Link | Param1 | Param2 | Param3
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
