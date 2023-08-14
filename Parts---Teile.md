@@ -1,5 +1,7 @@
 
-![QS_UV_K5_export_15](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/6fd808c3-fac3-4d4e-8f06-e03e12510cec)
+
+![](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/QS_UV_K5_export_16.png)
+
 
 (Version 2023-07-24_QS_UV_K5_export_16.svg)
 
