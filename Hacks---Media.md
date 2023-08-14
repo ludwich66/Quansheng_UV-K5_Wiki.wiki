@@ -15,7 +15,10 @@ https://mikhail-yudin.ru/notes/quansheng-uv-k5-opyt-raboty/
 
 [pu2clr - About BEKEN Chip](https://github.com/pu2clr/BK108X)
 
+**YT Channel Ham Radio DX**
 [YT 2023-08-14, Ham Radio DX, NEW Hacks (MUST HAVE) for the Quansheng UV-K5](https://www.youtube.com/@HamRadioDX)](https://www.youtube.com/watch?v=m3zXH__BRPM)
+
+[YT, Ham Radio DX, Playlist](https://www.youtube.com/watch?v=uE2duF07CyU&list=PLSuX83ay4Ouh_qMAC79F92DNVaOtywmC5)
 
 **German Channel Funkwelle**
 
