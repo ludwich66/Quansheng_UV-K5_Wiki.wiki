@@ -15,7 +15,7 @@ https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/bk108
 **bk4819**
 https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/bk4819.kicad_sym
 
-<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/0d8f5c70-b2f8-49d8-b8e7-c5eb60720779">
+<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/74148d09-4ecc-461f-acd7-fe78c7f1cadc">
 
 ***
 
