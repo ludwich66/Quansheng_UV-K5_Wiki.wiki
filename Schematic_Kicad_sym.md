@@ -44,3 +44,9 @@ https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/ln489
 https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/bl24c64.kicad_sym
 
 <img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/02b988be-97e9-4db8-84ab-ce7fb422d504">
+
+***
+**AN26.0**
+https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/an26.0.kicad_sym
+
+<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/996a546b-1920-4f02-95a5-7bf7ab6fc0ca">
