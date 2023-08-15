@@ -32,7 +32,7 @@ NP6003 |   | NMOSFET | NP6003MR | 3 | SOT-23-3L | Natlinear | https://github.co
 O4S |   | SoundSamples?? |   | 2x4 |   |   |   |   |   |  
 Q533 | C | LDO 3v3 | MD53U33  | 3 | [SOT89](https://en.wikipedia.org/wiki/Small-outline_transistor#SOT89-3)| Shanghai-Mingda-Microelectronics | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/Q533_Shanghai-Mingda-Microelectronics-MD53U33_C111686.pdf | 3,3V | 500mA  |<img width="142" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/b743a5e2-7bef-4da2-8635-0512787b4cf0">
 R24 |   | Small | 2SC3356 |   | SOT-23 |   | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/R24_2SC4226_Datasheet.PDF |   |   |  
-R24 |   | Big | 2SC4226 |   | SOT-323 |   | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/R24_2SC4226_Datasheet.PDF |   |   |  
+R24 | Q01  | Big | 2SC4226 |   | SOT-323 |   | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/R24_2SC4226_Datasheet.PDF |   |   |  
 SS14 |   | Schottkydiode | SS14 | 2 | DO-214AC |   |   | 40V | 1A |  
 FG12864390-FKFW |   | LCD | FG12864390-FKFW | 12 | Modul |   |   | Hardware 132x65 px | The Firmware uses only 128x64 px  |  
 ST7565P |   | Sitronix ST7565 | 65 x 132 Dot Matrix LCD Controller/Driver |   |   | Sitronix | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/ST7565P_Datasheet_V2.3.pdf |   |   |  
@@ -40,7 +40,7 @@ ST7565R |   | Sitronix ST7566 | 65 x 132 Dot Matrix LCD Controller/Driver |   
 TY |   | Zenerdiode 20V | BZX84J-C20 TY | 2 |   | NXP |   |   |   |  
 TY |   | Switching Diode | 1SS241 | 2 |   | Toshiba | https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/TY_1SS241_Toshiba_Datasheet.pdf  |   |   |  
 UD |   | Diode | KDS114E | 2 | SOD-323F | KEC | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/UD_KDS114E_Diode_KEC_Datasheet.pdf |   |   |  
-UW | A | N-Channel Fet | 2SK3078 | 3 | SOT89 | Toshiba | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/UW_2SK3078_Toshiba_Datasheet.pdf |   |   |  
+UW | Q02 | N-Channel Fet | 2SK3078 | 3 | SOT89 | Toshiba | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/UW_2SK3078_Toshiba_Datasheet.pdf |   |   |  
 WA |   | Zenerdiode 1,0V |   | 2 |   | NXP |   | 1,0V |   |  
 WD |   | Zenerdiode 8,2V | BZT52C8V2 | 2 |   | NXP |   | 8,2V |   |  
 WL |   | Zenerdiode 1,2V | PZU12*A/DG | 2 |   | NXP |   | 1,2V |   |  
