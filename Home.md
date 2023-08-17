@@ -13,6 +13,7 @@ I try to name sources as possible, but often I can't assign who was diligent. Co
 ## [Links to many people working on the UV-K5](https://github.com/ludwich66/Quansheng_UV-K5_Wiki)
 
 ## [🐸📝 UV-K5 Family Wiki-News]
+* [2023-08-17 Parts Overview Rev.19, + 3.5mm Jack](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Parts---Teile)
 * [2023-08-16 Parts Overview Rev.18, minor corrections LM4898](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Parts---Teile)
 * [2023-08-15 Parts Overview Rev.17, AN26.0, minor corrections LED-Numbering](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Parts---Teile)
 * [2023-08-14 Parts Overview Rev.16, Q533, LED-Group](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Parts---Teile)
