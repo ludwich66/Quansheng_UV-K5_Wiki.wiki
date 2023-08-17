@@ -2,7 +2,10 @@
 ## To program the radio, you need a Kennwood cable with an integrated USB-SERIAL converter.
 <img width="600" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/38254d80-ee99-45dd-9b2d-d78ec2fa2b7e">
 
-
+PTT-Button = Switch between GND and PTT (S to W)<br>
+Speaker = (T, S=GND), 8Ω on my Baofang-device<br>
+Micro =   (V, W)<br>
+Power = (U=VDD, S=GND)
 <br>
 <br>
 <br>
@@ -20,9 +23,6 @@ www.prolific.com.tw/US/ | PL2303 | Virtual COM port (VCP) |   |   |   |   | 
 Please leave information about operating system / driver / UV-K5 family problems.
 
 
-PTT-Button = Switch between GND and PTT (S to W)<br>
-Speaker = (T, S=GND), 8Ω on my Baofang-device<br>
-Micro =   (V, W)<br>
-Power = (U=VDD, S=GND)
+
 
 
