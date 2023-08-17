@@ -19,3 +19,6 @@ www.prolific.com.tw/US/ | PL2303 | Virtual COM port (VCP) |   |   |   |   | 
 Please leave information about operating system / driver / UV-K5 family problems.
 
 
+PTT = Switch between GND and PTT (S to S)
+
+
