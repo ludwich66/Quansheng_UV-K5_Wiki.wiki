@@ -21,7 +21,7 @@ Please leave information about operating system / driver / UV-K5 family problems
 
 
 PTT-Button = Switch between GND and PTT (S to W)
-Speaker = (T, S)
+Speaker = (T, S), 8Ω on my Baofangdevice
 Micro =   (V, W)
 
 
