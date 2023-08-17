@@ -20,9 +20,9 @@ www.prolific.com.tw/US/ | PL2303 | Virtual COM port (VCP) |   |   |   |   | 
 Please leave information about operating system / driver / UV-K5 family problems.
 
 
-PTT-Button = Switch between GND and PTT (S to W)
-Speaker = (T, S=GND), 8Ω on my Baofang-device
-Micro =   (V, W)
+PTT-Button = Switch between GND and PTT (S to W)<br>
+Speaker = (T, S=GND), 8Ω on my Baofang-device<br>
+Micro =   (V, W)<br>
 Power = (U=VDD, S=GND)
 
 
