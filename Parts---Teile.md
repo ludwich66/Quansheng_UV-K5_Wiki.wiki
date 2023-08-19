@@ -47,7 +47,7 @@ WL |   | Zenerdiode 1,2V | PZU12*A/DG | 2 |   | NXP |   | 1,2V |   |  
 XS5822 |   | Charge IC | 2-4 Cell Bat Charger | 2 x 4 + 1 | E SOP8 | ShenZen ChipSourceTek | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/XS5822_Datasheet_V1.0.pdf |   |   |  
   |   | Speaker   |   |   |   |AEC   | https://www.youtube.com/watch?v=RkBp0VZXWgU  | Dia 36mm | 16Ω/1W  |  
   | L1 | L | 9nH | N2 |   |   |   |   |   |  
-  | L2 | L | 100k |   |   |   |   |   |   |  
+  | L2 | L | ? |   |   |   |   |   |   |  
   | L3 | L |  17.7nH | N4 |   |   |   |   |   |  
   | L4 | L |  17.7nH | N4 |   |   |   |   |   |  
   | L5 | L  | 13.2nH | N3  |   |   |   |   |   |  
@@ -62,7 +62,7 @@ XS5822 |   | Charge IC | 2-4 Cell Bat Charger | 2 x 4 + 1 | E SOP8 | ShenZen Ch
   | L14 | L  |   |   |   |   |   |   |   |  
   | L15 | L | 13.2nH | N3 |   |   |   |   |   |  
   | L16 | L | 55.6nH  | N7  |   |   |   |   |   |  
-  | L17 | L |   |   |Front   |   |   |   |   |  
+  | L17 | L | ?  |   |Front   |   |   |   |   |  
   | L18 | L | 4.7nH  | Coil  |   |   |   |   |   | 
   | 001 | R | 100k |   |   |   |   |   |   |  
   | 002 | R | 100k |   |   |   |   |   |   |  
