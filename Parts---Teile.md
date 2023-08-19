@@ -46,6 +46,24 @@ WD |   | Zenerdiode 8,2V | BZT52C8V2 | 2 |   | NXP |   | 8,2V |   |  
 WL |   | Zenerdiode 1,2V | PZU12*A/DG | 2 |   | NXP |   | 1,2V |   |  
 XS5822 |   | Charge IC | 2-4 Cell Bat Charger | 2 x 4 + 1 | E SOP8 | ShenZen ChipSourceTek | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/XS5822_Datasheet_V1.0.pdf |   |   |  
   |   | Speaker   |   |   |   |AEC   | https://www.youtube.com/watch?v=RkBp0VZXWgU  | Dia 36mm | 16Ω/1W  |  
+  | L1 | L | 9nH | N2 |   |   |   |   |   |  
+  | L2 | L | 100k |   |   |   |   |   |   |  
+  | L3 | L |  17.7nH | N4 |   |   |   |   |   |  
+  | L4 | L |  17.7nH | N4 |   |   |   |   |   |  
+  | L5 | L  | 13.2nH | N3  |   |   |   |   |   |  
+  | L6 | L  | 13.2nH  | N3  |   |   |   |   |   |  
+  | L7 | L  | 29.2nH  | N6  |   |   |   |   |   |  
+  | L8 | L | 29.2nH | N6 |   |   |   |   |   |  
+  | L9 | L | 24.2nH | N5 |   |   |   |   |   |  
+  | L10 | L  | 38nH  | N7  |   |   |   |   |   |  
+  | L11 | L  | 17.7nH | N4  |   |   |   |   |   |  
+  | L12 | L  | 13.2nH | N3  |   |   |   |   |   |  
+  | L13 | L  | 13.2nH | N3  |   |   |   |   |   |  
+  | L14 | L  |   |   |   |   |   |   |   |  
+  | L15 | L | 13.2nH | N3 |   |   |   |   |   |  
+  | L16 | L | 55.6nH  | N7  |   |   |   |   |   |  
+  | L17 | L |   |   |Front   |   |   |   |   |  
+  | L18 | L | 4.7nH  | Coil  |   |   |   |   |   | 
   | 001 | R | 100k |   |   |   |   |   |   |  
   | 002 | R | 100k |   |   |   |   |   |   |  
   | 003 | R |   5k |   |   |   |   |   |   |  
