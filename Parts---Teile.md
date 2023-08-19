@@ -64,7 +64,7 @@ XS5822 |   | Charge IC | 2-4 Cell Bat Charger | 2 x 4 + 1 | E SOP8 | ShenZen Ch
   | L16 | L | 55.6nH  | N7  |   |   |   |   |   |  
   | L17 | L | ?  |   |Front   |   |   |   |   |  
   | L18 | L | 4.7nH  | Coil  |   |   |   |   |   | 
-  | 001 | R | 100k |   |   |   |   |   |   |  
+Part | 001 | R | 100k |   |   |   |   |   |   |  
   | 002 | R | 100k |   |   |   |   |   |   |  
   | 003 | R |   5k |   |   |   |   |   |   |  
   | 004 | R |  20k |   |   |   |   |   |   |  
