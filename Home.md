@@ -13,6 +13,7 @@ I try to name sources as possible, but often I can't assign who was diligent. Co
 ## [Links to many people working on the UV-K5](https://github.com/ludwich66/Quansheng_UV-K5_Wiki)
 
 ## [🐸📝 UV-K5 Family Wiki-News]
+* [Added KiCad backup file from 21-08-2023](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/UVK5_reversing_21082023.zip)
 * [2023-08-20 Parts Overview Rev.21, + Power-Pins, some resistance values, minor corrections](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Parts---Teile)
 * [2023-08-19 Parts Overview Rev.20, + 2.5mm Jack](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Parts---Teile)
 * [2023-08-17 Parts Overview Rev.19, + 3.5mm Jack](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Parts---Teile)
