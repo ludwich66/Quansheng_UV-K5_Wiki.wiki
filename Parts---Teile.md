@@ -1,11 +1,11 @@
 
 
-![](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/QS_UV_K5_export_21.png)
+![](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/QS_UV_K5_export_23.png)
 
 
-(Version 2023-08-20_QS_UV_K5_export_21.svg)
+(Version 2023-08-23_QS_UV_K5_export_23.svg)
 
-https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/QS_UV_K5_export_21.svg
+https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/QS_UV_K5_export_23.svg
 
 Label | Part | Typ | Name | Pin | Case | Manufacturer | Datasheet-Link | Param1 | Param2 | Param3
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
