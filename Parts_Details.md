@@ -10,7 +10,6 @@ Source: Phil McAllen, 2323-08-24
 
 <img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/3a8620df-e5ba-4ddd-b4c0-c363e59e880f">
 
-<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/45253368-11c7-4208-b8bf-26beba353751">
 
 
 
