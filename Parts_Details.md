@@ -13,6 +13,7 @@ Source: Phil McAllen, 2023-08-24
 
 # Details: Desoldered USB-C Charge Part (UV-5R PLUS)
 Source:
+
 <img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/6240cf3f-054c-4bfd-aa7c-8e00061e5d4b">
 
 
