@@ -3,13 +3,17 @@
 Source: Phil McAllen, 2023-08-24
 
 <img width="600" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/889f0039-9596-492f-aa9f-f70f6bfb9c83">
-<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/cab4d4bc-2d37-42ff-b207-21fb5cd5d243">
+<img width="270" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/cab4d4bc-2d37-42ff-b207-21fb5cd5d243">
+
+The chip has no inscription, a serial number can be seen on the underside.
 
 # Details: Desoldered RADIO CHIP BK4819
 Source: Phil McAllen, 2023-08-24
 
 <img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/3a8620df-e5ba-4ddd-b4c0-c363e59e880f">
 <img width="290" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/bc77c8eb-541a-47d8-b221-13969101a082">
+
+The parts labeling is clearly visible through the use of polarizing filters.
 
 # Details: Desoldered USB-C Charge Part (UV-5R PLUS)
 Source:
