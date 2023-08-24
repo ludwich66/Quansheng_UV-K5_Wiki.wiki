@@ -1,0 +1,12 @@
+
+# Details: Desoldert MCU DP32G030
+Source: Phil McAllen, 2323-08-24
+
+<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/cab4d4bc-2d37-42ff-b207-21fb5cd5d243">
+
+<img width="800" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/889f0039-9596-492f-aa9f-f70f6bfb9c83">
+
+# Details: Desoldert RADIO CHIP BK4819
+Source: Phil McAllen, 2323-08-24
+
+
