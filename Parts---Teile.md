@@ -23,6 +23,7 @@ DP32G030 |   | Microcontroler |   |   |   | Action Dynamic Tech.(HK) Trading
 HC H3601 |   |   |   | 2x4 | SOP8 |   |   |   |   |  
 K6 | B | RD01MUS2B-T113 K6 | RD01MUS2B-T113 K6 | 3 | SOT89 | Mitsubishi | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/K6_RD01MUS2B_Mitsubishi_Datasheet.pdf |   |   |  
 LBF32G030 |   | MicControler |   |   |   |   |   |   |   |  
+LG |2SC3052   | MicControler |   |   |   |   |   |   |   |  
 LN4898 |   | AudioAmpl. | Natlinear LN4898 | 2 x 4 | SOP8 | Natlinear | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/LN4898_Datasheet.pdf | 1W |   |  
 N9 |   | Dual Switching Diode | DANN222 | 3 |   | ON |   |   |   |  
 N9 |   | Power Mosfet P ch | AP2307GN-HF-3 | 3 | SOT-23 | Advanced Power Electronics Corp. |   |   |   |  
