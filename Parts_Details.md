@@ -1,4 +1,12 @@
 
+# New great Shots
+Source: Phil McAllen, 2023-08-25
+
+<img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/3eded1b9-d968-4c53-88fb-f7ec25812ef1">
+<img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/58aa23f5-0cd2-46ea-bab1-25d8b8d8d378">
+
+
+
 # Details: Desoldered MCU DP32G030
 Source: Phil McAllen, 2023-08-24
 
