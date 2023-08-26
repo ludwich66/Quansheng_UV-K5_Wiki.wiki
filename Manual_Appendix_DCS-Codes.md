@@ -2,10 +2,10 @@
 
 Synonyms, other designations for:
 * Digital Coded Squelch (DCS) Global
-* Digital Private Line (DPL) Motorola
-* Digital Tone Code Squelch (DTCS) ICOM
-* Digital Channel Guard (DCG) General Electric
-* Digital Quiet Talk (DQT) KENWOOD
+* Digital Private Line (DPL), Motorola
+* Digital Tone Code Squelch (DTCS), ICOM
+* Digital Channel Guard (DCG), General Electric
+* Digital Quiet Talk (DQT), KENWOOD
 
 Num | Code | Num | Code | Num | Code | Num | Code | Num | Code
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
