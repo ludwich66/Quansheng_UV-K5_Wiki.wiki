@@ -1,5 +1,6 @@
 <p style="line-height: 16px; margin-bottom: 0.21cm; background: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; margin-top: 0.21cm; break-after: avoid;"><font size="3" style="font-size: 12pt;"><i>Table : DCS Codes</i></font></p>
 
+Synonyms, other designations for:
 * Digital Coded Squelch (DCS)
 * Digital Private Line (DPL) ist eine [Marke](https://de.wikipedia.org/wiki/Marke_(Recht)) von [Motorola](https://de.wikipedia.org/wiki/Motorola).
 * Digital Tone Code Squelch (DTCS) ist die bei [ICOM](https://de.wikipedia.org/wiki/Icom_(Communication_Equipment)) verwendete Bezeichnung.
