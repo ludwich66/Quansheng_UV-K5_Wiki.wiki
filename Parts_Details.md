@@ -1,3 +1,7 @@
+# Details: Desoldered Keypad Matrix
+Source: Manuel, 2023-08-25
+
+<img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/6dc4f7e7-3e06-48c5-805e-b1333a644535">
 
 # New great Shots
 Source: Phil McAllen, 2023-08-25
