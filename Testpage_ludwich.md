@@ -43,9 +43,9 @@ SUNSHINE HT TSSD QUANSHENG UV-5R PLUS | HANDY TALKY | WALKY TALKY |
 
 
 ***
-<img width="222" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/ed83ff3e-0099-405e-8180-862101c2878e">
+<img width="250" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/ed83ff3e-0099-405e-8180-862101c2878e">
 
-<img width="399" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/816e6132-a0dd-49ab-9400-730a1e612127">
+<img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/816e6132-a0dd-49ab-9400-730a1e612127">
 
 
 ***
@@ -54,6 +54,7 @@ Comoflage UV-K5
 <img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/e265723c-10f6-4558-b85c-2f50279eccec">
 
 ***
-RADTEL RT600
+RADTEL RT-600
 with UCB-C?
 <img width="379" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/feced50d-43b1-4bf8-a56f-3ce8f415094a">
+<img width="171" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/653dc9a2-95db-4b2a-9da7-97f8f78ab6e2">
