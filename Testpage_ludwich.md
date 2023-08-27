@@ -54,7 +54,11 @@ Comoflage UV-K5
 <img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/e265723c-10f6-4558-b85c-2f50279eccec">
 
 ***
-RADTEL RT-600
+RADTEL RT-600 (UV-5R PLUS)
 with UCB-C?
 <img width="379" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/feced50d-43b1-4bf8-a56f-3ce8f415094a">
 <img width="171" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/653dc9a2-95db-4b2a-9da7-97f8f78ab6e2">
+
+***
+RADTEL RT-590 (UV-K5)
+<img width="120" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/f36a04a9-e9ac-42ea-a74c-42ecb3b196ac">
