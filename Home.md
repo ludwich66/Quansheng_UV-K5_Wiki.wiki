@@ -13,7 +13,7 @@ I try to name sources as possible, but often I can't assign who was diligent. Co
 ## [Links to many people working on the UV-K5](https://github.com/ludwich66/Quansheng_UV-K5_Wiki)
 
 ## [🐸📝 UV-K5 Family Wiki-News]
-* [2023-08-28 Parts Overview Rev.27 - Keypad, more Values](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Parts_Details)
+* [2023-08-28 Parts Overview Rev.27 - Keypad](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Parts_Details)
 * [2023-08-26 Parts Details - Desoldered Keypad Matrix](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Parts_Details)
 * [2023-08-25 Parts Overview Rev.25 - improvements XS8522, LM4898](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Parts_Details)
 * [2023-08-24 Parts Details - Deep Dive, BK4919, DP32G030](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Parts_Details)
