@@ -14,7 +14,7 @@ https://hackaday.com/2023/06/23/easy-modifications-for-inexpensive-radios/
 
 **Other**
 
-[YT Video 2023-08-29: Perbedaan UV-K5, UV-K5(8) / UV-K6, UV-5R Plus, Indonesia Amateur Radio - YC2YIZ](https://www.youtube.com/@2yiz)(https://www.youtube.com/watch?v=ieGvnSIlLRw)
+[YT Video 2023-08-29: Perbedaan UV-K5, UV-K5(8) / UV-K6, UV-5R Plus, Indonesia Amateur Radio - YC2YIZ]((https://www.youtube.com/watch?v=ieGvnSIlLRw)
 
 
 https://quansheng-radio.blogspot.com/2023/06/exploring-experimental-firmware-for.html
