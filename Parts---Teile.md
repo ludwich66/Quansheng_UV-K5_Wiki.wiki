@@ -21,7 +21,7 @@ BL24C64 |   | EEPROM | Two-wire Serial EEPROM | 2x4 | JEDEC SOIC | Shanghai Bel
 C4 | CDEFK | LDO TLV700 | TLV70031DSER | 5 | SC-70, SOT | TI | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/C4_TLV700_TI_Datasheet.pdf | 1,8 V |   |  
 DP32G030 |   | Microcontroler |   |   |   | Action Dynamic Tech.(HK) Trading Co. |   |   |   |  
 HC H3601 |   |   |   | 2x4 | SOP8 |   |   |   |   |  
-K6 | B | RD01MUS2B-T113 K6 | RD01MUS2B-T113 K6 | 3 | SOT89 | Mitsubishi | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/K6_RD01MUS2B_Mitsubishi_Datasheet.pdf |   |   |  
+KC / K6 | B | RD01MUS2B-T113 K6 | RD01MUS2B-T113 K6 | 3 | SOT89 | Mitsubishi | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/K6_RD01MUS2B_Mitsubishi_Datasheet.pdf |   |   |  
 LBF32G030 |   | MicControler |   |   |   |   |   |   |   |  
 LG |   | Transistor | 2SC3052  |   |   |   |   |   |   |  
 LN4898 |   | AudioAmpl. | Natlinear LN4898 | 2 x 4 | SOP8 | Natlinear | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/LN4898_Datasheet.pdf | 1W |   |  
