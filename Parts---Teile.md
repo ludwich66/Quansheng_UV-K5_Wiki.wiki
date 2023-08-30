@@ -22,7 +22,7 @@ C4 | CDEFK | LDO TLV700 | TLV70031DSER | 5 | SC-70, SOT | TI | https://github.co
 DP32G030 |   | Microcontroler |   |   |   | Action Dynamic Tech.(HK) Trading Co. |   |   |   |  
 HC H3601 |   |   |   | 2x4 | SOP8 |   |   |   |   |  
 K6 | B | RD01MUS2B-T113 K6 | RD01MUS2B-T113 K6 | 3 | SOT89 | Mitsubishi | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/K6_RD01MUS2B_Mitsubishi_Datasheet.pdf |   |   |  
-KC  | B | RD02LUS2-T513 KC | RD02LUS2-T513 KC| 3 | SOT89 | Mitsubishi | https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KC_RD02LUS2_Mitsbishi.pdf |   |   |<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/ef5f82b0-c9b6-4b2c-926e-33a62b2326e5"> 
+KC  | B | RD02LUS2-T513 KC | RD02LUS2-T513 KC| 3 | SOT89 | Mitsubishi | https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KC_RD02LUS2_Mitsbishi.pdf |   |   |<img width="300" alt="KC" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/ef5f82b0-c9b6-4b2c-926e-33a62b2326e5"> 
 LBF32G030 |   | MicControler |   |   |   |   |   |   |   |  
 LG |   | Transistor | 2SC3052  |   |   |   |   |   |   |  
 LN4898 |   | AudioAmpl. | Natlinear LN4898 | 2 x 4 | SOP8 | Natlinear | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/LN4898_Datasheet.pdf | 1W |   |  
@@ -32,7 +32,7 @@ N9 |   | P-Channel 60-V (D-S) MOSFET | Si2309CDS | 3 | SOT-24 | Vishay Siliconi
 NJ |   | Trans with Resistors | KRC109S | 3 | SOT-23 | KEC | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/NJ_KRC109S_KEC_Datasheet.pdf |   |   |  
 NP6003 |   | NMOSFET | NP6003MR | 3 | SOT-23-3L | Natlinear | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/NP6003_NP6003MR_Datasheet.pdf |   |   |  
 O4S |   | SoundSamples?? |   | 2x4 |   |   |   |   |   |  
-Q533 | C | LDO 3v3 | MD53U33  | 3 | [SOT89](https://en.wikipedia.org/wiki/Small-outline_transistor#SOT89-3)| Shanghai-Mingda-Microelectronics | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/Q533_Shanghai-Mingda-Microelectronics-MD53U33_C111686.pdf | 3,3V | 500mA  |<img width="142" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/b743a5e2-7bef-4da2-8635-0512787b4cf0">
+Q533 | C | LDO 3v3 | MD53U33  | 3 | [SOT89](https://en.wikipedia.org/wiki/Small-outline_transistor#SOT89-3)| Shanghai-Mingda-Microelectronics | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/Q533_Shanghai-Mingda-Microelectronics-MD53U33_C111686.pdf | 3,3V | 500mA  |<img width="142" alt="Q533" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/b743a5e2-7bef-4da2-8635-0512787b4cf0">
 R24 |   | Small | 2SC3356 |   | SOT-23 |   | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/R24_2SC4226_Datasheet.PDF |   |   |  
 R24 | Q01  | Big | 2SC4226 |   | SOT-323 |   | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/R24_2SC4226_Datasheet.PDF |   |   |  
 SS14 |   | Schottkydiode | SS14 | 2 | DO-214AC |   |   | 40V | 1A |  
