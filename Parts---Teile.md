@@ -22,7 +22,7 @@ C4 | CDEFK | LDO TLV700 | TLV70031DSER | 5 | SC-70, SOT | TI | https://github.co
 DP32G030 |   | Microcontroler |   |   |   | Action Dynamic Tech.(HK) Trading Co. |   |   |   |  
 HC H3601 |   |   |   | 2x4 | SOP8 |   |   |   |   |  
 K6 | B | RD01MUS2B-T113 K6 | RD01MUS2B-T113 K6 | 3 | SOT89 | Mitsubishi | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/K6_RD01MUS2B_Mitsubishi_Datasheet.pdf |   |   |  
-KC  | B | RD02LUS2-T513 KC | RD02LUS2-T513 KC| 3 | SOT89 | Mitsubishi | https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KC_RD02LUS2_Mitsbishi.pdf |   |   |<img width="300" alt="KC" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/ef5f82b0-c9b6-4b2c-926e-33a62b2326e5"> 
+KC  | B | RD02LUS2-T513 KC | RD02LUS2-T513 KC| 3 | SOT89 | Mitsubishi | https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KC_RD02LUS2_Mitsbishi.pdf |   |   |<img width="400" alt="KC" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/1bf09dc1-f696-4e68-8481-b53175cdbe28">
 LBF32G030 |   | MicControler |   |   |   |   |   |   |   |  
 LG |   | Transistor | 2SC3052  |   |   |   |   |   |   |  
 LN4898 |   | AudioAmpl. | Natlinear LN4898 | 2 x 4 | SOP8 | Natlinear | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/LN4898_Datasheet.pdf | 1W |   |  
