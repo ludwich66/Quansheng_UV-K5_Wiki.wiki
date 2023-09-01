@@ -3,6 +3,7 @@ Source: Translated with https://www.onlinedoctranslator.com, 09-2023
 
 Sorted alphabetically
 
+[English](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/Manual/UV-5K_Manual_K5-1.en.en.org.pdf)
 ***
 
 
