@@ -21,5 +21,6 @@ Sorted alphabetically
 [Português](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/Manual/UV-5K_Manual_K5-1.en.pt.pdf)
 
 [Русский](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/Manual/UV-5K_Manual_K5-1.en.ru.pdf)
+[Русский](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/Manual/UV-5K_Manual_K5-1.en.ru.pdf)
 
 [Türkçe](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/Manual/UV-5K_Manual_K5-1.en.tr.pdf)
