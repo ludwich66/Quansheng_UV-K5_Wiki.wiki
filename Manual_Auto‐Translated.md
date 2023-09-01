@@ -1,5 +1,9 @@
+# Auto‐Translated Manuals as PDF
 Source: Translated with https://www.onlinedoctranslator.com, 09-2023
+
 Sorted alphabetically
+
+***
 
 
 [Deutsch](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/Manual/UV-5K_Manual_K5-1.en.de.pdf)
