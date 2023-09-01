@@ -1,11 +1,12 @@
-[Manual_UV-K5_Lang-de.pdf](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/files/11896295/Manual_UV-K5_Lang-de.pdf)
+# Deutsche Bedienungsanleitung - Handbuch für die  Quansheng UV-K5 Familie
 
+(Dieses Handbuch beschreibt zuerst das Orginalgerät/Orginal-Manual - Mods sind nicht berücksichtigt)
+Stand: 2023-Jul-28
 
 ![Germany](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/331ab50e-a7d0-4794-ac25-7afca114300e)<Br>
 
-# Handbuch für die  Quansheng UV-K5 Familie
-(Dieses Handbuch beschreibt zuerst das Orginalgerät/Orginal-Manual - Mods sind nicht berücksichtigt)
-Stand: 2023-Jul-28
+[Download Manual_UV-K5_Lang-de.pdf](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/files/11896295/Manual_UV-K5_Lang-de.pdf)
+
 
 **Inhaltsverzeichnis:**
 
