@@ -1,4 +1,5 @@
-![English_language](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/b65c0ec2-7950-4b86-89ae-5727e7c29664)
+<img width="150" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/b65c0ec2-7950-4b86-89ae-5727e7c29664">
+
 # Using the Menu
 The radio includes a menu system that uses a short term to describe a function that can be somewhat unclear to users, especially users for whom this is their first radio. This explanation of the menu items should help all users understand each menu item.
 ## Entering the Menu
