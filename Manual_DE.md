@@ -4,7 +4,8 @@
 
 Stand: 2023-Jul-28
 
-![Germany](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/331ab50e-a7d0-4794-ac25-7afca114300e)<Br>
+<img width="150" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/331ab50e-a7d0-4794-ac25-7afca114300e">
+<br>
 
 [Download Manual_UV-K5_Lang-de.pdf](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/files/11896295/Manual_UV-K5_Lang-de.pdf)
 
