@@ -66,3 +66,12 @@ with UCB-C?
 ***
 RADTEL RT-590 (UV-K5)
 <img width="120" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/f36a04a9-e9ac-42ea-a74c-42ecb3b196ac">
+
+***
+POWERFUL (UV-K5) Armenia
+
+<img width="193" alt="Label" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/b79b2c1c-a1e1-478b-98e1-31e9e7504822">
+
+<img width="128" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/de86c71f-a36f-45e4-a227-211f3b57f2ee">
+
+<img width="151" alt="Accu" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/1960f081-1c34-4b57-91b6-088a75672b9e">
