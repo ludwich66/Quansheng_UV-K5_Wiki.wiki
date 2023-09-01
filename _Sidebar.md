@@ -7,6 +7,7 @@
   * [Manual_Appendix_DCS-Codes](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Manual_Appendix_DCS-Codes)
   * [Manual_Appendix_Voice-Inversion-Frequencies](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Manual_Appendix_Voice-Inversion-Frequencies)
 * [Manual_IT](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Manual_IT)
+* [Manuals_Auto-Translated](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Manual_Auto%E2%80%90Translated)
 * [Approvals & Certificates](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Approvals-and-Certificates)
 # [Hardware](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Hardware)
 * [PCB_Overview LNK2Amnemonic](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/PCB-Overview)
