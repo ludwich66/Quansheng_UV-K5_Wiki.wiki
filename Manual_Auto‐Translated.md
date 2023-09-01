@@ -13,7 +13,7 @@ Sorted alphabetically
 
 [Français](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/Manual/UV-5K_Manual_K5-1.en.fr.pdf)
 
-[Italien](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/Manual/UV-5K_Manual_K5-1.en.it.pdf)
+[Italien](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/Manual/UV-5K_Manual_K5-1.en.it.pdf)<br>
 [Versione italiana di Sirio](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Manual_IT)
 
 [Polski](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/Manual/UV-5K_Manual_K5-1.en.pl.pdf)
