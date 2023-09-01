@@ -70,8 +70,7 @@ RADTEL RT-590 (UV-K5)
 ***
 POWERFUL UV-s5 (UV-K5) Armenia, 8W label
 
-<img width="193" alt="Label" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/b79b2c1c-a1e1-478b-98e1-31e9e7504822">
+<img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/80df9d4d-5c65-4b9d-b6cf-b8bd954acf48">
 
-<img width="128" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/de86c71f-a36f-45e4-a227-211f3b57f2ee">
 
-<img width="151" alt="Accu" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/1960f081-1c34-4b57-91b6-088a75672b9e">
+<img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/b6fc6d11-6e96-4a10-92c8-bc1f47118319">
