@@ -5,7 +5,7 @@ Language | Orginal | Automated | Improved
 1 | 2 | 3 | 4
 
 
-
+![gb](<img width="260" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/89f815c0-2aee-4888-a7c3-20a604f3e44a">)
 ![gb](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/89f815c0-2aee-4888-a7c3-20a604f3e44a)
 ![us](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/b8cd2be3-718b-4f9f-af3c-5a1b7f30c662)
 ![tr](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/146b32b3-01b9-459e-a40a-074169e9ebcc)
