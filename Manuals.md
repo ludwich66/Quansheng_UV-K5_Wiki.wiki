@@ -18,15 +18,12 @@ Language | Orginal | Automated | Improved
 
 
 
-
+Source: https://www.welt-flaggen.de/emoji
 🇬🇷
-
 🇯🇵
 
 
 
-🇹🇷
-🇺🇸
 
 
-https://www.welt-flaggen.de/emoji
+
