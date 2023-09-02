@@ -15,3 +15,12 @@ Num | Freq | Num | Freq | Num | Freq | Num | Freq | Num | Freq
 
 creator: [Rod](https://github.com/Greydesk)
 <p style="line-height: 18.4px; margin-bottom: 0.25cm; background: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><br><br></p>
+
+
+* [Manual_DE](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Manual_DE)
+* [Manual_EN](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Manual_EN)
+  * [Manual_Appendix_CTCSS-Frequencies](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Manual_Appendix_CTCSS-Frequencies)
+  * [Manual_Appendix_DCS-Codes](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Manual_Appendix_DCS-Codes)
+  * [Manual_Appendix_Voice-Inversion-Frequencies](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Manual_Appendix_Voice-Inversion-Frequencies)
+* [Manual_IT](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Manual_IT)
+* [Manuals_Auto-Translated](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Manual_Auto%E2%80%90Translated)
