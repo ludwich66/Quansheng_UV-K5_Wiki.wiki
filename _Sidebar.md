@@ -1,7 +1,7 @@
 # [Home](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki)
 * [Brands](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Brands)
 * [Media & Hacks & Links](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Hacks---Media)
-* [_Test_Manuals](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Manuals)
+* [Test_Manuals](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Manuals)
   * [Manual_Appendix_CTCSS-Frequencies](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Manual_Appendix_CTCSS-Frequencies)
   * [Manual_Appendix_DCS-Codes](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Manual_Appendix_DCS-Codes)
   * [Manual_Appendix_Voice-Inversion-Frequencies](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Manual_Appendix_Voice-Inversion-Frequencies)
