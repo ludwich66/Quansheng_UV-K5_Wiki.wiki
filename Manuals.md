@@ -2,7 +2,7 @@
 
 Language | Orginal | Automated | Improved
 -- | -- | -- | --
-🇩🇪 |   | [Auto_Deutsch](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/Manual/UV-5K_Manual_K5-1.en.de.pdf)|  
+🇩🇪 |   | [Auto_Deutsch](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/Manual/UV-5K_Manual_K5-1.en.de.pdf)| [Man_DEU](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Manual_DE)
 🇪🇸 |   | [Auto_Español](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/Manual/UV-5K_Manual_K5-1.en.es.pdf)|  
 🇮🇹 |   | [Auto_Italien](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/Manual/UV-5K_Manual_K5-1.en.it.pdf)<br> | [Versione italiana di Sirio](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Manual_IT)
 🇫🇷 |   | [Auto_Français](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/Manual/UV-5K_Manual_K5-1.en.fr.pdf) |  
