@@ -1,6 +1,6 @@
 # Manuals
 
-Language | Orginal | Automated | Improved
+Language | Orginal | Automated | _Improved
 -- | -- | -- | --
 🇩🇪 |   | [Auto_Deutsch](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/Manual/UV-5K_Manual_K5-1.en.de.pdf)| [Man_DEU](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Manual_DE)
 🇪🇸 |   | [Auto_Español](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/Manual/UV-5K_Manual_K5-1.en.es.pdf)|  
@@ -11,7 +11,7 @@ Language | Orginal | Automated | Improved
 🇷🇺 |   | [Auto_Русский](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/Manual/UV-5K_Manual_K5-1.en.ru.pdf) | [Инструкция русская версия](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/Manual/Руководство_Quansheng_UV_K5%20исправлен2.pdf)
 🇹🇷 |   | [Auto_Türkçe](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/Manual/UV-5K_Manual_K5-1.en.tr.pdf) | 
 
-_Source: https://www.welt-flaggen.de/emoji_
+Source Flaggs: https://www.welt-flaggen.de/emoji
 
 # Appendix
 * [Manual_Appendix_CTCSS-Frequencies](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Manual_Appendix_CTCSS-Frequencies)
