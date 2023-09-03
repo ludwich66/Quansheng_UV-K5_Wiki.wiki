@@ -11,11 +11,16 @@ The DEVs Have no responsibility for the actions you take beyond experimental use
 
 ***
 
-Die OpenSource-Firmware und FW-Mods dienen rein experimentellen Zwecken und nichts weiter.
+Die OpenSource-Firmware und FW-Mods sind ausschließlich für experimentelle Zwecke gedacht und sollten in keiner anderen Weise genutzt werden.
 
-BENUTZER, die sie verwenden, sollten nicht auf EINEM Band senden, für das sie keine Lizenz besitzen oder für das sie nicht autorisiert sind. Jeder, der das tut, wird 
-1) Verstöße gegen die GESETZE, die die Nutzung der jeweiligen Bänder regeln, was zu einer Verhaftung, Geldstrafe und/oder Gefängnis führen kann, was sich auch auf die Nutzung durch rechtmäßige NUTZER auswirkt
-2) Die Verwendung einiger Bänder (z. B. Airband) könnte leichtfertig Leben gefährden und zur Verletzung oder zum Tod einer Person führen.
-Bitte verwenden Sie sie NICHT zu experimentellen Zwecken und im Einklang mit den Gesetzen Ihres jeweiligen Landes.
+Benutzer, die diese Firmware verwenden, sollten keinesfalls auf Frequenzbändern senden, für die sie keine Lizenz besitzen oder für die sie nicht autorisiert sind. 
 
-Die Entwickler übernehmen keine Verantwortung für die Maßnahmen, die Sie über den experimentellen Einsatz hinaus ergreifen ...“
+Ein solches Verhalten kann schwerwiegende Konsequenzen haben:
+
+1. Dies kann zu Verstößen gegen die Gesetze führen, die die Nutzung dieser Frequenzbänder regulieren. Diese Verstöße können zu rechtlichen Konsequenzen wie Verhaftung, Geldstrafen und/oder Gefängnisstrafen führen. Außerdem kann dies auch die rechtmäßigen Nutzer dieser Bänder beeinträchtigen.
+
+2. In einigen Fällen, wie beispielsweise dem Airband, kann die unautorisierte Nutzung leichtfertig Menschenleben gefährden und zu Verletzungen oder sogar zum Tod von Personen führen.
+
+Wir appellieren dringend daran, diese Firmware nicht für experimentelle Zwecke zu nutzen und sich stets an die Gesetze Ihres Landes zu halten.
+
+Die Entwickler übernehmen keine Verantwortung für die Konsequenzen, die sich aus der Nutzung dieser Firmware über den rein experimentellen Gebrauch hinaus ergeben können.
