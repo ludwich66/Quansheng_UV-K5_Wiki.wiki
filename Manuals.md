@@ -12,8 +12,8 @@ Language | Orginal | Automated | Improved
 🇷🇺 |   | [Auto_Русский](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/Manual/UV-5K_Manual_K5-1.en.ru.pdf) | [Инструкция русская версия](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/Manual/Руководство_Quansheng_UV_K5%20исправлен2.pdf)
 🇹🇷 |   | [Auto_Türkçe](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/Manual/UV-5K_Manual_K5-1.en.tr.pdf) | 
 
-Source Flaggs: https://www.welt-flaggen.de/emoji
-
+Source Flaggs: www.welt-flaggen.de/emoji
+Translation: www.onlinedoctranslator.com
 # Appendix
 * [Manual_Appendix_CTCSS-Frequencies](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Manual_Appendix_CTCSS-Frequencies)
 * [Manual_Appendix_DCS-Codes](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Manual_Appendix_DCS-Codes)
