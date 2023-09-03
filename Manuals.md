@@ -1,6 +1,6 @@
 # Manuals
 
-Language | Orginal | Automated | _Improved
+Language | Orginal | Automated | Improved
 -- | -- | -- | --
 🇨🇳 | -- | -- | --
 🇩🇪 |   | [Auto_Deutsch](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/Manual/UV-5K_Manual_K5-1.en.de.pdf)| [Man_DEU](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Manual_DE)
