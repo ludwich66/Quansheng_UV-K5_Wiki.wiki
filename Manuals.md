@@ -5,7 +5,7 @@
 🇨🇳 | [CHN K5-3](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/Manual/QS_ORG_K5_CHN__说明书%20uv-K5-3%20Z（10X9.5cm）230227.pdf)| -- | --
 🇩🇪 |   | [Auto_Deutsch](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/Manual/UV-5K_Manual_K5-1.en.de.pdf)| [Man_DEU](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Manual_DE)
 🇪🇸 |   | [Auto_Español](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/Manual/UV-5K_Manual_K5-1.en.es.pdf)|  
-🇬🇷 |   | [Auto_Greek](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/Manual/UV-5K_Manual_K5-1.en.el.pdf)|  
+🇬🇷 |   | [Auto_Greek](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/Manual/UV-K5_Manual_K5-1.en.el.pdf|  
 🇮🇹 |   | [Auto_Italien](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/Manual/UV-5K_Manual_K5-1.en.it.pdf)<br> | [Versione italiana di Sirio](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Manual_IT)
 🇫🇷 |   | [Auto_Français](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/Manual/UV-5K_Manual_K5-1.en.fr.pdf) |  
 🇬🇧🇺🇸 | [ENG K5-1](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/Manual/UV-5K_Manual_K5-1.en.en.org.pdf) |  | [Man_ENG](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Manual_EN)
