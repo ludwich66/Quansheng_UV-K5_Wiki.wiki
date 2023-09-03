@@ -13,7 +13,7 @@ I try to name sources as possible, but often I can't assign who was diligent. Co
 ## [Links to many people working on the UV-K5](https://github.com/ludwich66/Quansheng_UV-K5_Wiki)
 
 ## [🐸📝 UV-K5 Family Wiki-News]
-* [2023-09-03 New ordert Manual Page, Added more Languages](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Manuals)
+* [2023-09-03 New arranged Manual Page, Added more Languages](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Manuals)
 * [2023-09-01 Added more Auto-Translated-Manuals, ITA-Manual](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Manual_Auto%E2%80%90Translated)
 * [2023-08-30 Parts Overview Rev.28 - PA-KC, Part-Labels](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Parts---Teile)
 * [2023-08-28 Parts Overview Rev.27 - Keypad](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Parts---Teile)
