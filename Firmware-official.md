@@ -4,12 +4,12 @@ https://github.com/amnemonic/Quansheng_UV-K5_Firmware
 
 Date       | Firmware-Updater | Firmware_Version | Programming software
 --         | --               | --               | --
-           |                  | [k5_2.01.17](https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/firmware/k5_v2.01.17_publish.bin)      |  
-2023/<05   | 1.1.11           | [k5_2.01.19](https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/firmware/k5_v2.01.19_publish.bin)       |  
-2023/05    | 1.1.11           | [k5_2.01.23](https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/firmware/k5_v2.01.23_publish.bin)       | V1.0.38 2023-02-11 07:49:36
-?          | n/a              | [k5_2.01.25](https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/firmware/k5_v2.01.25_publish.bin)      | Not released, dumped from device
-2023/05/09 | 1.1.12           | [k5_2.01.26](https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/firmware/k5_v2.01.26_publish.bin)	      | V1.0.38
-2023/07/08 | 1.1.12           | [k5_2.01.27](https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/firmware/k5_v2.01.26_publish.bin)	      | Not released V1.0.38
+           |                  | [k5_2.01.17](https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/firmware/k5_v2.01.17_publish.bin)      | (UV-K5) 
+2023/<05   | 1.1.11           | [k5_2.01.19](https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/firmware/k5_v2.01.19_publish.bin)       | (UV-K5) 
+2023/05    | 1.1.11           | [k5_2.01.23](https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/firmware/k5_v2.01.23_publish.bin)       | (UV-K5) V1.0.38 2023-02-11 07:49:36
+?          | n/a              | [k5_2.01.25](https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/firmware/k5_v2.01.25_publish.bin)      | (UV-K5) Not released, dumped from device
+2023/05/09 | 1.1.12           | [k5_2.01.26](https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/firmware/k5_v2.01.26_publish.bin)	      |(UV-K5) V1.0.38
+2023/07/08 | 1.1.12           | [k5_2.01.27](https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/firmware/k5_v2.01.26_publish.bin)	      |  (UV-K5)Not released V1.0.38
 n/a  | 1.1.12 | [k5_3.00.10](https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/firmware/k5_v3.00.10_flashable.bin) | Not released, dumped from device (UV-K6) 
 n/a | 1.1.12 | [k5_4.00.01](https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/firmware/k5_v4.00.01_flashable.bin) | Not released, dumped from device (UV-5R PLUS)
 2023-09-02   | 1.1.12           | [k5_2.01.31](https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/firmware/k5_v2.01.31_publish.bin)       | (UV-K5)
