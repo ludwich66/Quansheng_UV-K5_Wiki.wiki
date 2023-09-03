@@ -10,7 +10,7 @@
 🇫🇷 |   | [Auto_Français](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/Manual/UV-5K_Manual_K5-1.en.fr.pdf) |  
 🇬🇧🇺🇸 | [ENG K5-1](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/Manual/UV-5K_Manual_K5-1.en.en.org.pdf) |  | [Man_ENG](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Manual_EN)
 🇵🇱 |   | [Auto_Polski](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/Manual/UV-5K_Manual_K5-1.en.pl.pdf) |  
-🇵🇹 |   | [Auto_Português](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/Manual/UV-5K_Manual_K5-1.en.pl.pdf) | 
+🇵🇹 |   | [Auto_Português](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/Manual/UV-5K_Manual_K5-1.en.pt.pdf) | 
 🇷🇺 |   | [Auto_Русский](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/Manual/UV-5K_Manual_K5-1.en.ru.pdf) | [Инструкция русская версия](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/Manual/Руководство_Quansheng_UV_K5%20исправлен2.pdf)
 🇹🇷 |   | [Auto_Türkçe](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/Manual/UV-5K_Manual_K5-1.en.tr.pdf) | 
 
