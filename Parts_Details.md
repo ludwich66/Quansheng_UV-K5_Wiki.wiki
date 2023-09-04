@@ -1,7 +1,7 @@
 # Details: New Power "AWGAY" Chip PCB V1.5
 Source: Telegram EN DEV, User Avers 04-09-2023
 
-<img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/d14de98b-5711-471d-a2ae-40be4361bcc8">
+<img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/f9d6b6bb-0c44-4b40-8260-8d909768b391">
 
 
 # Details: Desoldered Keypad Matrix
