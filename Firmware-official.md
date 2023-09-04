@@ -25,5 +25,9 @@ n/a | 1.1.12 | [k5_4.00.01](https://github.com/amnemonic/Quansheng_UV-K5_Firmwar
 2023/09/02   | 1.1.12           | [k5_2.01.31](https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/firmware/k5_v2.01.31_publish.bin)     |     | (UV-K5)
 
 # Known Changes
-k5_2.01.31 turn off the highlighting while scanning
+* k5_2.01.31 
+  * turn off the highlighting while scanning
+  * Problem with DTMF Code Sending fixed<br>
+   <img width="123" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/38cc191d-139a-4527-b34a-aa0ce71558a8">
+
 
