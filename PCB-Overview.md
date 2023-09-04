@@ -3,3 +3,8 @@
 * [R51-V1.5 (first seen 09-2023)](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/PCB-V1.5)
 * [R51-V1.4](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/PCB-V1.4)
 * [R51-V1.3](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/PCB-V1.3)
+
+# PCB Differences
+* The USB-C Charge IC has been replaced elsewhere by a new component
+* Previous UV-R5Plus variants have unequipped USB charging circuits
+* Modified capacitors in the audio sector
