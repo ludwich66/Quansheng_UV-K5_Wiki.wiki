@@ -6,10 +6,8 @@ Source: Telegram EN DEV, User Avers 04-09-2023
 # Details: LCD - LED
 Source: Telegram RU, 04-09-2023
 
-<img width="400" alt="LCD-LED" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/e4c4b4d1-a597-47df-a61c-cd14bdc2104e">
 <img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/eccb9d56-8280-49e6-87de-01d83bbb2dd0">
-
-
+<img width="400" alt="LCD-LED" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/e4c4b4d1-a597-47df-a61c-cd14bdc2104e">
 
 # Details: Desoldered Keypad Matrix
 Source: Manuel Jedinger, 2023-08-26
