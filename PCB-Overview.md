@@ -8,8 +8,7 @@
 
 # Known PCB Differences
 * The USB-C Charge IC has been replaced elsewhere by a new component
-* Previous UV-R5 Plus variants have unequipped USB charging circuits
-
-[Backside](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/R1.4_K5_PLUS_Back_IMG_20230823_195503.jpg)
-
+* Previous UV-R5 Plus variants have unequipped USB charging circuits<br>
+  [Backside](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/R1.4_K5_PLUS_Back_IMG_20230823_195503.jpg)<br>
+  [Frontside](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/R1.4_K5_PLUS_Front_IMG_20230823_221443.jpg)
 * Modified capacitors in the audio sector
