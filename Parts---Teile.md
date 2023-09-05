@@ -68,11 +68,11 @@ XS5822 |   | Charge IC | 2-4 Cell Bat Charger | 2 x 4 + 1 | E SOP8 | ShenZen Ch
   | L17 | L | ?  |   |Front   |   |   |   |   |  
   | L18 | L | 4.7 nH  | Coil  |   |   |   |   |   | 
 XS5822  | U01 | Charge IC | 2-4 Cell Bat Charger | 2 x 4 + 1 | E SOP8 | ShenZen ChipSourceTek | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/XS5822_Datasheet_V1.0.pdf |   |   |   
-  | U02 |  |   |   |   |   |   |   |   |   |
-  | U03 |  |   |   |   |   |   |   |   |   |
-  | U04 |  |   |   |   |   |   |   |   |   |  
-  | U05 |  |   |   |   |   |   |   |   |   |
-  | U06 |  |   |   |   |   |   |   |   |   |
+C4  | U02 | LDO TLV700 | TLV70031DSER | 5 | SC-70, SOT | TI | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/C4_TLV700_TI_Datasheet.pdf | 1,8 V |   | 
+C4  | U03 |  |   |   |   |   |   |   |   |   |
+C4  | U04 |  |   |   |   |   |   |   |   |   |  
+C4  | U05 |  |   |   |   |   |   |   |   |   |
+C4  | U06 |  |   |   |   |   |   |   |   |   |
   | U07 |  |   |   |   |   |   |   |   |   |  
   | U08 |  |   |   |   |   |   |   |   |   |
   | U09 |  |   |   |   |   |   |   |   |   |
