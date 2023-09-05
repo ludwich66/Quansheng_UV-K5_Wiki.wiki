@@ -79,3 +79,7 @@ POWERFUL UV-s5 (UV-K5) Armenia, 8W label
 RETEVIS RA-79
 
 <img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/1167e79a-229a-40fe-8644-3398f6d20b1e">
+
+Retevis CPS 1.0 2023-02-11 07:49:36 (Read in QS Device works)
+Nice Bug in Installer<br>
+![image](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/4a5944ec-163b-49ad-97af-7ad92a9090ec)
