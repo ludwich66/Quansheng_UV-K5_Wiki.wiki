@@ -74,7 +74,7 @@ C4  | U04 |  |   |   |   |   |   |   |   |   |  
 C4  | U05 |  |   |   |   |   |   |   |   |   |
 C4  | U06 |  |   |   |   |   |   |   |   |   |
 BK4819  | U07 |  BK4819 Beken | Analog two Way Radio IC | BK4819 Beken | QFN 4x4 32 Pin |  Beken |https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/BK4819_Datasheet_V1.0.pdf |   |    
-  | U08 |  |   |   |   |   |   |   |   |   |
+AN26.0 | U8 | 26Mhz Quartz |   | 4 |   |   | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/AN26.0_TCXO_KDS_Datasheet.pdf |   |   |  
   | U09 |  |   |   |   |   |   |   |   |   |
   | U10 |  |   |   |   |   |   |   |   |   |  
   | U11 |  |   |   |   |   |   |   |   |   |
