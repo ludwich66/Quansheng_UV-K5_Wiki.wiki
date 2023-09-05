@@ -1,4 +1,5 @@
-Gabi Zaifu's Schematics<br>
+Gabi Zafiu's Schematics, 
+Source: Telegram DEV EN Chanel<br>
 https://t.me/quansheng_uvk5_en_dev/22/3076
 
 
