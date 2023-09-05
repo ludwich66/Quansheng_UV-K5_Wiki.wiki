@@ -12,7 +12,7 @@ Label | Typ | Web
 <img width="260" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/c3f098ed-3405-4717-8049-de5bd1a8273f">  |Handytron UV-K9<br>UV-K5 | https://handytron.com/es/emisoras/walkies-vhf-uhf/uv-k9-handytron-walkie-vhf-uhf-5-watts-am-airband-receiver-scrambler-200-ch
 <img width="260" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/1e97d783-bee6-4cdf-9636-92e6d900760f">  | SCOM FC9 Pro<br>UV-K6 = UV-K5(8) | 07/2023 Indonesian 399000 rupiah
 <img width="260" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/51f9a569-f022-498e-b32a-8b1f56ccff92">| HT Berlin BL-558<br>UV-K5 | 07/2023 Berlin Audio Teknologi Indonesia, Jakarta
-<img width="260" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/212114ef-950a-4c6f-a0a5-023469d14a13">| Retevis RA79<br>UV-K5 | 08/2023 https://www.youtube.com/watch?v=bWAvj3Whovg
+<img width="260" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/212114ef-950a-4c6f-a0a5-023469d14a13">| Retevis RA79<br>UV-K5 | With USB-A Cradle! 08/2023 https://www.youtube.com/watch?v=bWAvj3Whovg
 <img width="260" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/01f4a366-f091-4e0a-aed8-4fef9fa479b5">| WEIERWEI UV-5R<br>UV-K5 | 08/2023 https://www.weierwei.co.id (fake same number is Baofengclone?)
 <img width="260" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/0fade601-116b-4064-96fc-3ad93f5d722a">|CAMELOCH UV-K5 | 18/08/2023 CAMOLECH Radio Store cn
 
