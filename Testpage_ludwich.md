@@ -74,3 +74,8 @@ POWERFUL UV-s5 (UV-K5) Armenia, 8W label
 
 
 <img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/b6fc6d11-6e96-4a10-92c8-bc1f47118319">
+
+***
+RETEVIS RA-78
+
+<img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/1167e79a-229a-40fe-8644-3398f6d20b1e">
