@@ -1,5 +1,7 @@
 TX-Path
 
+Source: Githubuser: 2ftg, Telegram User: Ismo OH2FTG
+
 Is it last Version?
 I like to post the current version as PDF/KiCad_SCH. (The creator should please provide a version number/date to avoid confusion - thanks)
 
