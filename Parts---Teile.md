@@ -67,7 +67,7 @@ XS5822 |   | Charge IC | 2-4 Cell Bat Charger | 2 x 4 + 1 | E SOP8 | ShenZen Ch
   | L16 | L | 55.6nH  | N7  |   |   |   |   |V1.5  N4 |  
   | L17 | L | ?  |   |Front   |   |   |   |   |  
   | L18 | L | 4.7 nH  | Coil  |   |   |   |   |   | 
-  | U01 |  |   |   |   |   |   |   |   |   |  
+XS5822  | U01 | Charge IC | 2-4 Cell Bat Charger | 2 x 4 + 1 | E SOP8 | ShenZen ChipSourceTek | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/XS5822_Datasheet_V1.0.pdf |   |   |   
   | U02 |  |   |   |   |   |   |   |   |   |
   | U03 |  |   |   |   |   |   |   |   |   |
   | U04 |  |   |   |   |   |   |   |   |   |  
