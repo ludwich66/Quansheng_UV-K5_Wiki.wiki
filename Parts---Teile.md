@@ -77,11 +77,11 @@ BK4819  | U07 |  BK4819 Beken | Analog two Way Radio IC | BK4819 Beken | QFN 4x
 AN26.0 | U8 | 26Mhz Quartz |   | 4 |   |   | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/AN26.0_TCXO_KDS_Datasheet.pdf |   |   |  
 DP32G030 | U9 | Microcontroler |   |   |   | Action Dynamic Tech.(HK) Trading Co. |   |   |   |  
 BL24C64 | U10 | EEPROM | Two-wire Serial EEPROM | 2x4 | JEDEC SOIC | Shanghai Belling Corp., Ltd | 
-Q533 | U11 | LDO 3v3 | MD53U33  | 3 | [SOT89](https://en.wikipedia.org/wiki/Small-outline_transistor#SOT89-3)| Shanghai-Mingda-Microelectronics | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/Q533_Shanghai-Mingda-Microelectronics-MD53U33_C111686.pdf | 3,3V | 500mA  |<img width="142" alt="Q533" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/b743a5e2-7bef-4da2-8635-0512787b4cf0">
-  | U12 |  |   |   |   |   |   |   |   |   |
-  | U13 |  |   |   |   |   |   |   |   |   |  
-  | U14 |  |   |   |   |   |   |   |   |   |
-  | U15 |  |   |   |   |   |   |   |   |   |
+  | U11 |  |   |   |   |   |   |   |   |   |
+Q533 | U12 | LDO 3v3 | MD53U33  | 3 | [SOT89](https://en.wikipedia.org/wiki/Small-outline_transistor#SOT89-3)| Shanghai-Mingda-Microelectronics | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/Q533_Shanghai-Mingda-Microelectronics-MD53U33_C111686.pdf | 3,3V | 500mA  |<img width="142" alt="Q533" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/b743a5e2-7bef-4da2-8635-0512787b4cf0">
+LN4898 | U13   | AudioAmpl. | Natlinear LN4898 | 2 x 4 | SOP8 | Natlinear | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/LN4898_Datasheet.pdf | 1W |   |  
+BK1080 | U14 | FM Receiver IC V2.7 | BK1080 Beken | 2x4 |   | Beken | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/BK1080_Datasheet_V2.7.pdf |   |   |  
+O4S | U15 | SoundSamples?? |   | 2x4 |   |   |   |   |   |  
 24 | Q01 |  |   |   |   |   |   |   |   |   |  
 24 | Q02 |  |   |   |   |   |   |   |   |   |
 2301A | Q03 |  |   |   |   |   |   |   |   |   |
