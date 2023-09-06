@@ -91,3 +91,8 @@ WEIRCOM UV-5R (UV-K5)
 <img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/70dd360c-9301-402d-9128-3af58670bffa">
 
 <img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/2c9ce54f-1696-41c5-b9c5-863de90fd91f">
+
+***
+ICOM (facebookpage)
+
+<img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/d67d7857-f635-48fe-8ae0-fec5abbcbe61">
