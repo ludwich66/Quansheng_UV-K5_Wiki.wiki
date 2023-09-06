@@ -83,3 +83,11 @@ RETEVIS RA-79
 Retevis CPS 1.0 2023-02-11 07:49:36 (Read in QS Device works)
 Nice Bug in Installer<br>
 ![image](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/4a5944ec-163b-49ad-97af-7ad92a9090ec)
+
+***
+
+WEIRCOM
+
+<img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/70dd360c-9301-402d-9128-3af58670bffa">
+
+<img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/2c9ce54f-1696-41c5-b9c5-863de90fd91f">
