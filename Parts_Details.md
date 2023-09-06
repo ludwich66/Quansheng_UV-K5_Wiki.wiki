@@ -1,3 +1,12 @@
+# Details: X-Ray Partview PCB V1.4
+Source: 2023-09-06<br>
+Gabriele, Pictures<br>
+Andrej, Merging<br>
+Manuel, Values<br>
+**ludwich**, Arrangement <br>
+![](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/QS_UV_K5_X-RAY_export_30.png)
+
+
 # Details: New Power Chip "AWGAY" PCB V1.5
 Source: Telegram EN DEV, User Avers 04-09-2023
 
