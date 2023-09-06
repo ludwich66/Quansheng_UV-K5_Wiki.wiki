@@ -13,6 +13,7 @@ I try to name sources as possible, but often I can't assign who was diligent. Co
 ## [Links to many people working on the UV-K5](https://github.com/ludwich66/Quansheng_UV-K5_Wiki)
 
 ## [🐸📝 UV-K5 Family Wiki-News]
+* [2023-09-06 More Parts labeled](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Parts---Teile)
 * [2023-09-05 Parts Overview Updated](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Parts---Teile)
 * [2023-09-04 Added X-Ray PCB_V1.4 View](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/PCB-V1.4)
 * [2023-09-04 Detail-Picture of new Powerchip](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Parts_Details#details-new-power-awgay-chip-pcb-v15)
