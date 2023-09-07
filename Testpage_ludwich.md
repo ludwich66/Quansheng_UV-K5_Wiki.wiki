@@ -56,7 +56,7 @@ https://shopee.co.id/WEIERWEI-UV-5R-i.106102461.18789152972?sp_atk=ed3d01ae-17c2
 # Comoflage UV-K5
 
 <img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/e265723c-10f6-4558-b85c-2f50279eccec">
-
+<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Testpage_ludwich#comoflage-uv-k5">
 ***
 # RADTEL RT-600 (UV-5R PLUS)
 with UCB-C?
