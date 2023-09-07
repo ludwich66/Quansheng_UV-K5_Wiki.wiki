@@ -15,11 +15,8 @@ Label | Part | Typ | Name | Pin | Case | Manufacturer | Datasheet-Link | Param1 
 
 ***
 
-***
-Data from 06-09-2023  unchecked ludwich / manuel
-***
 
-***
+Data from 06-09-2023  unchecked ludwich / manuel
 
 
 Label | Part | Typ | Name | Pin | Case | Manufacturer | Datasheet-Link | Param1 | Param2 | Param3
@@ -442,7 +439,7 @@ Frontside | 564 |   |   |   |   |   |   |   |   |  
 Frontside | 565 |   |   |   |   |   |   |   |   |  
 Frontside | 566 |   |   |   |   |   |   |   |   |  
 Frontside | 567 |   |   |   |   |   |   |   |   |  
-Frontside | 568 |   |   |   |   |   |   |   |   |  
+Frontside | 568 | R  | 0.5Ω  |   |   |   |   |   |   |  
 Frontside | 569 |   |   |   |   |   |   |   |   |  
 Frontside | 570 |   |   |   |   |   |   |   |   |  
 Frontside | 571 |   |   |   |   |   |   |   |   |  
