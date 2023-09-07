@@ -13,7 +13,7 @@ Label | Part | Typ | Name | Pin | Case | Manufacturer | Datasheet-Link | Param1 
 24 |   | Transistor PNP | DTC114ECA | 3 | SOT23 |   | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/24_DTC114ECA_Galaxy%20Electrical.pdf |   |   |  
 2TY |   | PNP | S8550 | 3 |   |   | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/S8550-2TY-PNP_Datasheet.pdf |   |   |  
 AN26.0 |   | 26Mhz Quartz |   | 4 |   |   | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/AN26.0_TCXO_KDS_Datasheet.pdf |   |   |  
-AO8814 |   | Mosfet |   |   |   | Alpha & Omega Semiconductor, Ltd. | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/AO8814_AlphaOmegaSemiconductors.pdf |   |   |  
+AO8814 | Accu  | Mosfet |   |   |   | Alpha & Omega Semiconductor, Ltd. | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/AO8814_AlphaOmegaSemiconductors.pdf |   |   |  
 AWGAY | on PCB V1.5 | Power?? |   |   |   | ?. | [Details](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Parts_Details#details-new-power-awgay-chip-pcb-v15) |   |   |  
 BK1080 |   | FM Receiver IC V2.7 | BK1080 Beken | 2x4 |   | Beken | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/BK1080_Datasheet_V2.7.pdf |   |   |  
 BK1080 |   | FM Receiver IC V2.1 | BK1080 Beken | 2x4 |   | Beken | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/BK1080_Datasheet_V2.1.pdf |   |   |  
@@ -498,7 +498,8 @@ Label | Part | Typ | Name | Pin | Case | Manufacturer | Datasheet-Link | Param1 
 24 |   | Transistor PNP | DTC114ECA | 3 | SOT23 |   | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/24_DTC114ECA_Galaxy%20Electrical.pdf |   |   |  
 2TY |   | PNP | S8550 | 3 |   |   | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/S8550-2TY-PNP_Datasheet.pdf |   |   |  
 AN26.0 |   | 26Mhz Quartz |   | 4 |   |   | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/AN26.0_TCXO_KDS_Datasheet.pdf |   |   |  
-AO8814 |   | Mosfet |   |   |   | Alpha & Omega Semiconductor, Ltd. | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/AO8814_AlphaOmegaSemiconductors.pdf |   |   |  
+AO8814 |Accu   | Mosfet |   |   |   | Alpha & Omega Semiconductor, Ltd. | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/AO8814_AlphaOmegaSemiconductors.pdf |   |   |  
+242330 | Accu | Controller? |   |   |   | |  |   |   | 
 AWGAY | on PCB V1.5 | Power?? |   |   |   | ?. | Details |   |   |  
 BK1080 |   | FM Receiver IC V2.7 | BK1080 Beken | 2x4 |   | Beken | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/BK1080_Datasheet_V2.7.pdf |   |   |  
 BK1080 |   | FM Receiver IC V2.1 | BK1080 Beken | 2x4 |   | Beken | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/BK1080_Datasheet_V2.1.pdf |   |   |  
