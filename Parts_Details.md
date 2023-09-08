@@ -1,7 +1,6 @@
 # Details: Speaker "Crystal" 💎 Sound (16Ω, 1W, 35mm Dia)
 Source: 2023-09-08<br>
-RU Telegram Channel <img width="116" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/92aa0701-97c9-4a43-a456-2eeab65c6877">
-
+RU Telegram Channel Евгений Евгений<br>
 <img width="335" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/e50f309c-b83b-41f0-84fc-6ba043fdb682">
 <img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/b0a4e870-9ebd-4a71-b4a7-3f75fc455cf1">
 <br>
