@@ -4,6 +4,10 @@
 * [R51-V1.4](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/PCB-V1.4)
 * [R51-V1.3](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/PCB-V1.3)
 
+
+46 x 94 mm
+4 Layer 
+
 --> See Detail and Parts
 
 # Known PCB Differences
