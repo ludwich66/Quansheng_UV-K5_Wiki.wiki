@@ -9,7 +9,7 @@
 # PCB Data
 Size: 46 x 94 mm<br>
 Layer: 4<br>
-Thickness: 0.95mm
+Thickness: 0.9 5mm
 
 --> See Detail and Parts
 
