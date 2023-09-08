@@ -6,7 +6,7 @@ RU Telegram Channel
 <img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/197dbe31-239b-4078-a09e-688b49bce1be">
 <img width="335" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/e50f309c-b83b-41f0-84fc-6ba043fdb682">
 <img width="390" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/6eb30668-9798-43f8-b3a1-76afd1e4c8b1">
-<img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/4031ce96-7302-4f5e-b03c-41d835e79f2a">
+<img width="380" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/4031ce96-7302-4f5e-b03c-41d835e79f2a">
 
 
 # Details: X-Ray Partview PCB V1.4
