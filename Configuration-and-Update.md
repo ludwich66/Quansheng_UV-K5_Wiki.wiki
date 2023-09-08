@@ -13,6 +13,10 @@ Official UV-K5(8) aka UV-K6 downloads page: [Chinese](http://qsfj.com/support/do
 Official UV-K5(8) aka UV-K6 product page: [Chinese](http://qsfj.com/products/3268) | [English](http://en.qsfj.com/products/3268)
 
 ***
+QS Blog
+
+https://cn.linkedin.com/company/quanshengradios
+***
 
 CHIRP
 
