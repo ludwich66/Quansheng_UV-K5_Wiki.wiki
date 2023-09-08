@@ -433,7 +433,7 @@ Frontside | 542 |   |   |   |   |   |   |   |   |  
 Frontside | 543 |   |   |   |   |   |   |   |   |  
 Frontside | 544 |   |   |   |   |   |   |   |   |  
 Frontside | 545 |   |   |   |   |   |   |   |   |  
-Frontside | 546 |   |   |   |   |   |   |   |   |  
+Frontside | 546 | R  | 470Ω |   |   |   |   |   |   |  
 Frontside | 547 |   |   |   |   |   |   |   |   |  
 Frontside | 548 |   |   |   |   |   |   |   |   |  
 Frontside | 549 |   |   |   |   |   |   |   |   |  
