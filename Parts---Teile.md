@@ -377,11 +377,11 @@ Frontside | 506 |   |   |   |   |   |   |   |   |  
 Frontside | 507 |   |   |   |   |   |   |   |   |  
 Frontside | 508 |   |   |   |   |   |   |   |   |  
 Frontside | 509 |   |   |   |   |   |   |   |   |  
-Frontside | 510 |   |   |   |   |   |   |   |   |  
+Frontside | 510 | R  | 0Ω  |   |   |   |   |   |   |  
 Frontside | 511 |   |   |   |   |   |   |   |   |  
-Frontside | 512 |   |   |   |   |   |   |   |   |  
-Frontside | 513 |   |   |   |   |   |   |   |   |  
-Frontside | 514 |   |   |   |   |   |   |   |   |  
+Frontside | 512 | R | 390Ω  |   |   |   |   |   |   |  
+Frontside | 513 | R | 390Ω  |   |   |   |   |   |   |  
+Frontside | 514 | R | 390Ω  |   |   |   |   |   |   |  
 Frontside | 515 |   |   |   |   |   |   |   |   |  
 Frontside | 516 |   |   |   |   |   |   |   |   |  
 Frontside | 517 |   |   |   |   |   |   |   |   |  
@@ -419,7 +419,7 @@ Frontside | 548 |   |   |   |   |   |   |   |   |  
 Frontside | 549 |   |   |   |   |   |   |   |   |  
 Frontside | 550 |   |   |   |   |   |   |   |   |  
 Frontside | 551 |   |   |   |   |   |   |   |   |  
-Frontside | 552 |   |   |   |   |   |   |   |   |  
+Frontside | 552 | R | 0R |   |   |   |   |   |   |  
 Frontside | 553 |   |   |   |   |   |   |   |   |  
 Frontside | 554 |   |   |   |   |   |   |   |   |  
 Frontside | 555 |   |   |   |   |   |   |   |   |  
