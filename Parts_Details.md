@@ -10,6 +10,8 @@ RU Telegram Channel <img width="116" alt="image" src="https://github.com/ludwich
 <br>
 <img width="380" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/4031ce96-7302-4f5e-b03c-41d835e79f2a">
 
+Sound Hardware Mods see https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Hardware_Mods#1-sound
+
 # Details: X-Ray Partview PCB V1.4
 Source: 2023-09-06<br>
 Gabriele, Pictures<br>
