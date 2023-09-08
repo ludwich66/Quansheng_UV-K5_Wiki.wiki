@@ -2,8 +2,8 @@ Configuration & Programming Software (CPS)
 
 Version | Device | Dat
 -- | -- | --
-1.038 | K5 | 3
-1.040 | K6 | 23-05-2023
+1.0.38 | K5 | 3
+1.0.40 | K6 | 23-05-2023
 
 
 ***
