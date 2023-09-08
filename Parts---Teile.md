@@ -383,7 +383,7 @@ Backside | 244 | R | 1kΩ |   |   |   |   |   |   |  
 Backside | 245 | R | 1kΩ |   |   |   |   |   |   |  
 Backside | 246 | C | 1nF |   |   |   |   |   |   |  
 Backside | 247 | not exist |   |   |   |   |   |   |   |  
-Backside | 248 | R |   | USB-C |   |   |   |   |   |  
+Backside | 248 | R | 620kΩ | USB-C |   |   |   |   |   |  
 Backside | 249 | R | 100k | USB-C |   |   |   |   |   |  
 Backside | 250 | R | 5k | USB-C |   |   |   |   |   |  
 Backside | 251 | R | 20k | USB-C |   |   |   |   |   |  
