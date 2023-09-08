@@ -59,6 +59,26 @@ WL |   | Zenerdiode 1,2V | PZU12*A/DG | 2 |   | NXP |   | 1,2V |   |  
 XS5822 |   | Charge IC | 2-4 Cell Bat Charger | 2 x 4 + 1 | E SOP8 | ShenZen ChipSourceTek | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/XS5822_Datasheet_V1.0.pdf |   |   |  
 AEC |   | Speaker |   |   |   | AEC | https://www.youtube.com/watch?v=RkBp0VZXWgU | Dia 36mm | 16Ω/1W |  
 Label | Part | Typ | Name | Pin | Case | Manufacturer | Datasheet-Link | Param1 | Param2 | Param3
+TY | D01 | D |   |   |   |   |   |   |   |  
+TY | D02 |   |   |   |   |   |   |   |   |  
+TY | D03 |   |   |   |   |   |   |   |   |  
+UD | D04 |   |   |   |   |   |   |   |   |  
+TY | D05 |   |   |   |   |   |   |   |   |  
+UD | D06 |   |   |   |   |   |   |   |   |  
+TY | D07 |   |   |   |   |   |   |   |   |  
+TY | D08 |   |   |   |   |   |   |   |   |  
+SS14 | D09 | SD |   |   |   |   |   |   |   |  
+UD | D10 |   |   |   |   |   |   |   |   |  
+UD | D11 |   |   |   |   |   |   |   |   |  
+UD | D12 |   |   |   |   |   |   |   |   |  
+WA | D13 | ZD |   |   |   |   |   |   |   |  
+SS14 | D14 | SD |   |   |   |   |   |   |   |  
+WL | D15 | ZD |   |   |   |   |   |   |   |  
+UD | D16 |   |   |   |   |   |   |   |   |  
+UD | D17 |   |   |   |   |   |   |   |   |  
+UD | D18 |   |   |   |   |   |   |   |   |  
+UD | D19 |   |   |   |   |   |   |   |   |  
+UD | D20 |   |   |   |   |   |   |  
   | L1 | L | 9nH | N2 |   |   |   |   | V1.5 N3 |  
   | L2 | L | ? |   |   |   |   |   |   |  
   | L3 | L | 17.7nH | N4 |   |   |   |   |   |  
