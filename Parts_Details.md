@@ -1,3 +1,13 @@
+# Details: Speaker "Crystal" 💎 Sound
+Source: 2023-09-08<br>
+RU Telegram Channel 
+<img width="116" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/92aa0701-97c9-4a43-a456-2eeab65c6877">
+<br>
+<img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/197dbe31-239b-4078-a09e-688b49bce1be">
+<img width="335" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/e50f309c-b83b-41f0-84fc-6ba043fdb682">
+<img width="390" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/6eb30668-9798-43f8-b3a1-76afd1e4c8b1">
+
+
 # Details: X-Ray Partview PCB V1.4
 Source: 2023-09-06<br>
 Gabriele, Pictures<br>
