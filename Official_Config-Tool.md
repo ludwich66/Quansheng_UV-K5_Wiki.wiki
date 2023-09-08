@@ -1,4 +1,4 @@
-CPS
+Configuration & Programming Software (CPS)
 
 Version | Device | Dat
 -- | -- | --
