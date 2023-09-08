@@ -5,9 +5,12 @@
 * [R51-V1.3](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/PCB-V1.3)
 
 
-46 x 94 mm
 
-4 Layer 
+# PCB Data
+Size: 46 x 94 mm
+Layer: 4
+Thickness: 0.95mm
+
 
 --> See Detail and Parts
 
