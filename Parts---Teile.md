@@ -290,7 +290,7 @@ Backside | 151 | C | 1nF |   |   |   |   |   |   |  
 Backside | 152 | R | 1k |   |   |   |   |   |   |  
 Backside | 153 |   | n.c. |   |   |   |   |   |   |  
 Backside | 154 | C | 1nF |   |   |   |   |   |   |  
-Backside | 155 | C | 120nF |   |   |   |   |   |   |  
+Backside | 155 | R | 1kΩ |   |   |   |   |   |   |  
 Backside | 156 | C | ?,L |   |   |   |   |   |   |  
 Backside | 157 | C | 1,2µF |   |   |   |   |   |   |  
 Backside | 158 | R | 1k |   |   |   |   |   |   |  
