@@ -1,3 +1,16 @@
+# Details: Eagle Eye Manuel presents "Inside-Views"
+Source: 2023-09-09<br>
+Manuel <br>
+
+![Inside_BK1080](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/563e4229-e0f3-4a40-b387-5cab439444d2)
+BK1080
+***
+![Inside_O4S](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/63365e90-02b0-4965-83cc-e3febd9e7ebb)
+O4S (Sound)
+***
+![Inside_xx](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/e7d6bb86-f4ff-4fea-b7b7-3da37e724714)
+xx?
+
 # Details: Speaker "Crystal" 💎 Sound (16Ω, 1W, 35mm Dia)
 Source: 2023-09-08<br>
 RU Telegram Channel Евгений Евгений<br>
