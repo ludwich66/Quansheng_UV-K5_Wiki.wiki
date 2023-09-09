@@ -1,6 +1,6 @@
 # Details: Eagle Eye Manuel presents "Inside-Views"
-Source: 2023-09-09<br>
-User Manuel <br>
+Source: User Manuel, 2023-09-09<br>
+ <br>
 The images were taken with an Ergolux AMC microscope at approximately 500x magnification. <br>
 The digitization was done with a Sony Alpha 7 II E-mount camera with a full-format sensor. (24.3 MP eff.)<br>
 
