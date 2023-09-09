@@ -9,7 +9,7 @@ BK1080
 O4S (Sound)
 ***
 ![Inside_xx](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/e7d6bb86-f4ff-4fea-b7b7-3da37e724714)
-xx?
+Detail of BK1080
 
 # Details: Speaker "Crystal" 💎 Sound (16Ω, 1W, 35mm Dia)
 Source: 2023-09-08<br>
