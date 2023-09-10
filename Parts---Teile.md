@@ -514,7 +514,9 @@ Frontside | 621 |   |   |   |   |   |   |   |   |  
 Frontside | 622 | LED4 | White LED |   |   | 5mm classic LED |   |  
 
 ***
-
+Folgend Version 2023-09-10
+Zu Partview 34
+zu Prüfen
 ***
 
 Label | Part | Typ | Name | Pin | Case | Manufacturer | Datasheet-Link | Param1 | Param2 | Param3
