@@ -6,7 +6,7 @@ The digitization was done with a Sony Alpha 7 II E-mount camera with a full-form
 ***
 
 ![Audio_Mirco](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/91c35475-fe61-4757-99b5-f547b4c15382)
-LN4898
+O4S
 ***
 ![Inside_BK1080](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/563e4229-e0f3-4a40-b387-5cab439444d2)
 BK1080
