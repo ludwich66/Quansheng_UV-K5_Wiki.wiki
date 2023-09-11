@@ -913,7 +913,7 @@ Frontside | 514 | R | 390Ω |   |   |   |   |   |   |  
 Frontside | 515 |   | nicht eingezeichnet |   |   |   |   |   |   |  
 Frontside | 516 |   | n.c. |   |   |   |   |   |   |  
 Frontside | 517 | R | 47kΩ |   |   |   |   |   |   |  
-Frontside | 518 |   | weg |   |   |   |   |   |   |  
+Frontside | 518 | R  | 1k |   |   |   |   |   |   |  
 Frontside | 519 | R | 3.3kΩ |   |   |   |   |   |   |  
 Frontside | 520 | C | 1nF |   |   |   |   |   |   |  
 Frontside | 521 | C | 47µF |   |   |   |   |   |   |  
