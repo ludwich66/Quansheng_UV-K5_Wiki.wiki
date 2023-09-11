@@ -1,4 +1,4 @@
-# UV-5R Plus
+# R51H-V1.0 UV-5R Plus (2 x 18650)
 Source: EN DEV Telegram Channel <br>
 User: Red Cat<br>
 <img width="400" alt="BS" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/7fb49721-8f3a-4ca4-a0b1-1ea8aabe1ece">
