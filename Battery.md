@@ -44,3 +44,23 @@ ToDo: Cut middle "Nose" to fit in Standart Socket.<br>
 
 Bigger Battery on UV-K5<br>
 <img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/fc77e4de-d0d7-493c-8436-211a0c605a47">
+
+
+*** 
+# BPK5 Battery nominal 7,2 V / 2200 mAh / 15,84 Wh 
+Source: EN DEV Telegram Channel
+User: Red Cat
+
+<img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/3b84671a-8035-406d-bd7d-8e14ad124a51">
+
+Model Number: LXD 18650-20P3
+Place of Origin: Sichuan, China
+Weight:43.0, 43.0±1g
+Battery type:Li-ion Battery
+Capacity: 2000mAh
+Nominal Voltage: 3.6V
+Discharge Ending Voltage: 2.75V
+Charge Ending Voltage: 4.20±0.05V
+Max. Continuous Discharging Current: 6A
+Max. Short Time Discharging Current: 10A
+Dimension: 18.50mm*65.20mm
