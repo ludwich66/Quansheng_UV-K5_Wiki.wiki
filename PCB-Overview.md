@@ -20,5 +20,5 @@ Thickness: 0.95 mm
   [Frontside](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/R1.4_K5_PLUS_Front_IMG_20230823_221443.jpg)
 * Modified capacitors in the audio sector
 
-# Accu PCB 
+# PCB Accu  
 * [R51H-V1.0 UV-5R Plus](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/PCB_Accu)
