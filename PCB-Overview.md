@@ -21,4 +21,5 @@ Thickness: 0.95 mm
 * Modified capacitors in the audio sector
 
 # PCB Accu  
-* [R51H-V1.0 UV-5R Plus](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/PCB_Accu)
+
+* [R51H-V1.0 UV-5R Plus](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Battery#2-bpk5-battery-nominal-dc-72-v--2200-mah--1584-wh)
