@@ -30,6 +30,7 @@ Contact and PushLook<br>
 # 2. BPK5 Battery nominal DC 7.2 V / 2200 mAh / 15,84 Wh 
 Source: EN DEV Telegram Channel<br>
 User: Red Cat<br>
+[see PCB R51H-V1.0](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/PCB_Accu#r51h-v10-uv-5r-plus-2-x-18650)
 
 <img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/3b84671a-8035-406d-bd7d-8e14ad124a51">
 <br>
