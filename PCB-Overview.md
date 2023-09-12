@@ -20,6 +20,8 @@ Thickness: 0.95 mm
   [Frontside](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/R1.4_K5_PLUS_Front_IMG_20230823_221443.jpg)
 * Modified capacitors in the audio sector
 
+***
+
 # PCB Accu  
 * [R51-V1.2 (1600mAh)](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Battery#1-bpk5-battery-nominal-dc-72-v--1600-mah--1152-wh--83-gr--154-mm-high)
 * [R51H-V1.0 (2200mAh UV-5R Plus)](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Battery#2-bpk5-battery-nominal-dc-72-v--2200-mah--1584-wh)
