@@ -1,6 +1,7 @@
 # 1. Sound
 
 <img width="600" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/7e408fac-2379-46d8-a14e-c20e10f2b681">
+<br>
 <img width="226" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/1966ea51-a752-442b-9111-7994c802b85f">
 <br>
 
