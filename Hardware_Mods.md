@@ -53,3 +53,7 @@ Soldersite  | **GND**| Vbus | **CC** | SBU | bD- | aD+ | aD- | bD+ | **CC**  | 
 
 
 ↧↥ ⇅ 
+# USB-C Mod with Custom Made Flex-PCB
+Source: Telegram, 2023-09-11
+User: Matt
+<img width="600" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/e73ad10c-0d25-4bda-bcbf-4dd7bc76af3b">
