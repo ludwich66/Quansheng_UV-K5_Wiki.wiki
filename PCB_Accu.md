@@ -4,7 +4,7 @@ User: ? <br>
 <img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/92e119d8-3541-409e-9eef-10c148b53443">
 <img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/44cf4c62-4443-4b45-8acf-75ff0d1a9001">
 
-# R51H-V1.0 UV-5R Plus (2 x 18650)
+# R51H-V1.0 UV-5R Plus (2200mAh Accu, 2 x 18650)
 Source: EN DEV Telegram Channel, 2023-09-11 <br>
 User: Red Cat<br>
 [BPK5 battery-nominal-7.2V /2200-mAh](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Battery#bpk5-battery-nominal-72-v--2200-mah--1584-wh)<br>
