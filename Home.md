@@ -13,6 +13,7 @@ I try to name sources as possible, but often I can't assign who was diligent. Co
 ## [Links to many people working on the UV-K5](https://github.com/ludwich66/Quansheng_UV-K5_Wiki)
 
 ## [🐸📝 UV-K5 Family Wiki-News]
+* [2023-09-11 More Parts on Frontside labeled](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Parts---Teile)
 * [2023-09-10 New Accu PCB UV-5R "2 x18650" ](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/PCB_Accu#r51h-v10-uv-5r-plus-2-x-18650)
 * [2023-09-10 More Parts labeled](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Parts---Teile#overview-picture)
 * [2023-09-08 Manuel looks inside](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Parts_Details/_edit#details-eagle-eye-manuel-presents-inside-views)
