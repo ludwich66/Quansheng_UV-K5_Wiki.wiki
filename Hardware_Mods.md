@@ -24,7 +24,7 @@ BK7IKD<br>
 <br>
 [YT-Video "Quansheng uv-k5 - audio Hi-Cut (1nF capacitor) hardware mod. AirBand test." from Andrzej Kuczwara](https://www.youtube.com/watch?v=j4ccuYOg2NU)
 <br>
-# 2. Add possiblity to use USB-PD-Cable (USB-C-to-USB-C) <br> or USB-A-to-USB-C-Cable
+# 2a. Add possiblity to use USB-PD-Cable (USB-C-to-USB-C) <br> or USB-A-to-USB-C-Cable
 
 Insert 2 resistors of 5.1 kΩ each from ground to the CC pins (A5 / B5). This hack requires a good eye and good nerves ;-)<br>
 Wiring the two configuration pins CC with 5.1kΩ resistor signals the PD charger that it can apply 5V.<br> Without this resistor-combination, no voltage is applied.
@@ -53,7 +53,7 @@ Soldersite  | **GND**| Vbus | **CC** | SBU | bD- | aD+ | aD- | bD+ | **CC**  | 
 
 
 ↧↥ ⇅ 
-# USB-C Mod with Custom Made Flex-PCB
+# 2b. USB-C Mod with Custom Made Flex-PCB
 Source: Telegram, 2023-09-11
 User: Matt
 <img width="600" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/e73ad10c-0d25-4bda-bcbf-4dd7bc76af3b">
