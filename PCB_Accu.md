@@ -3,6 +3,7 @@ Source: EN DEV Telegram Channel, 2023-08-18 <br>
 User: ? <br>
 <img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/92e119d8-3541-409e-9eef-10c148b53443">
 <img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/44cf4c62-4443-4b45-8acf-75ff0d1a9001">
+<br>
 SMD: <br>
 242330<br>
 AO8814
@@ -14,7 +15,7 @@ User: Red Cat<br>
 <img width="400" alt="BS" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/7fb49721-8f3a-4ca4-a0b1-1ea8aabe1ece">
 <img width="400" alt="BS" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/beaf2ada-0fce-42f7-9025-92a1669b4911"><br>
 <img width="400" alt="BS" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/56c614f9-7fcc-4718-9745-619daccfa081">
-
+<br>
 SMD: <br>
 3JJ1<br>
 AO8814
