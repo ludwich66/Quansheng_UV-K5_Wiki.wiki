@@ -50,7 +50,7 @@ Max. Continuous Discharging Current | 6A
 Max. Short Time Discharging Current | 10A
 Dimension | 18.50mm*65.20mm
 
-
+***
 # 3. Hardware Mods & Measurements
 
 **Tests** <br>
