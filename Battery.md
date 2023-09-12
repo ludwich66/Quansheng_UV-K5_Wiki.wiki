@@ -12,6 +12,7 @@
 
 ***
 # 1. BPK5 Battery nominal DC 7.2 V / 1600 mAh / 11,52 Wh / 83 gr / 15,4 mm high
+[see PCB](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/PCB_Accu#r51-v12-1600mah-accu)<br>
 [see Schematic](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Schematic_Akku)<br>
 Battery real 7,2V / 1400mAh (see Teardown) 
 
