@@ -56,14 +56,21 @@ User: Red Cat<br>
 <br>
 <img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/29765a15-b915-450a-a5f6-a640b4a45569">
 
-Model Number: LXD 18650-20P3<br>
-Place of Origin: Sichuan, China<br>
-Weight:43.0, 43.0±1g<br>
-Battery type:Li-ion Battery<br>
-Capacity: 2000mAh<br>
-Nominal Voltage: 3.6V<br>
-Discharge Ending Voltage: 2.75V<br>
-Charge Ending Voltage: 4.20±0.05V<br>
-Max. Continuous Discharging Current: 6A<br>
-Max. Short Time Discharging Current: 10A<br>
-Dimension: 18.50mm*65.20mm<br>
+
+
+|  |  | 
+| -- | -- | 
+Model Number | LXD 18650-20P3
+Place of Origin | Sichuan, China
+Weight | 43.0, 43.0±1g
+Battery type | Li-ion Battery
+Capacity | 2000mAh
+Nominal Voltage | 3.6V
+Discharge Ending Voltage | 2.75V
+Charge Ending Voltage | 4.20±0.05V
+Max. Continuous Discharging Current | 6A
+Max. Short Time Discharging Current | 10A
+Dimension | 18.50mm*65.20mm
+
+
+
