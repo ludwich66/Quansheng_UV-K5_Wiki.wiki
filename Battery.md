@@ -22,29 +22,7 @@ Contact and PushLook<br>
 <img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/22407453-0df0-4f30-b910-53b2f2c29252"><br>
 
 
-**Tests** <br>
-measurement by ludwich (29-06-2023) <br>
-1350mAh @1A-to-6V (Fresh Akku on second charge)<br>
 
-Overcharge-Protection: todo<br>
-Deep-Discharge-Protection: 5,3V Cutoff
-
-![Akku_Discharge-Curve](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/assets/12202733/872c3f03-8eda-488f-af33-71b078159b89)
-
-(Chart from MARCOS)
-
-
-
-
-
-***
-@Matt<br>
-Mod: Usage of bigger UV-5R-Plus Battery on UV-K5(others) (normal BPK5 1600 mAh Battery)<br>
-ToDo: Cut middle "Nose" to fit in Standart Socket.<br>
-<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/9616380a-d341-4d4b-a9be-46a516ffc9a3">
-
-Bigger Battery on UV-K5<br>
-<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/fc77e4de-d0d7-493c-8436-211a0c605a47">
 
 
 *** 
@@ -73,4 +51,28 @@ Max. Short Time Discharging Current | 10A
 Dimension | 18.50mm*65.20mm
 
 
+# 3. Hardware Mods & Measurements
 
+**Tests** <br>
+measurement by ludwich (29-06-2023) <br>
+1350mAh @1A-to-6V (Fresh Akku on second charge)<br>
+
+Overcharge-Protection: todo<br>
+Deep-Discharge-Protection: 5,3V Cutoff
+
+![Akku_Discharge-Curve](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/assets/12202733/872c3f03-8eda-488f-af33-71b078159b89)
+
+(Chart from MARCOS)
+
+
+
+
+
+***
+@Matt<br>
+Mod: Usage of bigger UV-5R-Plus Battery on UV-K5(others) (normal BPK5 1600 mAh Battery)<br>
+ToDo: Cut middle "Nose" to fit in Standart Socket.<br>
+<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/9616380a-d341-4d4b-a9be-46a516ffc9a3">
+
+Bigger Battery on UV-K5<br>
+<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/fc77e4de-d0d7-493c-8436-211a0c605a47">
