@@ -15,13 +15,14 @@
 
 Battery real 7,2V / 1400mAh (see Teardown) 
 
-<img width="600" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/7f224cbe-61b1-4483-b4bf-44d9fbf58dea"><br>
+<img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/7f224cbe-61b1-4483-b4bf-44d9fbf58dea"><br>
 
 Contact and PushLook<br>
-<img width="285" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/6548909f-7290-4214-8cf7-3e7320bc5328">
-<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/22407453-0df0-4f30-b910-53b2f2c29252"><br>
+<img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/6548909f-7290-4214-8cf7-3e7320bc5328">
+<img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/22407453-0df0-4f30-b910-53b2f2c29252"><br>
 
 
+<img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/cbea6faa-4dd7-45fb-a572-f88f270c3ce5">
 
 
 
