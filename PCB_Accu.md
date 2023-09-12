@@ -1,6 +1,6 @@
 # R51-V1.2 (1600mAH Accu)
-Source: EN DEV Telegram Channel, 2023-08-18 
-User: ?
+Source: EN DEV Telegram Channel, 2023-08-18 <br>
+User: ? <br>
 <img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/92e119d8-3541-409e-9eef-10c148b53443">
 <img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/44cf4c62-4443-4b45-8acf-75ff0d1a9001">
 
