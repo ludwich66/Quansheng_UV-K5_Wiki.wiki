@@ -11,6 +11,7 @@
 <br>
 
 ***
+# 1: BPK5 Battery nominal 7,2 V / 1600 mAh / 11,52 Wh / 83 gr / 15,4 mm high
 
 Battery real 7,2V / 1400mAh (see Teardown) 
 
@@ -47,11 +48,13 @@ Bigger Battery on UV-K5<br>
 
 
 *** 
-# BPK5 Battery nominal 7,2 V / 2200 mAh / 15,84 Wh 
+# 2. BPK5 Battery nominal 7,2 V / 2200 mAh / 15,84 Wh 
 Source: EN DEV Telegram Channel<br>
 User: Red Cat<br>
 
 <img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/3b84671a-8035-406d-bd7d-8e14ad124a51">
+<br>
+<img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/29765a15-b915-450a-a5f6-a640b4a45569">
 
 Model Number: LXD 18650-20P3<br>
 Place of Origin: Sichuan, China<br>
