@@ -11,7 +11,7 @@
 <br>
 
 ***
-# 1: BPK5 Battery nominal 7,2 V / 1600 mAh / 11,52 Wh / 83 gr / 15,4 mm high
+# 1. BPK5 Battery nominal DC 7.2 V / 1600 mAh / 11,52 Wh / 83 gr / 15,4 mm high
 
 Battery real 7,2V / 1400mAh (see Teardown) 
 
@@ -48,7 +48,7 @@ Bigger Battery on UV-K5<br>
 
 
 *** 
-# 2. BPK5 Battery nominal 7,2 V / 2200 mAh / 15,84 Wh 
+# 2. BPK5 Battery nominal DC 7.2 V / 2200 mAh / 15,84 Wh 
 Source: EN DEV Telegram Channel<br>
 User: Red Cat<br>
 
