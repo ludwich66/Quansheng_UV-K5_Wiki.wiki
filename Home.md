@@ -9,7 +9,9 @@
 I have collected information about the amateur radio from various sources (Telegram Groups, You Tube, Github) and tried to bundle the information.
 I would like to thank everyone who works on this "project".
 I try to name sources as possible, but often I can't assign who was diligent. Comments and additions are welcome.
-
+<br>
+<br>
+<br>
 ## Your task (posted September 14, 2023) ToDo
 
 | | |
@@ -23,7 +25,7 @@ I try to name sources as possible, but often I can't assign who was diligent. Co
 ## [Links to many people working on the UV-K5](https://github.com/ludwich66/Quansheng_UV-K5_Wiki)
 
 ## [🐸📝 UV-K5 Family Wiki-News]
-* [2023-09-14 New high detailed X-Rays from User Aндрей / @RA3XEC](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/tree/main/hardware/X-Ray)
+* [2023-09-14 DailyTask Check UV-K5 Blockdiagram](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki#your-task-posted-september-14-2023-todo)
 * [2023-09-13 New high detailed X-Rays from User Aндрей / @RA3XEC](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/tree/main/hardware/X-Ray)
 * [2023-09-11 More Parts on Frontside labeled](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Parts---Teile)
 * [2023-09-10 New Accu PCB UV-5R "2 x18650" ](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/PCB_Accu#r51h-v10-uv-5r-plus-2-x-18650)
