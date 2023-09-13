@@ -99,3 +99,10 @@ Nice Bug in Installer<br>
 # ICOM (facebookpage)
 
 <img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/d67d7857-f635-48fe-8ae0-fec5abbcbe61">
+
+***
+KSUN UV60D
+
+<img width="182" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/9b577112-db90-405d-9e66-c367a8bb4b0d">
+
+<img width="178" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/31fd952a-09ef-45c6-a67b-3ec6e19ac78e">
