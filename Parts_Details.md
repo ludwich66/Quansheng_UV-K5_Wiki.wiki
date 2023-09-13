@@ -1,3 +1,9 @@
+# Details: PCB 1.4 Pictures from X-RAY INSPECTION SYSTEM NORDSON DAGE XD7600"
+Source: User Manuel, 2023-09-09<br>
+ <br>
+
+***
+
 # Details: Eagle Eye Manuel presents "Inside-Views"
 Source: User Manuel, 2023-09-09<br>
  <br>
