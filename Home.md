@@ -22,6 +22,7 @@ I try to name sources as possible, but often I can't assign who was diligent. Co
 <img width="800" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/Block_Diagram/Quansheng_UV-K5_Block_Diagram_v01.jpg">
 
 
+
 ## [Links to many people working on the UV-K5](https://github.com/ludwich66/Quansheng_UV-K5_Wiki)
 
 ## [🐸📝 UV-K5 Family Wiki-News]
