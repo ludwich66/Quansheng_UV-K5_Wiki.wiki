@@ -14,16 +14,16 @@ The images were taken with an Ergolux AMC microscope at approximately 500x magni
 The digitization was done with a Sony Alpha 7 II E-mount camera with a full-format sensor. (24.3 MP eff.)<br>
 ***
 
-![Audio_Mirco](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/91c35475-fe61-4757-99b5-f547b4c15382)
+<img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/91c35475-fe61-4757-99b5-f547b4c15382">
 O4S
 ***
-![Inside_BK1080](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/563e4229-e0f3-4a40-b387-5cab439444d2)
+<img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/563e4229-e0f3-4a40-b387-5cab439444d2">
 BK1080
 ***
-![Inside_O4S](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/63365e90-02b0-4965-83cc-e3febd9e7ebb)
+<img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/63365e90-02b0-4965-83cc-e3febd9e7ebb">
 O4S (Sound)
 ***
-![Inside_xx](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/e7d6bb86-f4ff-4fea-b7b7-3da37e724714)
+<img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/e7d6bb86-f4ff-4fea-b7b7-3da37e724714">
 Detail of BK1080
 
 # Details: Speaker "Crystal" 💎 Sound (16Ω, 1W, 35mm Dia)
