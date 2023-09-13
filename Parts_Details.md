@@ -12,19 +12,34 @@ Source: User Manuel, 2023-09-09<br>
  <br>
 The images were taken with an Ergolux AMC microscope at approximately 500x magnification. <br>
 The digitization was done with a Sony Alpha 7 II E-mount camera with a full-format sensor. (24.3 MP eff.)<br>
+
 ***
 
 <img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/91c35475-fe61-4757-99b5-f547b4c15382">
+<br>
 O4S
+<br>
+
 ***
+
 <img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/563e4229-e0f3-4a40-b387-5cab439444d2">
+<br>
 BK1080
+<br>
+
 ***
+
 <img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/63365e90-02b0-4965-83cc-e3febd9e7ebb">
+<br>
 O4S (Sound)
+<br>
+
 ***
+
 <img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/e7d6bb86-f4ff-4fea-b7b7-3da37e724714">
+<br>
 Detail of BK1080
+<br>
 
 # Details: Speaker "Crystal" 💎 Sound (16Ω, 1W, 35mm Dia)
 Source: 2023-09-08<br>
