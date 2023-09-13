@@ -18,6 +18,9 @@ I try to name sources as possible, but often I can't assign who was diligent. Co
 |-- | --|
 |Please check the block diagram!<br>We ask you to post corrections and improvements as an issue!| Si prega di controllare lo schema a blocchi!<br>Ti chiediamo di pubblicare correzioni e miglioramenti come problema!|
 |Пожалуйста, проверьте блок-схему!<br>Просим Вас публиковать исправления и улучшения как проблему!|¡Por favor consulte el diagrama de bloques!<br>¡Le pedimos que publique correcciones y mejoras como un problema! |
+<br>
+Block-Diagram<br>
+Source: Phil McAllan, 2023-09-13<br>
 
 <img width="800" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/Block_Diagram/Quansheng_UV-K5_Block_Diagram_v01.jpg">
 
