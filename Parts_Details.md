@@ -3,7 +3,7 @@ Source: User Aндрей / @RA3XEC, 2023-09-13<br>
  <br>
 [More X-Ray-Pictures](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/tree/main/hardware/X-Ray)
 
-![](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/X-Ray/XRay_RU1_2023-09-13.jpg)
+<img width="600" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/X-Ray/XRay_RU1_2023-09-13.jpg">
 
 ***
 
