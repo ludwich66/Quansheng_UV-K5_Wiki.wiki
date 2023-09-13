@@ -31,7 +31,7 @@ BK1080
 
 <img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/63365e90-02b0-4965-83cc-e3febd9e7ebb">
 <br>
-O4S (Sound)
+O4S
 <br>
 
 ***
