@@ -10,6 +10,5 @@ https://t.me/quansheng_uvk5_en_dev/22/3076
 ***
 Redrawn with KiCad 2023-09-09 ludwich, Partnumbering based on Partslist
 
-![image](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/8e72cafd-ac23-4ffe-977f-b013f6ddb0c1)
-
+![KiCad_13-14](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/e2bd211f-dff6-41f4-b16c-2623cc55a03b)
 
