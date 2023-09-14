@@ -45,7 +45,7 @@ NJ |   | Trans with Resistors | KRC109S | 3 | SOT-23 | KEC | https://github.com
 NP6003 |   | NMOSFET | NP6003MR | 3 | SOT-23-3L | Natlinear | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/NP6003_NP6003MR_Datasheet.pdf |   |   |  
 O4S |   | SoundSamples?? |   | 2x4 |   |   |   |   |   |  
 Q533 |   | LDO 3v3 | MD53U33 | 3 | SOT89 | Shanghai-Mingda-Microelectronics | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/Q533_Shanghai-Mingda-Microelectronics-MD53U33_C111686.pdf | 3,3V | 500mA |  
-R24 |   | Small | 2SC3356 |   | SOT-23 |   | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/R24_2SC4226_Datasheet.PDF |   |   |  
+R24 |   | NPN RF Transistor | 2SC3356 |   | SOT-23 |   | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/R24_2SC4226_Datasheet.PDF |   |   |  
 R24 |   | Big | 2SC4226 |   | SOT-323 |   | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/R24_2SC4226_Datasheet.PDF |   |   |  
 SS14 |   | Schottkydiode | SS14 | 2 | DO-214AC |   |   | 40V | 1A |  
 FG12864390-FKFW |   | LCD | FG12864390-FKFW | 12 | Modul |   |   | Hardware 132x65 px | The Firmware uses only 128x64 px |  
