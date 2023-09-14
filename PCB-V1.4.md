@@ -1,5 +1,6 @@
 # PCB V1.4
-Source: X-Ray-Picture, Gabriele, EN DEV Telegram Channel, 2023-09-04
+X-Ray-Picture<br>
+Source: Gabriele, EN DEV Telegram Channel, 2023-09-04<br>
 
 <img width="400" alt="V1.4 front" src="https://github.com/ludwich66/Quansheng_UV-K5_Firmware/blob/main/hardware/pcb_front_01.jpg">
 <br>
@@ -10,8 +11,8 @@ Source: X-Ray-Picture, Gabriele, EN DEV Telegram Channel, 2023-09-04
 
 ***
 
-PCB & X-Ray-Pictures
-Source: User Aндрей / @RA3XEC,, RU Telegram Channel, 2023-09-14
+PCB & X-Ray-Pictures<br>
+Source: User Aндрей / @RA3XEC,, RU Telegram Channel, 2023-09-14<br>
 
 <img width="400" alt="PCB_1 4_BS_2023-09-14 15 28 13" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/085a419d-4a28-41e3-b5f8-851ba69f8947">
 
