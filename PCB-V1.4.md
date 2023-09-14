@@ -13,6 +13,7 @@ Source: Gabriele, EN DEV Telegram Channel, 2023-09-04<br>
 
 PCB & HQ X-Ray-Pictures<br>
 Source: User Aндрей / @RA3XEC,, RU Telegram Channel, 2023-09-14<br>
+[Articel X-Ray Datails](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Parts_Details#details-pcb-14-pictures-from-x-ray-inspection-system-nordson-dage-xd7600)<br>
 [More X-Ray-Pictures](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/tree/main/hardware/X-Ray)<br>
 
 <img width="400" alt="PCB_1 4_BS_2023-09-14 15 28 13" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/085a419d-4a28-41e3-b5f8-851ba69f8947">
