@@ -1,5 +1,6 @@
 # Details: PCB 1.4 Pictures from X-RAY INSPECTION SYSTEM NORDSON DAGE XD7600"
 Source: User Aндрей / @RA3XEC, 2023-09-13<br>
+https://t.me/uv_k5/1/91603<br>
  <br>
 [More X-Ray-Pictures](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/tree/main/hardware/X-Ray)
 
