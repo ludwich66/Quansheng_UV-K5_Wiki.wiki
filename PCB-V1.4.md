@@ -9,7 +9,10 @@ Source: X-Ray-Picture, Gabriele, EN DEV Telegram Channel, 2023-09-04
 
 
 ***
-Source: X-Ray-Picture, Gabriele, RU Telegram Channel, 2023-09-14
+
+PCB & X-Ray-Pictures
+Source: User Aндрей / @RA3XEC,, RU Telegram Channel, 2023-09-14
+
 <img width="400" alt="PCB_1 4_BS_2023-09-14 15 28 13" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/085a419d-4a28-41e3-b5f8-851ba69f8947">
 
 <img width="400" alt="PCB_1 4_FS_2023-09-14 15 27 33" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/5a6f8cb5-10cf-4ae7-998f-16f78b8b3cd5">
