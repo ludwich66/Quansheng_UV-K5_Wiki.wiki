@@ -30,6 +30,7 @@ Source: Phil McAllen, 2023-09-13<br>
 
 ## [🐸📝 UV-K5 Family Wiki-News]
 * [2023-09-14 DailyTask Check UV-K5 Blockdiagram](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki#your-task-posted-september-14-2023-todo)
+* [2023-09-14 Batteryinfo improved](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Battery)
 * [2023-09-13 New high detailed X-Rays from User Aндрей / @RA3XEC](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/tree/main/hardware/X-Ray)
 * [2023-09-11 More Parts on Frontside labeled](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Parts---Teile)
 * [2023-09-10 New Accu PCB UV-5R "2 x18650" ](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/PCB_Accu#r51h-v10-uv-5r-plus-2-x-18650)
