@@ -249,7 +249,7 @@ Backside | 108 | C | 10nF |   | 402 |   |   |   |   |  
 Backside | 109 | R | 10k |   | 402 |   |   |   |   |  
 Backside | 110 | C | 16pF |   |   |   |   |   |   |  
 Backside | 111 |   | ? |   |   |   |   |   |   |  
-Backside | 112 | L | 68.6nH |   |   |   |   |   | TG Kolyan |  
+Backside | 112 | L | 68.6nH |   |   |   |   |   | Telegram RU Chupackabr |  
 Backside | 113 |   | n.c. |   |   |   |   |   |   |  
 Backside | 114 | R | 470Ω |   |   |   |   |   |   |  
 Backside | 115 | C | 470pF |   |   |   |   |   |   |  
