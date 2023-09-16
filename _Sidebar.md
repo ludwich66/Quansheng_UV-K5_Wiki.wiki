@@ -2,6 +2,7 @@
 * [Brands](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Brands)
   * [Specials](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Testpage_ludwich)
 * [Media & Hacks & Links](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Hacks---Media)
+* [Block-Diagram](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Block_Diagram)
 * [Manuals](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Manuals)
   * [Manual_Appendix_CTCSS-Frequencies](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Manual_Appendix_CTCSS-Frequencies)
   * [Manual_Appendix_DCS-Codes](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Manual_Appendix_DCS-Codes)
