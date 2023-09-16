@@ -10,4 +10,6 @@ https://t.me/quansheng_uvk5_en_dev/22/3076
 ***
 Redrawn with KiCad 2023-09-09 ludwich, Partnumbering based on Partslist
 
-![UVK5_reversing-RX-TX.pdf](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/files/12622384/UVK5_reversing-RX-TX.pdf)
+![UVK5_reversing-RX-TX.pdf](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/files/12641061/UVK5_reversing-RX-TX.pdf)
+
+
