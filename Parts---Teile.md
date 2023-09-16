@@ -244,7 +244,7 @@ Backside | 103 | C | 111nF |   | 402 |   |   |   |   |  
 Backside | 104 | C |   |   |   |   |   |   |   |  
 Backside | 105 | R | 100Ω |   | 402 |   |   |   |   |  
 Backside | 106 | C | ? |   |   |   |   |   |   |  
-Backside | 107 | C | ? |   |   |   |   |   |   |  
+Backside | 107 | C | 22pF |   |   |   |   |   | BK  |  
 Backside | 108 | C | 10nF |   | 402 |   |   |   |   |  
 Backside | 109 | R | 10k |   | 402 |   |   |   |   |  
 Backside | 110 | C | 16pF |   |   |   |   |   |   |  
@@ -274,7 +274,7 @@ Backside | 133 | C | 110nF |   |   |   |   |   |   |  
 Backside | 134 | C | ?,L |   |   |   |   |   |   |  
 Backside | 135 | R | 33k |   |   |   |   |   |   |  
 Backside | 136 | C | ?,L |   |   |   |   |   |   |  
-Backside | 137 | C | 110nF |   |   |   |   |   |   |  
+Backside | 137 | C | 850pF |  ?110nF  |   |   |   | soldered out  |   |  
 Backside | 138 |   | n.c. |   |   |   |   |   |   |  
 Backside | 139 | C | 120nF |   |   |   |   |   |   |  
 Backside | 140 | R | 220Ω |   |   |   |   |   |   |  
