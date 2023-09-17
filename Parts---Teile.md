@@ -225,7 +225,7 @@ Backside | 79 | C | 10nF |   | 402 |   |   |   |   |  
 Backside | 80 | C | 1nF |   | 603 |   |   |   |   |  
 Backside | 81 | C | 470pF |   | 603 |   |   |   |   |  
 Backside | 82 |   | n.c. |   | 402 |   |   |   |   |  
-Backside | 83 | C |   | NP0/C0G | 402 |   |   |   |   |  
+Backside | 83 | C | 20pf  | NP0/C0G | 402 |   |   |TG RU Delta 9   |   |  
 Backside | 84 | C | 10µF |   | 603 |   |   |   |   |  
 Backside | 85 | R | 4.7k |   | 402 |   |   |   |   |  
 Backside | 86 | C |   | NP0/C0G | 402 |   |   |   |   |  
