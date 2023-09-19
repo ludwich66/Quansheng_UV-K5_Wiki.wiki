@@ -20,6 +20,7 @@ I try to name sources as possible, but often I can't assign who was diligent. Co
 
 ## [🐸📝 UV-K5 Family Wiki-News]
 
+* [2023-09-18 New PCB V1.6 discovered](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/PCB-V1.6)
 * [2023-09-14 DailyTask Check UV-K5 Blockdiagram](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Block_Diagram#block-diagram-uv-k5-family)
 * [2023-09-14 Batteryinfo improved](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Battery)
 * [2023-09-13 New high detailed X-Rays from User Aндрей / @RA3XEC](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/tree/main/hardware/X-Ray)
