@@ -3,7 +3,7 @@
 * [R51-V1.6 Productioncode "2330" 30. Week 2023](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/PCB-V1.6)
 * [R51-V1.5 Productioncode "2326" 26. Week 2023)](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/PCB-V1.5)
 * [R51-V1.4 Main Productioncode "2309" 9. Week 2023](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/PCB-V1.4)
-* [R51-V1.3](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/PCB-V1.3)
+* [R51-V1.3 Productioncode "2307" 7. Week 2023](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/PCB-V1.3)
 
 
 
