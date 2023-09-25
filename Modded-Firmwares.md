@@ -15,7 +15,8 @@ Interesting extensions of the basic firmware .26
 ***
 # Modify your Own Firmware<br>
 [Jump to Matt's OnlineModding Tool UVMOD](https://whosmatt.github.io/uvmod/)<br>
-[<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/312381f0-7e3f-4ed9-bf82-0a3088d808b4">](https://whosmatt.github.io/uvmod/)
+[<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/38f4287e-0919-4e9f-b41b-00dc416ba046">](https://whosmatt.github.io/uvmod/)
+
 
 ***
 # Fagci Spectrum Mod
