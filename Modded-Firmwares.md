@@ -20,9 +20,10 @@ Interesting extensions of the basic firmware .26
 ***
 # Fagci Spectrum Mod
 
-![Source_fagci_spectrum_ayuda_20230925-0017_esp.pdf](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/files/12715117/fagci_spectrum_ayuda_20230925-0017_esp.pdf)
+![ES_Source_fagci_spectrum_ayuda_20230925-0017_esp.pdf](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/files/12715117/fagci_spectrum_ayuda_20230925-0017_esp.pdf)
 
-![fagci_spectrum_ayuda_20230925-0017_esp.es.en.pdf](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/files/12715126/fagci_spectrum_ayuda_20230925-0017_esp.es.en.pdf)
+[ES_Source_fagci_spectrum_ayuda_20230925-0017_esp.pdf](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/files/12715117/fagci_spectrum_ayuda_20230925-0017_esp.pdf)
 
-![fagci_spectrum_ayuda_20230925-0017_esp.es.de.pdf](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/files/12715133/fagci_spectrum_ayuda_20230925-0017_esp.es.de.pdf)
-!
+[EN_fagci_spectrum_ayuda_20230925-0017_esp.es.en.pdf](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/files/12715126/fagci_spectrum_ayuda_20230925-0017_esp.es.en.pdf)
+
+[DE_fagci_spectrum_ayuda_20230925-0017_esp.es.de.pdf](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/files/12715133/fagci_spectrum_ayuda_20230925-0017_esp.es.de.pdf)
