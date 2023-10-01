@@ -21,9 +21,10 @@ https://www.thingiverse.com/thing:6163862
 
 
 ***
-Source: Lorenzo Menicucci, TG ITA
+Source: Lorenzo Menicucci, TG ITA<br>
 <img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/a5044775-37bb-45b4-8a2a-dee1c767af86">
 
+[STL-File](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/3D/manopola%20singola.stl)
 
 ***
 
