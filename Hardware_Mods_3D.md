@@ -18,6 +18,13 @@ https://www.thingiverse.com/thing:6163862
 [<img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/f57f008f-3122-45f1-828d-a9430cebdc0f">](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/3D/uvk5-knob-low-profile.stl)
 <img width="180" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/9d248f8b-be83-4770-b4d4-2ef6a7222596">
 
+
+
+***
+Source: Lorenzo Menicucci, TG ITA
+<img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/a5044775-37bb-45b4-8a2a-dee1c767af86">
+
+
 ***
 
 Бокс под АКБ 18650 для радиостанций Quansheng uv-k5<br>
