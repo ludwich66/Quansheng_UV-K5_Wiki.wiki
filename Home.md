@@ -19,6 +19,7 @@ I try to name sources as possible, but often I can't assign who was diligent. Co
 ## [Links to many people working on the UV-K5](https://github.com/ludwich66/Quansheng_UV-K5_Wiki)
 
 ## [🐸📝 UV-K5 Family Wiki-News]
+* [2023-10-18 Wrong Part C4 updated](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Parts---Teile)
 * [2023-10-04 New USB Schematik added - Ready to Check!](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Schematic_Power_USB)
 * [2023-10-01 New 3D-Print Button added](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Hardware_Mods_3D#lorenzo-menicucci-volume-button-for-uv-k5-tg-ita-01-10-2023)
 * [2023-09-18 New PCB V1.6 discovered](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/PCB-V1.6)
