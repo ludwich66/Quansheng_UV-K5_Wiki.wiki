@@ -34,7 +34,8 @@ BK1080 |   | FM Receiver IC V2.7 | BK1080 Beken | 2x4 |   | Beken | https://gi
 BK1080 |   | FM Receiver IC V2.1 | BK1080 Beken | 2x4 |   | Beken | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/BK1080_Datasheet_V2.1.pdf |   |   |  
 BK4819 |   | Analog two Way Radio IC | BK4819 Beken | QFN 4x4 32 Pin |   | Beken | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/BK4819_Datasheet_V1.0.pdf |   |   |  
 BL24C64 |   | EEPROM | Two-wire Serial EEPROM | 2x4 | JEDEC SOIC | Shanghai Belling Corp., Ltd | https://github.com/ludwich66/Quansheng_UV-K5_Firmware/blob/main/hardware/BL24C64_Datasheet.pdf | 64K 8192*8 |   |  
-C4 |   | LDO TLV700 | TLV70031DSER | 5 | SC-70, SOT | TI | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/C4_TLV700_TI_Datasheet.pdf | 1,8 V |   |  
+C4 |   | UMC4N | DUAL COMPLEMENTARY PRE-BIASED TRANSISTORS | 5 | SC-70, SOT | DiodsInc | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/C4_UMC4N.pdf | |   | 
+C4 |Wrong   | LDO TLV700 | TLV70031DSER | 5 | SC-70, SOT | TI | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/C4_TLV700_TI_Datasheet.pdf | 1,8 V |   |  
 DP32G030 |   | Microcontroler |   |   |   | Action Dynamic Tech.(HK) Trading Co. |   |   |   |  
 HC H3601 |   |   |   | 2x4 | SOP8 |   |   |   |   |  
 K6 |   | RD01MUS2B-T113 K6 | RD01MUS2B-T113 K6 | 3 | SOT89 | Mitsubishi | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/K6_RD01MUS2B_Mitsubishi_Datasheet.pdf |   |   |  
