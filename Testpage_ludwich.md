@@ -61,7 +61,9 @@ https://shopee.co.id/WEIERWEI-UV-5R-i.106102461.18789152972?sp_atk=ed3d01ae-17c2
 
 ***
 # RADTEL RT-600 (UV-5R PLUS)
-with UCB-C?
+with UCB-C? NO!! see Servicemail
+<img width="396" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/8c04250b-bca2-49d9-ad2c-9092baea5d3a">
+
 <img width="379" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/feced50d-43b1-4bf8-a56f-3ce8f415094a">
 <img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/653dc9a2-95db-4b2a-9da7-97f8f78ab6e2">
 ![image](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/439dc1ba-c847-4850-8ca6-22fcd184ce80)
