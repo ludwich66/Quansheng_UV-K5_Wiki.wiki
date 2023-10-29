@@ -61,22 +61,26 @@ https://shopee.co.id/WEIERWEI-UV-5R-i.106102461.18789152972?sp_atk=ed3d01ae-17c2
 
 ***
 # RADTEL RT-600 (UV-5R PLUS)
-with UCB-C? NO!! see Servicemail
+<br>
+with UCB-C? NO!! see Servicemail:
+<br>
 <img width="396" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/8c04250b-bca2-49d9-ad2c-9092baea5d3a">
-
+<br>
 <img width="379" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/feced50d-43b1-4bf8-a56f-3ce8f415094a">
+<br>
 <img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/653dc9a2-95db-4b2a-9da7-97f8f78ab6e2">
+ <br>
 ![image](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/439dc1ba-c847-4850-8ca6-22fcd184ce80)
 
 ***
 # RADTEL RT-590 (UV-K5)
+<br>
 <img width="120" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/f36a04a9-e9ac-42ea-a74c-42ecb3b196ac">
 
 ***
 # POWERFUL UV-s5 (UV-K5) Armenia, 8W label
-
+<br>
 <img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/80df9d4d-5c65-4b9d-b6cf-b8bd954acf48">
-
 
 <img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/b6fc6d11-6e96-4a10-92c8-bc1f47118319">
 
@@ -93,7 +97,6 @@ Nice Bug in Installer<br>
 ![image](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/4a5944ec-163b-49ad-97af-7ad92a9090ec)
 
 ***
-
 # WEIRCOM UV-5R (UV-K5)
 
 <img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/70dd360c-9301-402d-9128-3af58670bffa">
