@@ -20,10 +20,10 @@ Date       | Firmware-Updater | Firmware_Version | Programming software | Device
 ?          | n/a              | [k5_2.01.25](https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/firmware/k5_v2.01.25_publish.bin)      | Not released, dumped from device  | (UV-K5)
 2023/05/09 | 1.1.12           | [k5_2.01.26](https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/firmware/k5_v2.01.26_publish.bin)	      |V1.0.38 | (UV-K5)
 2023/07/08 | 1.1.12           | [k5_2.01.27](https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/firmware/k5_v2.01.26_publish.bin)	      |   Not released V1.0.38 | (UV-K5)
-n/a  | 1.1.12 | [k5_3.00.10](https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/firmware/k5_v3.00.10_flashable.bin) | Not released, dumped from device   | (UV-K6)
+n/a  | 1.1.12 | [k6_3.00.10](https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/firmware/k5_v3.00.10_flashable.bin) | Not released, dumped from device   | (UV-K6)
 n/a | 1.1.12 | [k5_4.00.01](https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/firmware/k5_v4.00.01_flashable.bin) | Not released, dumped from device   | (UV-5R PLUS)
 2023/09/02   | 1.1.12           | [k5_2.01.31](https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/firmware/k5_v2.01.31_publish.bin)     |     | (UV-K5)
-2023/09/02   | 1.1.12           | [k5_3.00.15](https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/firmware/k6_v3.00.15_publish.bin)    |     | (UV-K6)
+2023/09/02   | 1.1.12           | [k6_3.00.15](https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/firmware/k6_v3.00.15_publish.bin)    |     | (UV-K6)
 # Known Changes
 * k5_2.01.31 
   * restore factory reserved standard channel number
