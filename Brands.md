@@ -15,7 +15,7 @@ Label | Typ | Web
 <img width="260" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/212114ef-950a-4c6f-a0a5-023469d14a13">| [Retevis RA79](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Testpage_ludwich/#retevis-ra-79-uv-k5)<br>UV-K5 | With USB-A Cradle and USB-C Port!<br>Accu correct Labeled with 1400mAh!<br>08/2023 https://www.youtube.com/watch?v=bWAvj3Whovg
 <img width="260" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/01f4a366-f091-4e0a-aed8-4fef9fa479b5">| [WEIERWEI UV-5R](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Testpage_ludwich#weierwei-uv-5r-i)<br>UV-K5 | 08/2023 https://www.weierwei.co.id (fake same number is Baofeng-Clone?)
 <img width="260" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/0fade601-116b-4064-96fc-3ad93f5d722a">|CAMELOCH UV-K5 | 18/08/2023 CAMOLECH Radio Store cn
-<img width="260" alt="KSUN " src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/40ef330a-4b22-408c-b909-815caf2b3468"> | KSUN UV60D<br>UV-K5*  | ttps://qzksun.en.alibaba.com<br> * Other Casing see Specials
+<img width="260" alt="KSUN " src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/40ef330a-4b22-408c-b909-815caf2b3468"> | [KSUN UV60D](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Testpage_ludwich#ksun-uv60d)<br>UV-K5*  | ttps://qzksun.en.alibaba.com<br> * Other Casing see Specials
 
 
 **[Specials ;-)](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Testpage_ludwich)**
