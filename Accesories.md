@@ -8,9 +8,11 @@
 Car-Charger / Battery Eliminator <br>
 <img width="300" alt="Car-Charger" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/dcc34a18-5b25-41e0-ac18-896ef356aadf">
 
+Source: Telegram EN DEV goopaga
 <img width="300" alt="Battery Eliminator" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/d34a913f-8bcc-4c6c-b5b2-3225f1715f6a">
 <br>
 <img width="300" alt="PCB1" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/afad24f8-6215-419e-825d-8e2bfaba19b5">
-<br>
 <img width="300" alt="PCB2" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/85fbfcd4-3f44-40e1-a109-d8a0fdef0d18">
 <br>
+<img width="300" alt="PCB3" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/3c9e30c5-e76d-44be-8461-b60e6804e551">
+<img width="300" alt="PCB4" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/7fbf9f6d-71b7-4eea-83a5-2b4fa1b1fa1f">
