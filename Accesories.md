@@ -1,14 +1,22 @@
-3D-Print Cardholder from nic (TelegramGroup)<br>
+# 3D-Print Cardholder from nic (TelegramGroup)
+<br>
 [quansheng-uv-k5-car-mount](https://www.printables.com/fr/model/516826-quansheng-uv-k5-car-mount)
 
-[Programming-Cable](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Programming-Cable)<br>
+
+***
+
+# [Programming-Cable](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Programming-Cable)
+<br>
 <img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/7d2ea489-f697-4831-9047-e8b83bbbbb04">
 
+***
 
-Car-Charger / Battery Eliminator <br>
+# Car-Charger / Battery Eliminator 
+<br>
 <img width="300" alt="Car-Charger" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/dcc34a18-5b25-41e0-ac18-896ef356aadf">
 
 Source: Telegram EN DEV goopaga
+<br>
 <img width="300" alt="Battery Eliminator" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/d34a913f-8bcc-4c6c-b5b2-3225f1715f6a">
 <br>
 <img width="300" alt="PCB1" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/afad24f8-6215-419e-825d-8e2bfaba19b5">
@@ -16,3 +24,7 @@ Source: Telegram EN DEV goopaga
 <br>
 <img width="300" alt="PCB3" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/3c9e30c5-e76d-44be-8461-b60e6804e551">
 <img width="300" alt="PCB4" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/7fbf9f6d-71b7-4eea-83a5-2b4fa1b1fa1f">
+<br>
+<img width="600" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/f0fc7c28-d30a-419e-8ae3-30384b1deb4c">
+<br>
+Regulator: 3149A
