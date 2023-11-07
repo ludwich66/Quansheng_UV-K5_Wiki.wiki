@@ -1,6 +1,6 @@
 # Two Models of Battery
-* BPK5 Battery nominal 7,2 V / 1600 mAh / 11,52 Wh / 83 gr / 15,4 mm high<br>
-* BPK5 Battery nominal 7,2 V / 2200 mAh / 15,84 Wh / 114 gr / 21,8 mm high (Standart on UV-5R Plus, only with Modification on other Models usable)
+* BPK5 Battery nominal 7,2 V / 1600 mAh / 11,52 Wh / 83 gr. / 15,4 mm high<br>
+* BPK5 Battery nominal 7,2 V / 2200 mAh / 15,84 Wh / 114 gr. / 21,8 mm high (Standart on UV-5R Plus, only with Modification on other Models usable)
 
 
 <img width="600" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/8673d6d6-4286-489b-800b-db73f114ce20">
