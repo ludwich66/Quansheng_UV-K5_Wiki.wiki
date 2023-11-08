@@ -24,7 +24,7 @@ https://www.thingiverse.com/thing:6163862
 [STL-File](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/3D/manopola%20singola.stl)
 
 ***
-# Batterie Box 18650 für Radiosender<br>
+# Batterie Box 18650 for HAM Radio<br>
 Бокс под АКБ 18650 для радиостанций Quansheng uv-k5<br>
 UV-K5 Case for 2 x 18650 Battery's<br>
 
