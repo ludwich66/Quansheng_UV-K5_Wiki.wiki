@@ -35,7 +35,7 @@ Source: Telegram Group EN DEV User: goopaga
 <br>
 <img width="600" alt="Connector" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/c958b345-e7cb-4585-8732-844b977c8540">
 
-Fused with "F2 AL 250V"
+Fused with "Label: F2 AL 250V // 2Amp slow 250V"
 
 
 [Buck DC-DC Regulator: Datasheet EN ME3149](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/ME3149_Datasheet_Buck-DC-DC_ChipSourceTek.cn_en.pdf)
