@@ -33,7 +33,14 @@ Source: Telegram Group EN DEV User: goopaga
 <img width="600" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/f0fc7c28-d30a-419e-8ae3-30384b1deb4c">
 <br>
 <br>
+<img width="600" alt="Connector" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/c958b345-e7cb-4585-8732-844b977c8540">
+
+Fused with "F2 AL 250V"
+
 
 [Buck DC-DC Regulator: Datasheet EN ME3149](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/ME3149_Datasheet_Buck-DC-DC_ChipSourceTek.cn_en.pdf)
 
 [Buck DC-DC Regulator: Datasheet CN-ORG ME3149](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/ME3149_Datasheet_Buck-DC-DC_ChipSourceTek.cn.pdf)
+
+[Diode SS54](https://pdf1.alldatasheet.com/datasheet-pdf/view/470068/TAYCHIPST/SS54.html)
+
