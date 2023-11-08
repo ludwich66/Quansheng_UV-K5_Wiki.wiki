@@ -29,9 +29,7 @@
   * [Hardware_Mods_3D](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Hardware_Mods_3D)
 * [Accesories](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Accesories)
   * [Programming-Cable](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Accesories#Programming-Cable)
-  * [Car-Charge BatteryEliminator](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Accesories#car-charger--battery-eliminator)
-
-https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Accesories#car-charger--battery-eliminator
+  * [Car-Charge Battery-Eliminator](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Accesories#car-charger--battery-eliminator)
 # [Software](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Software)
 *  [Configuration-and-Update](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Configuration-and-Update)
 *  [Official Configtool (Portable Radio CPS)](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Official_Config-Tool)
