@@ -21,7 +21,7 @@
 <img width="300" alt="Car-Charger" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/dcc34a18-5b25-41e0-ac18-896ef356aadf">
 <br>
 Source: Telegram Group EN DEV User: goopaga
-<br>
+<br><br>
 <img width="300" alt="Battery Eliminator" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/d34a913f-8bcc-4c6c-b5b2-3225f1715f6a">
 <br>
 <img width="300" alt="PCB1" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/afad24f8-6215-419e-825d-8e2bfaba19b5">
@@ -32,6 +32,6 @@ Source: Telegram Group EN DEV User: goopaga
 <br>
 <img width="600" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/f0fc7c28-d30a-419e-8ae3-30384b1deb4c">
 <br>
-[Buck DC-DC Regulator: Datasheet EN ME3149](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/ME3149_Datasheeet_Buck-DC-DC_ChipSourceTek.cn_en.pdf)
+[Buck DC-DC Regulator: Datasheet EN ME3149](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/ME3149_Datasheet_Buck-DC-DC_ChipSourceTek.cn_en.pdf)
 <br>
-[Buck DC-DC Regulator: Datasheet CN-ORG ME3149](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/ME3149_Datasheeet_Buck-DC-DC_ChipSourceTek.cn.pdf)
+[Buck DC-DC Regulator: Datasheet CN-ORG ME3149](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/ME3149_Datasheet_Buck-DC-DC_ChipSourceTek.cn.pdf)
