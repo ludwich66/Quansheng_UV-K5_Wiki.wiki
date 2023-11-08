@@ -43,6 +43,7 @@ KC |   | RD02LUS2-T513 KC | RD02LUS2-T513 KC | 3 | SOT89 | Mitsubishi | https:/
 LBF32G030 |   | MicControler |   |   |   |   |   |   |   |  
 LG |   | Transistor | 2SC3052 |   |   |   |   |   |   |  
 LN4898 |   | AudioAmpl. | Natlinear LN4898 | 2 x 4 | SOP8 | Natlinear | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/LN4898_Datasheet.pdf | 1W |   |  
+3149A |   | Buck DC-DC | ME3149 | 2 x 4 |   | ChipSourceTek | https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/ME3149_Datasheet_Buck-DC-DC_ChipSourceTek.cn_en.pdf  |   |   | 
 N9 |   | Dual Switching Diode | DANN222 | 3 |   | ON |   |   |   |  
 N9 |   | Power Mosfet P ch | AP2307GN-HF-3 | 3 | SOT-23 | Advanced Power Electronics Corp. |   |   |   |  
 N9 |   | P-Channel 60-V (D-S) MOSFET | Si2309CDS | 3 | SOT-24 | Vishay Siliconix |   |   |   |  
