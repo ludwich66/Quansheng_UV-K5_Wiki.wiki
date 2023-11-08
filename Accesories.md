@@ -42,5 +42,5 @@ Fused with "Label: F2 AL 250V // 2Amp slow 250V"
 
 [Buck DC-DC Regulator: Datasheet CN-ORG ME3149](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/ME3149_Datasheet_Buck-DC-DC_ChipSourceTek.cn.pdf)
 
-[Diode SS54](https://pdf1.alldatasheet.com/datasheet-pdf/view/470068/TAYCHIPST/SS54.html)
+[Diode SS54](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/SS52-SS510.PDF)
 
