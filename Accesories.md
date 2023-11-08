@@ -33,6 +33,7 @@ Source: Telegram Group EN DEV User: goopaga
 <img width="600" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/f0fc7c28-d30a-419e-8ae3-30384b1deb4c">
 <br>
 <br>
+
 [Buck DC-DC Regulator: Datasheet EN ME3149](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/ME3149_Datasheet_Buck-DC-DC_ChipSourceTek.cn_en.pdf)
-<br>
+
 [Buck DC-DC Regulator: Datasheet CN-ORG ME3149](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/ME3149_Datasheet_Buck-DC-DC_ChipSourceTek.cn.pdf)
