@@ -530,6 +530,7 @@ Label | Part | Typ | Name | Pin | Case | Manufacturer | Datasheet-Link | Param1 
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 2301AA |   | P-Mosfet | Si2301DS | 3 | TO-236 (SOT-23) | Vishay | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/2301A_SI2301_Datasheet.pdf | 2,5V |   | 1,25W
 24 |   | Transistor PNP | DTC114ECA | 3 | SOT23 |   | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/24_DTC114ECA_Galaxy%20Electrical.pdf |   |   |  
+3149A |   | Buck DC-DC | ME3149 | 2 x 4 |   | ChipSourceTek | https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/ME3149_Datasheet_Buck-DC-DC_ChipSourceTek.cn_en.pdf  |   |   | 
 2TY |   | PNP | S8550 | 3 |   |   | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/S8550-2TY-PNP_Datasheet.pdf |   |   |  
 AN26.0 |   | 26Mhz Quartz |   | 4 |   |   | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/AN26.0_TCXO_KDS_Datasheet.pdf |   |   |  
 AO8814 | Accu! | Mosfet |   |   |   | Alpha & Omega Semiconductor, Ltd. | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/AO8814_AlphaOmegaSemiconductors.pdf |   |   |  
