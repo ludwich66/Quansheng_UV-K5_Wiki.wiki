@@ -32,6 +32,7 @@ https://mikhail-yudin.ru/notes/quansheng-uv-k5-opyt-raboty/
 [YT "Ham Radio DX", Playlist](https://www.youtube.com/watch?v=uE2duF07CyU&list=PLSuX83ay4Ouh_qMAC79F92DNVaOtywmC5)
 
 **German Channel Funkwelle**
+[YT "Funkwelle" Arthur Konze, Quansheng UV-K5 📱 Verkaufsverbot verhängt](https://www.youtube.com/watch?v=8iMrIzV973Q)
 
 [YT "Funkwelle" Arthur Konze, Quansheng UV-K5 📱 USB Breitband Empfänger & UVMOD](https://www.youtube.com/watch?v=KXOls500coQ)
 
