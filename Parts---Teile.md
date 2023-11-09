@@ -963,7 +963,7 @@ Frontside | 557 | R | 100Ω |   |   |   |   |   |   |  
 Frontside | 558 |   | ? |   |   |   |   |   |   |  
 Frontside | 559 | R | 1kΩ |   |   |   |   |   |   |  
 Frontside | 560 | C | 10µF |   |   |   |   |   |   |  
-Frontside | 561 | R | 10Ω |   |   |   |   |   |   |  
+Frontside | 561 | R | 10Ω (PCB1.4)<br>1kΩ (PCB1.6) |   |   |   |   |   |   |  
 Frontside | 562 |   | n.c. |   |   |   |   |   |   |  
 Frontside | 563 | R | 10kΩ |   |   |   |   |   |   |  
 Frontside | 564 |   | n.c. |   |   |   |   |   |   |  
