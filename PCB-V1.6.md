@@ -1,5 +1,5 @@
 First Info<br>
-Source: TG RU, Roman<br>
+Source: TG RU, "Roman"<br>
 
 Board with new Charge Chip (UV-5, UV-5(8))
 
@@ -10,7 +10,7 @@ Board with new Charge Chip (UV-5, UV-5(8))
 <br>
 
 ***
-
+Source: TG EN DEV, "No Name", 20-11-2023<br>
 Board without any Charge Chip (UV-5R)
 
 <img width="400" alt="1.6_R_UV-5R" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/66c9f69f-0655-4cf1-8907-20651326a554">
