@@ -1,5 +1,6 @@
 Source: TG RU, "Roman"<br>
 UV-5, UV-5(8) Board with new Charge Chip "AGWAY"<br>
+[AGWAY](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Parts_Details#details-new-power-chip-awgay-pcb-v15)
 
 <img width="400" alt="1.6_F" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/f6e6c47a-2dee-44cc-9f24-ed7fdbcc25c8">
 
