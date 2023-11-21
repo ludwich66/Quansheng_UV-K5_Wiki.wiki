@@ -18,7 +18,8 @@ Thickness: 0.95 mm
 * The USB-C Charge IC has been replaced elsewhere by a new component IC "AWGAY"
 * Previous UV-R5 Plus variants have unequipped USB charging circuits<br>
   [Backside](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/R1.4_K5_PLUS_Back_IMG_20230823_195503.jpg)<br>
-  [Frontside](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/R1.4_K5_PLUS_Front_IMG_20230823_221443.jpg)
+  [Frontside](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/R1.4_K5_PLUS_Front_IMG_20230823_221443.jpg)<br>
+  [UV-5R PCB V1.6](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/66c9f69f-0655-4cf1-8907-20651326a554)<br>
 * Modified capacitors in the audio sector
 
 ***
