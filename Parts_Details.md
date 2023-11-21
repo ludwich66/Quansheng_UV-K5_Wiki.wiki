@@ -69,7 +69,8 @@ Manuel, Values<br>
 Source: Telegram EN DEV, User Avers 04-09-2023
 
 <img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/f9d6b6bb-0c44-4b40-8260-8d909768b391">
-<img width="440" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/09e9477c-a5ea-4fb2-aa0d-75a6054280d6">
+<img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/c25a7929-ebde-44a9-8dba-59331bfd9e03">
+
 
 # Details: LCD - LED
 Source: Telegram RU, 04-09-2023
