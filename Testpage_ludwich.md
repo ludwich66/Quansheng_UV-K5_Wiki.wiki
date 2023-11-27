@@ -119,3 +119,15 @@ Nice Bug in Installer<br>
 # DesignWonder Baofeng K5 Pro Max
 
 <img width="300" alt="Baofeng K5 Pro Max" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/0be448a8-3d2f-4a29-a87c-44ba890c38f0">
+
+Band 65-520MHz
+Frequency 1 136-174MHz(RX / TX)<br>
+Frequency 2 200-260MHz(RX / TX)<br>
+Frequency 3 400-520MHz(RX / TX)<br>
+Frequency 4 AM:108-136MHz(RX)<br>
+Frequency 5 Police:350-390MHz(RX)<br>
+Frequency 6 FM:65-108MHz(RX)<br>
+Accu 3800 mAh<br>
+Power 8 W<br>
+10-Group Scramber<br>
+Wireless Frequency Copy<br>
