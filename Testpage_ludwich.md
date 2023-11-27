@@ -114,3 +114,8 @@ Nice Bug in Installer<br>
 <img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/9b577112-db90-405d-9e66-c367a8bb4b0d">
 
 <img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/364d2212-013c-4f2a-8b00-e7e5de9f6c78">
+
+***
+# DesignWonder Baofeng K5 Pro Max
+
+<img width="300" alt="Baofeng K5 Pro Max" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/0be448a8-3d2f-4a29-a87c-44ba890c38f0">
