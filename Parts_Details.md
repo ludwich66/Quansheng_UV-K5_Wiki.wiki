@@ -77,9 +77,6 @@ Source: Telegram EN DEV, User ValWit 01-12-2023
 <img width="400" alt="KLGAA1" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/69233a3c-a0ea-45e1-9beb-152bdec0b736">
 <img width="400" alt="KLGAA2" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/eebc28d3-d3fe-49b6-b214-1c07ad4e74d2">
 
-<img width="400" alt="KLGAA3" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/3f503213-6623-4759-a76c-84c08a4d54ed">
-
-
 # Details: LCD - LED
 Source: Telegram RU, 04-09-2023
 
