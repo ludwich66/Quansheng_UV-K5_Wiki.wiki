@@ -131,3 +131,8 @@ Accu 3800 mAh<br>
 Power 8 W<br>
 10-Group Scramber<br>
 Wireless Frequency Copy<br>
+
+***
+# secent UV-K10
+<img width="400" alt="UV-K10" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/fe760b2b-90e8-41d7-a10e-efe8ec249620">
+
