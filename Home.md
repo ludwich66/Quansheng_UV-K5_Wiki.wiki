@@ -31,7 +31,7 @@ I try to name sources as possible, but often I can't assign who was diligent. Co
 * [2023-09-14 Batteryinfo improved](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Battery)
 * [2023-09-13 New high detailed X-Rays from User Aндрей / @RA3XEC](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/tree/main/hardware/X-Ray)
 * [2023-09-11 More Parts on Frontside labeled](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Parts---Teile)
-* [2023-09-10 New Accu PCB UV-5R "2 x18650" ](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/PCB_Accu#r51h-v10-uv-5r-plus-2-x-18650)
+* [2023-09-10 New Accu PCB UV-5R "2 x 18650" ](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/PCB_Accu#r51h-v10-uv-5r-plus-2-x-18650)
 * [2023-09-10 More Parts labeled](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Parts---Teile#overview-picture)
 * [2023-09-08 Manuel looks inside](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Parts_Details/_edit#details-eagle-eye-manuel-presents-inside-views)
 * [2023-09-08 The miracle of crystal sound](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Parts_Details#details-speaker-crystal--sound-16ω-1w-35mm-dia)
