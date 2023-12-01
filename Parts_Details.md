@@ -68,8 +68,14 @@ Manuel, Values<br>
 # Details: New Power Chip "AWGAY" PCB V1.5
 Source: Telegram EN DEV, User Avers 04-09-2023
 
-<img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/f9d6b6bb-0c44-4b40-8260-8d909768b391">
-<img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/c25a7929-ebde-44a9-8dba-59331bfd9e03">
+<img width="400" alt="AWGAY1" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/f9d6b6bb-0c44-4b40-8260-8d909768b391">
+<img width="400" alt="AWGAY2" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/c25a7929-ebde-44a9-8dba-59331bfd9e03">
+
+# Details: New Power Chip "KLGAA" PCB V1.6
+Source: Telegram EN DEV, User ValWit 01-12-2023
+
+<img width="400" alt="KLGAA1" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/69233a3c-a0ea-45e1-9beb-152bdec0b736">
+<img width="400" alt="KLGAA2" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/3f503213-6623-4759-a76c-84c08a4d54ed">
 
 
 # Details: LCD - LED
