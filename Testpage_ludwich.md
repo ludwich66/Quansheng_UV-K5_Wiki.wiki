@@ -111,6 +111,9 @@ Nice Bug in Installer<br>
 ***
 # KSUN UV60D
 
+<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/bbece2a4-80da-4ced-9c12-61e45b9a4a74">
+
+
 <img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/9b577112-db90-405d-9e66-c367a8bb4b0d">
 
 <img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/364d2212-013c-4f2a-8b00-e7e5de9f6c78">
