@@ -46,7 +46,7 @@ Fused with "Label: F2 AL 250V // 2Amp slow 250V"
 
 ***
 ***
-# USB-C Battery-Pack (2x 18650, 2600 / 3500 mAh)
+# USB-C Battery-Pack (2 x 18650, 2600 / 3500 mAh -- seen on Ali)
 
 Source: Telegram Group EN DEV User: Anton Todorov
 
