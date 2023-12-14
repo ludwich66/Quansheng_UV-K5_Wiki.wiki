@@ -52,5 +52,5 @@ Source: Telegram Group EN DEV User: Anton Todorov
 
 
 <img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/d0f6be34-91dd-4111-8fff-9600a1f91005">
-<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/c7476fce-f6ba-4c80-82ab-807dbdfb80f7">
+<img width="265" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/c7476fce-f6ba-4c80-82ab-807dbdfb80f7">
 <img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/e8c27c33-43e6-4fde-a712-d5dfc5ff0923">
