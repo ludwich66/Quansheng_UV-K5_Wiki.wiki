@@ -20,12 +20,9 @@ Battery real 7,2V / 1400mAh (see Teardown)
 Contact and PushLook<br>
 <img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/6548909f-7290-4214-8cf7-3e7320bc5328">
 <img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/22407453-0df0-4f30-b910-53b2f2c29252"><br>
-
-
 <img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/cbea6faa-4dd7-45fb-a572-f88f270c3ce5">
-
+<br>
 <img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/abf0e959-ba25-49d7-a9c2-065ed73d91bd">
-
 
 *** 
 # 2. BPK5 Battery nominal DC 7.2 V / 2200 mAh / 15,84 Wh 
