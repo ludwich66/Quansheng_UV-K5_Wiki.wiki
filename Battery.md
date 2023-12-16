@@ -23,6 +23,8 @@ Contact and PushLook<br>
 <img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/cbea6faa-4dd7-45fb-a572-f88f270c3ce5">
 <br>
 <img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/abf0e959-ba25-49d7-a9c2-065ed73d91bd">
+<br>
+<img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/09edd86a-490a-494e-b4bf-fdab01f9a280">
 
 *** 
 # 2. BPK5 Battery nominal DC 7.2 V / 2200 mAh / 15,84 Wh 
