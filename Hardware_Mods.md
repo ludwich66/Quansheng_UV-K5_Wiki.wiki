@@ -58,3 +58,14 @@ Soldersite  | **GND**| Vbus | **CC** | SBU | bD- | aD+ | aD- | bD+ | **CC**  | 
 Source: Telegram, 2023-09-11<br>
 User: Matt<br>
 <img width="600" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/e73ad10c-0d25-4bda-bcbf-4dd7bc76af3b">
+
+***
+
+# Fix Sound-Connector Soldering Blob
+
+Source: Telegram RU, 2023-12-21<br>
+User: SochiFix<br>
+
+<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/b28a66ef-e3dc-4fc4-bef6-713f0ea7dc99">
+<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/081157d4-3af1-4204-a3a1-b3f15b13db9c">
+<img width="150" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/dc3dda70-b349-4798-874b-f11f3bed8276">
