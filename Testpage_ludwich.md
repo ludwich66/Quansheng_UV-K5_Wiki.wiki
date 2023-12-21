@@ -88,8 +88,9 @@ with UCB-C? NO!! see Servicemail:
 # RETEVIS RA-79 (UV-K5)
 
 <img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/1167e79a-229a-40fe-8644-3398f6d20b1e">
-
+<br>
 <img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/ec46f589-dcaf-4258-ab32-3bb16bcdbbee">
+<br>
 <img width="400" alt="Akku" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/ec4e32ff-236c-4606-a4b6-f1c71b26206a">
 
 Retevis CPS 1.0 2023-02-11 07:49:36 (Read in QS Device works)
