@@ -42,8 +42,8 @@ https://www.thingiverse.com/thing:6162203
 <img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/8aa5caac-e479-45a1-acea-259df2a985dc">
 
 ***
-# Base Stand
-@ [Marco Argilli] (https://www.thingiverse.com/o3blig)<br>
+# Stable Base Stand
+@ Marco Argilli, o3blig<br>
 https://www.thingiverse.com/thing:6384966<br>
 
 <img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/4d79a332-2d3f-4f9b-a029-98f9b06e4eb6">
