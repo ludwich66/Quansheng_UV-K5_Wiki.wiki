@@ -6,7 +6,7 @@ User: ? <br>
 <br>
 SMD: <br>
 242330<br>
-AO8814
+[AO8814](https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/AO8814_AlphaOmegaSemiconductors.pdf)
 
 # R51H-V1.0 (UV-5R Plus, 2200mAh Accu, 2 x 18650)
 Source: EN DEV Telegram Channel, 2023-09-11 <br>
