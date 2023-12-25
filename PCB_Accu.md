@@ -5,7 +5,7 @@ User: ? <br>
 <img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/44cf4c62-4443-4b45-8acf-75ff0d1a9001">
 <br>
 SMD: <br>
-242330<br>
+242330 [Datasheet possible component](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/r5460-ea.pdf)<br>
 [AO8814](https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/AO8814_AlphaOmegaSemiconductors.pdf)
 
 # R51H-V1.0 (UV-5R Plus, 2200mAh Accu, 2 x 18650)
