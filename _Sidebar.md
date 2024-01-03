@@ -1,6 +1,6 @@
 
 # Developer community
-* [Developer Links](https://github.com/ludwich66/Quansheng_UV-K5_Wiki#links-to-many-people-working-on-the-uv-k5)
+* [Developer Links / Info Channels](https://github.com/ludwich66/Quansheng_UV-K5_Wiki#links-to-many-people-working-on-the-uv-k5)
 # [Home](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki)
 * [Brands](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Brands)
   * [Specials](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Testpage_ludwich)
