@@ -54,7 +54,7 @@ https://mikhail-yudin.ru/notes/quansheng-uv-k5-opyt-raboty/
 
 [YT "Funkwelle" Arthur Konze, Squelch Shoot-Out 🤠 Rauschsperre bei Handfunkgeräten im Test](https://www.youtube.com/watch?v=aMjnSp8__QI&list=PLWAeqPvx0ZI1O6u7HYKfBdQeMn5mCw62j&index=9)
 
-[YT "Funkwelle" Arthur Konze, Quansheng UV-K5 📱 SSB, CW & FT8 😮 Empfang & Senden](https://www.youtube.com/watch?v=IFeUDa776e4&t=969s)](https://www.youtube.com/watch?v=IFeUDa776e4&t=969s)
+[YT "Funkwelle" Arthur Konze, Quansheng UV-K5 📱 SSB, CW & FT8 😮 Empfang & Senden](https://www.youtube.com/watch?v=IFeUDa776e4&t=969s)
 
 
 
