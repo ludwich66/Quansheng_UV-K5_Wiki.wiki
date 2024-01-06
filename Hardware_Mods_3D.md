@@ -10,7 +10,7 @@ https://www.tinkercad.com/things/iq14o6kCUAR
 
 [<img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/127ba4b6-01b3-4466-928e-bee9d127dd18">](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/3D/Quansheng%20UV-K5%20volume%20karusell.stl)
 ***
-# @Oli / SWF / 2023-08-10
+# @Oli, SWF, 2023-08-10
 
 https://www.thingiverse.com/thing:6163862
 
@@ -43,7 +43,7 @@ https://www.thingiverse.com/thing:6162203
 
 ***
 # Stable Base Stand
-@ Marco Argilli, o3blig<br>
+@ Marco Argilli, o3blig, 06-01-2023<br>
 
 <img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/4d79a332-2d3f-4f9b-a029-98f9b06e4eb6">
 <br>
@@ -52,7 +52,9 @@ https://www.thingiverse.com/thing:6162203
 
 [695481-stable-base-quansheng-radio-uv-k5-uv-k6-v2](https://www.printables.com/it/model/695481-stable-base-quansheng-radio-uv-k5-uv-k6-v2)
 
-<br>
-<img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/cc74c999-d71a-4ce5-a00a-ff8fae75ba88">
+# Volume-Knob-Protection
+@ Marco Argilli, o3blig, 06-01-2023<br>
 
+<img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/cc74c999-d71a-4ce5-a00a-ff8fae75ba88">
+<br>
 [704894-volume-knob-protection-quansheng-uv-k5-uv-k6](https://www.printables.com/it/model/704894-volume-knob-protection-quansheng-uv-k5-uv-k6)
