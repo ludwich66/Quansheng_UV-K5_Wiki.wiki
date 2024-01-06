@@ -45,8 +45,6 @@ https://www.thingiverse.com/thing:6162203
 # Stable Base Stand
 @ Marco Argilli, o3blig, 06-01-2023<br>
 
-<img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/4d79a332-2d3f-4f9b-a029-98f9b06e4eb6">
-<br>
 <img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/48e0ff4c-6601-4c8e-9bbc-83597733b5ee">
 <br>
 
