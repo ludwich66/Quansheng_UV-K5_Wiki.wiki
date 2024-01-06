@@ -19,6 +19,8 @@ I try to name sources as possible, but often I can't assign who was diligent. Co
 ## [Links to many people working on the UV-K5](https://github.com/ludwich66/Quansheng_UV-K5_Wiki)
 
 ## [🐸📝 UV-K5 Family Wiki-News]
+* [2024-01-06 3D Print: Upd. Stable Base Stand](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Hardware_Mods_3D#stable-base-stand)
+* [2024-01-06 3D Print: Upd. Stable Base Stand](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Hardware_Mods_3D#stable-base-stand)
 * [2023-12-23 3D Print: Stable Base Stand](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Hardware_Mods_3D#stable-base-stand)
 * [2023-12-21 Hardware-Mods: fix-sound-connector-soldering-blob](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Hardware_Mods#fix-sound-connector-soldering-blob)
 * [2023-12-14 Accesories: USB-C Battery-Pack](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Accesories#usb-c-battery-pack-2x-18650-2600--3500-mah)
