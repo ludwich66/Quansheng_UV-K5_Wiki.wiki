@@ -56,8 +56,7 @@ https://mikhail-yudin.ru/notes/quansheng-uv-k5-opyt-raboty/
 
 [YT "Funkwelle" Arthur Konze, Quansheng UV-K5 📱 SSB, CW & FT8 😮 Empfang & Senden](https://www.youtube.com/watch?v=IFeUDa776e4&t=969s)
 
-
-
+[YT "Funkwelle" Arthur Konze, Quansheng UV-K5 📱 SSTV nur mit Handfunkgerät senden](https://www.youtube.com/watch?v=mvaiDq1MEKs)
 
 
 
