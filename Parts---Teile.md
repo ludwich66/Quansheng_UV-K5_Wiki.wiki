@@ -66,26 +66,26 @@ WL |   | Zenerdiode 1,2V | PZU12*A/DG | 2 |   | NXP |   | 1,2V |   |  
 XS5822 |   | Charge IC | 2-4 Cell Bat ChaΩgeΩ | 2 x 4 + 1 | E SOP8 | ShenZen ChipSourceTek | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/XS5822_Datasheet_V1.0.pdf |   |   |  
 AEC |   | Speaker |   |   |   | AEC | https://www.youtube.com/watch?v=RkBp0VZXWgU | Dia 36mm | 16Ω/1W |  
 Label | Part | Typ | Name | Pin | Case | Manufacturer | Datasheet-Link | Param1 | Param2 | Param3
-TY | D01 | D |   | 1SS241  |   |   |   |   |   |  
-TY | D02 |   |   | 1SS241  |   |   |   |   |   |  
-TY | D03 |   |   | 1SS241  |   |   |   |   |   |  
-UD | D04 |   |   | KDS114E  |   |   |   |   |   |  
-TY | D05 |   |   | 1SS241  |   |   |   |   |   |  
-UD | D06 |   |   |KDS114E   |   |   |   |   |   |  
-TY | D07 |   |   | 1SS241  |   |   |   |   |   |  
-TY | D08 |   |   | 1SS241  |   |   |   |   |   |  
+TY | D01 | D |    1SS241|  |   |   |   |   |   |  
+TY | D02 |   |    1SS241|  |   |   |   |   |   |  
+TY | D03 |   |    1SS241|  |   |   |   |   |   |  
+UD | D04 |   |    KDS114E|  |   |   |   |   |   |  
+TY | D05 |   |    1SS241|  |   |   |   |   |   |  
+UD | D06 |   |   KDS114E|   |   |   |   |   |   |  
+TY | D07 |   |    1SS241|  |   |   |   |   |   |  
+TY | D08 |   |    1SS241|  |   |   |   |   |   |  
 SS14 | D09 | SD |   |   |   |   |   |   |   |  
-UD | D10 |   |   |KDS114E   |   |   |   |   |   |  
-UD | D11 |   |   |KDS114E   |   |   |   |   |   |  
-UD | D12 |   |   |KDS114E   |   |   |   |   |   |  
+UD | D10 |   |   KDS114E|   |   |   |   |   |   |  
+UD | D11 |   |   KDS114E|   |   |   |   |   |   |  
+UD | D12 |   |   KDS114E|   |   |   |   |   |   |  
 WA | D13 | ZD |   |   |   |   |   |   |   |  
 SS14 | D14 | SD |   |   |   |   |   |   |   |  
 WL | D15 | ZD |   |   |   |   |   |   |   |  
-UD | D16 |   |   |KDS114E   |   |   |   |   |   |  
-UD | D17 |   |   |KDS114E   |   |   |   |   |   |  
-UD | D18 |   |   |KDS114E   |   |   |   |   |   |  
-UD | D19 |   |   |KDS114E   |   |   |   |   |   |  
-UD | D20 |   |   |KDS114E   |   |   |   |   |   |  
+UD | D16 |   |   KDS114E|   |   |   |   |   |   |  
+UD | D17 |   |   KDS114E|   |   |   |   |   |   |  
+UD | D18 |   |   KDS114E|   |   |   |   |   |   |  
+UD | D19 |   |   KDS114E|   |   |   |   |   |   |  
+UD | D20 |   |   KDS114E|   |   |   |   |   |   |  
   | L1 | L | 9nH | N2 |   |   |   |   | V1.5 N3 |  
   | L2 | L | ? |   |   |   |   |   |   |  
   | L3 | L | 17.7nH | N4 |   |   |   |   |   |  
