@@ -31,6 +31,7 @@ AEC |   | Speaker |   |   |   | AEC | https://www.youtube.com/watch?v=RkBp0V
 AN26.0 |   | 26Mhz Quartz |   | 4 |   |   | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/AN26.0_TCXO_KDS_Datasheet.pdf |   |   |  
 AO8814 | Accu! | Mosfet |   |   |   | Alpha & Omega Semiconductor, Ltd. | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/AO8814_AlphaOmegaSemiconductors.pdf |   |   |  
 AWGAY | on PCB V1.5 | Power?? |   |   |   | ?. | Details |   |   |  
+KLGAA | on PCB V1.6 | Power?? |   |   |   | ?. | Details |   |   | 
 BK1080 |   | FM Receiver IC V2.7 | Bk1080 Beken | 2x4 |   | Beken | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/BK1080_Datasheet_V2.7.pdf |   |   |  
 BK1080 |   | FM Receiver IC V2.1 | Bk1080 Beken | 2x4 |   | Beken | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/BK1080_Datasheet_V2.1.pdf |   |   |  
 BK4819 |   | Analog two Way Radio IC | Bk4819 Beken | QFN 4x4 32 Pin |   | Beken | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/BK4819_Datasheet_V1.0.pdf |   |   |  
