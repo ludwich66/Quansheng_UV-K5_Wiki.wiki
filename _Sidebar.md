@@ -35,7 +35,7 @@
   * [Car-Charge Battery-Eliminator](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Accesories#car-charger--battery-eliminator)
 # [Software](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Software)
 *  [Configuration-and-Update](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Configuration-and-Update)
-   * [Chirp](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Configuration-and-Update#chirp)
+   * [CHIRP](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Configuration-and-Update#chirp)
    * [K5-Prog-CLI](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Configuration-and-Update#k5-prog-cli)
    * [K5-Prog-Win](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Configuration-and-Update#k5-prog-win)
    *  [Official Configtool (Portable Radio CPS )](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Official_Config-Tool)
