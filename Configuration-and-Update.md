@@ -22,10 +22,8 @@ https://cn.linkedin.com/company/quanshengradios
 
 ***
 # CHIRP
-
-[CHIRP-Website](https://chirp.danplanet.com/projects/chirp/wiki/Download)
-
-![QS-CHIRP](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/41211b57-7aee-44a8-b927-7b30107a90eb)
+[CHIRP-Website](https://chirp.danplanet.com/projects/chirp/wiki/Download)<br>
+<img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/41211b57-7aee-44a8-b927-7b30107a90eb">
 
 https://cn.linkedin.com/company/quanshengradios
 
