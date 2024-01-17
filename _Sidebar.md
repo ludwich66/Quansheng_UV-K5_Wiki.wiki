@@ -40,6 +40,6 @@
    * [K5-Prog-Win](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Configuration-and-Update#k5-prog-win)
 *  [Official Configtool (Portable Radio CPS )](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Official_Config-Tool)
 *  [Official Firmware](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Firmware-official)
-*  [Modded Firmwares](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Modded-Firmwares)
+*  [Community Firmwares](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Modded-Firmwares)
     * [Fagci spectrum-mod manual](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Modded-Firmwares#fagci-spectrum-mod)
 * [UV-K5 Fonttable ToDo](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/UV%E2%80%90K5_Fonttable)
