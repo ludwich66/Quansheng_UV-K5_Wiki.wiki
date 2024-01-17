@@ -1,3 +1,5 @@
+# The information is outdated and incomplete due to the large number of MODS!
+
 [Modded-Firmwares from Tunas](https://github.com/Tunas1337/UV-K5-Modded-Firmwares)
 
 ***
