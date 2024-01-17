@@ -1,3 +1,5 @@
+# Usage
+
 To | Do | Response
 -- | -- | --
 Device-Configuration with<br>AnonymPortableStationCPS<br>or Chirp | Turn on the device | First turn Device on, then Plugin Kenwood Connector
@@ -20,6 +22,8 @@ https://cn.linkedin.com/company/quanshengradios
 
 ***
 # CHIRP
+
+[CHIRP-Website](https://chirp.danplanet.com/projects/chirp/wiki/Download)
 
 ![QS-CHIRP](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/41211b57-7aee-44a8-b927-7b30107a90eb)
 
