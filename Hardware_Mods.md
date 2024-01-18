@@ -76,3 +76,4 @@ Blob on PCB 1.4<br>
 Source: Phil McAllen<br>
 There is a Trace on PCB, Blob is in this Version not a Problem!<br>
 <img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/264cbef6-2982-4494-9741-3474fcc22967">
+<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/6ea1a9f7-49de-4b7e-82e9-ad5d1ebee52d">
