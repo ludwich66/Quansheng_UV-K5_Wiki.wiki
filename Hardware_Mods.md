@@ -71,3 +71,6 @@ Descryption: on many devices are soldering-blobs between connector and capacitor
 <img width="150" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/dc3dda70-b349-4798-874b-f11f3bed8276">
 <br>
 <img width="600" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/4790ffa7-fc27-4366-b0e5-59f4b61a3ca1">
+***
+Blob 1.4
+<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/264cbef6-2982-4494-9741-3474fcc22967">
