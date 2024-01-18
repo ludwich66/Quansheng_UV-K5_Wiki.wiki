@@ -25,7 +25,7 @@ n/a | 1.1.12 | [k5_4.00.01](https://github.com/amnemonic/Quansheng_UV-K5_Firmwar
 2023/09/02   | 1.1.12           | [k5_2.01.31](https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/firmware/k5_v2.01.31_publish.bin)     |     | (UV-K5)
 2023/09/02   | 1.1.12           | [k6_3.00.15](https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/firmware/k6_v3.00.15_publish.bin)    |     | (UV-K6)
 2023/11/11   | 1.1.12           | [k5_2.01.32](https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/firmware/k5_v2.01.32_publish.bin)     | Not released    | (UV-K5)
-2023   | 1.1.12           | [k5_4.00.06](https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/firmware/RT600_v4.00.06_publish.bin)     | Released on [Radtel Site](https://www.radtels.com/pages/software-download)    | (UV-K5)
+2023   | 1.1.12           | [k5_4.00.06](https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/firmware/RT600_v4.00.06_publish.bin)     | Released on [Radtel Site](https://www.radtels.com/pages/software-download)    | (UV-5R PLUS)
 2023   | 1.1.12           | [k5_4.00.07](https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/firmware/k5_v4.00.07_publish.bin)     | Released on [Radtel Site](https://www.radtels.com/pages/software-download)    | (UV-5R PLUS)
 
 
