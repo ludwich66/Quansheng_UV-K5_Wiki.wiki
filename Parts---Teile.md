@@ -44,7 +44,7 @@ HC H3601 |   |   |   | 2x4 | SOP8 |   |   |   |   |  
 K6 |   | RD01MUS2B-T113 K6 | RD01MUS2B-T113 k6 | 3 | SOT89 | Mitsubishi | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/K6_RD01MUS2B_Mitsubishi_Datasheet.pdf |   |   |  
 KC |   | RD02LUS2-T513 KC | DD02LUS2-T513 kC | 3 | SOT89 | Mitsubishi | https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KC_RD02LUS2_Mitsbishi.pdf |   |   |  
 LBF32G030 |   | MicControler |   |   |   |   |   |   |   |  
-LG |   | Transistor | 2SC3052 |   |   |   |   |   |   |  
+LG |   | Transistor | 2SC3052 | 3  | SOT-23  |secos  |https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/LG_2SC3052_%20Galaxy-Microelectronics_Datasheet.pdf   |   |   |  
 LN4898 |   | AudioAmpl. | Natlinear LN4898 | 2 x 4 | SOP8 | Natlinear | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/LN4898_Datasheet.pdf | 1W |   |  
 MIC |   | Microphone |   |   |   |   |   |   |   |  
 N9 |   | Dual Switching Diode | DANN222 | 3 |   | ON |   |   |   |  
@@ -142,7 +142,7 @@ R24 | Q12 | Big Trans | 2SC4226 |   | SOT-323 |   | https://github.com/amnemon
 NP6003 | Q13 | NMOSFET | NP6003MR | 3 | SOT-23-3L | Natlinear | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/NP6003_NP6003MR_Datasheet.pdf |   |   |  
 NJ | Q14 | Trans with Resistors | KRC109S | 3 | SOT-23 | KEC | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/NJ_KRC109S_KEC_Datasheet.pdf |   |   |  
 24 | Q15 | Transistor PNP | DTC114ECA | 3 | SOT23 |   | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/24_DTC114ECA_Galaxy%20Electrical.pdf |   |   |  
-LG | Q16 | Transistor | 2SC3052 |   |   |   |   |   |   |  
+LG | Q16 | Transistor | 2SC3052 | 3  | SOT23  |   | https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/LG_2SC3052_%20Galaxy-Microelectronics_Datasheet.pdf  |   |   |  
 24 | Q17 | Transistor PNP | DTC114ECA | 3 | SOT23 |   | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/24_DTC114ECA_Galaxy%20Electrical.pdf |   |   |  
 24 | Q18 | Transistor PNP | DTC114ECA | 3 | SOT23 |   | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/24_DTC114ECA_Galaxy%20Electrical.pdf |   |   |  
 24 | Q19 | Transistor PNP | DTC114ECA | 3 | SOT23 |   | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/24_DTC114ECA_Galaxy%20Electrical.pdf |   |   |  
