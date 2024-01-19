@@ -33,6 +33,7 @@
 * [Accesories](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Accesories)
   * [Programming-Cable](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Accesories#Programming-Cable)
   * [Car-Charge Battery-Eliminator](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Accesories#car-charger--battery-eliminator)
+  * [USB-C Battery-Pack](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Accesories#usb-c-battery-pack-2-x-18650-2600--3500-mah----seen-on-ali)
 # [Software](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Software)
 *  [Configuration-and-Update](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Configuration-and-Update)
    * [CHIRP](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Configuration-and-Update#chirp)
