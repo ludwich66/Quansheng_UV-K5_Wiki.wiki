@@ -8,7 +8,6 @@ More Details about Firmware and Functions see:<br>
 Source: Nicsure<br>
 Details: https://github.com/nicsure/quansheng-dock-fw<br>
 <br>
-<img width="800" alt="Quansheng Dock" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/b19c9c4c-7389-4d33-b6d6-dfb23869005b">
-
+<img width="800" alt="Quansheng Dock" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/72e35fb5-9e20-49ae-b45f-56a1f3af86cb">
 
 
