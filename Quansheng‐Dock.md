@@ -1,4 +1,4 @@
-# Quansheng Dock
+# Quansheng Dock Cable
 Is a connection Cable between PC-Audio -- UV-Kx-Radio -- External-MIC
 
 Source: Nicsure<br>
