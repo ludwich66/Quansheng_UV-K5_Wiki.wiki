@@ -1,5 +1,7 @@
 # Quansheng Dock Cable
-Is a connection Cable between UV-Kx-Radio -- External-MIC -- PC-USB2SERIAL -- PC-Audio to be able to use the Quansheng-Dock-Software<br>
+Is a connection Cable between UV-Kx-Radio -- External-MIC -- PC-USB2SERIAL -- PC-Audio to be able to use the Quansheng-Dock-Software
+<br>
+<br>
 Source: Nicsure<br>
 Details: https://github.com/nicsure/quansheng-dock-fw<br>
 <br>
