@@ -4,6 +4,7 @@ Is a connection Cable between PC-Audio -- UV-Kx-Radio -- External-MIC
 Source: Nicsure<br>
 Details: https://github.com/nicsure/QuanshengDock<br>
 <br>
+More Details about Firmware and Functions see:<br>
 Source: Nicsure<br>
 Details: https://github.com/nicsure/quansheng-dock-fw<br>
 <br>
