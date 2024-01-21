@@ -16,7 +16,7 @@ Details: https://github.com/nicsure/QuanshengDock<br>
 
 <img width="300" alt="USb2SER" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/158e9a8b-80f2-4141-baab-b34064e49099">
 
-<img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/789132b8-b1ed-4442-8330-411c8ffeb137">
-
 <img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/ba1b6a1a-7850-4167-8c35-2e40054c70b1">
 
+<img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/1268b70c-cca8-49c7-8598-be6350460f20">
+<img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/8bde131d-f6df-4909-ae04-2af6e06ed86e">
