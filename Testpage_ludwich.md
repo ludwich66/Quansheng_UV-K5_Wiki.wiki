@@ -137,3 +137,8 @@ Wireless Frequency Copy<br>
 # secent UV-K10
 <img width="400" alt="UV-K10" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/fe760b2b-90e8-41d7-a10e-efe8ec249620">
 
+***
+# Quansheng UV-K5(99)
+<img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/87f665cd-3209-40a8-ac30-f5a1a218559b">
+
+
