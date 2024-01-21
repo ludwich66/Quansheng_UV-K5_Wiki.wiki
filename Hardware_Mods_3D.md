@@ -57,3 +57,10 @@ https://www.thingiverse.com/thing:6162203
 <br>
 
 [704894-volume-knob-protection-quansheng-uv-k5-uv-k6](https://www.printables.com/it/model/704894-volume-knob-protection-quansheng-uv-k5-uv-k6)
+
+# Volume-Knob
+@ Valentino Hesse
+
+https://www.printables.com/de/model/593335-quansheng-uv-k5-knobs-knoflik-pro-quansheng-uv-k5/comments
+
+<img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/ad1c33e9-9191-4877-a73c-f7d940a54cdb">
