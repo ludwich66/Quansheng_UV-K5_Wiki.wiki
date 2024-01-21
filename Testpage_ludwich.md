@@ -138,6 +138,10 @@ Wireless Frequency Copy<br>
 <img width="300" alt="UV-K10" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/fe760b2b-90e8-41d7-a10e-efe8ec249620">
 
 ***
+# Alafone UV-K5(8) "orange"
+<img width="236" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/4d0c8f2f-bcd0-47b8-8765-93274dfb4e13">
+
+***
 # Quansheng UV-K5(99)
 <img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/87f665cd-3209-40a8-ac30-f5a1a218559b">
 
