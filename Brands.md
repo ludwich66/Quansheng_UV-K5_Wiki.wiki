@@ -29,9 +29,9 @@ Registered models | UV-<br>K5 | UV-<br>K5 | UV-K5(2) | UV-K5(6) | UV-K5(8) | UV-
 Name | UV-K5  | BERLIN<br>BL-558  |   | |  UV-K6  |   |   |   |   |     | |||
 Akku BPK5 (mAh) |7.2V 1600 (Int. Cell Label 1400) 11,52Wh |7.2V 3000 (21.6Wh) |  |   |7.2V 1600 11,52Wh|   |   |   |   |  |7.2V 1600 11,52Wh ||7.2V 2200 15,84Wh|
 Power  | 5W | 5W |  |   | 5W |   |   |   |   |  | 4W |  |Real 5W (Lblt. 8W)|
-USB-Carge  | yes | yes |  |   | yes  |   |   |   |   |    | | |opt.|
-LCD Backcolor  | white  | amber |  |   | amber |   |   |   |   |    | | |blue|
-LCD Backcolor  | <img width="50" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/eaa33d37-414e-4214-92ff-4d6817d80e95"> | <img width="50" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/9afffd33-89af-4253-bd86-efe88ef3070e"> |  |   | <img width="50" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/9afffd33-89af-4253-bd86-efe88ef3070e"> |   |   |   |   |    | | |<img width="50" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/fb1e5ca6-2929-4a9b-b1eb-953f418a98ab">|
+USB-Carge  | yes | yes |  |   | yes |   |   |   |   |    | yes |  | opt.|
+LCD Backcolor  | white  | amber |  |   | amber |   |   |   |   |    | amber |  | blue |
+LCD Backcolor  | <img width="50" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/eaa33d37-414e-4214-92ff-4d6817d80e95"> | <img width="50" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/9afffd33-89af-4253-bd86-efe88ef3070e"> |  |   | <img width="50" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/9afffd33-89af-4253-bd86-efe88ef3070e"> |   |   |   |   |    |<img width="50" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/9afffd33-89af-4253-bd86-efe88ef3070e"> | |<img width="50" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/fb1e5ca6-2929-4a9b-b1eb-953f418a98ab">|
 FirmwareNrs ° | v2.* | |  |   | v3.* |   |   |   |   |    |    |  |v4.* |
 Hardware | 1.00 |  | |   | 1.00 |   |   |   |   |    |    |  |1.00|
 Diffs |  |  | |   | Sound ++ <br>[Two modified Caps](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Hardware_Mods#1-sound) |   |   |   |   |    |    | |No <br> USB-C <img width="50" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/1655afc1-a2dc-426f-977b-8ec0379d5866"> |
