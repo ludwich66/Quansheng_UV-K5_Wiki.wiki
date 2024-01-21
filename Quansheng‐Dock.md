@@ -10,5 +10,4 @@ Source: Nicsure<br>
 Details: https://github.com/nicsure/QuanshengDock<br>
 <br>
 <br>
-<img width="800" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/44f9fe7b-7277-4a70-b21a-a5fcfc063dfe">
-
+<img width="800" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/f00725e3-0fdb-4448-bdbc-835dbc0957c1">
