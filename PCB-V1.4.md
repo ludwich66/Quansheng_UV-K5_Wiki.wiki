@@ -1,6 +1,7 @@
 # PCB V1.4
 
 [The originals can be found on this Github page!](https://github.com/mentalDetector/Quansheng_UV-K5_PCB_R51-V1.4)
+Source: Phil McAllen & Manuel
 <br>
 <br>
 **Attention, the components on the back are mirrored! The view goes from level1 (keyboard) to level4 (processor side)**
