@@ -1,6 +1,6 @@
 # PCB V1.4
 
-<img width="230" alt="L1_Parts" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/c2e8d77e-542d-4cfb-b5b0-96df2ff981de">
+<img width="220" alt="L1_Parts" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/c2e8d77e-542d-4cfb-b5b0-96df2ff981de">
 
 <img width="200" alt="L1_Sandet" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/22149e1b-cef0-4c19-9c5e-7af75c85c62c">
 
