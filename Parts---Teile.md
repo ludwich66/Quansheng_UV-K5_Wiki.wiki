@@ -418,7 +418,7 @@ Frontside | 512 | R | 390Ω |   |   |   |   |   |   |  
 Frontside | 513 | R | 390Ω |   |   |   |   |   |   |  
 Frontside | 514 | R | 390Ω |   |   |   |   |   |   |  
 Frontside | 515 |   | nicht eingezeichnet |   |   |   |   |   |   |  
-Frontside | 516 |   | n.c. |   |   |   |   |   |   |  
+Frontside | 516 |   | n.c. |MOD: Tantal 16v 100uf 6032-25 Footprint   |   |   |   |   |   |  
 Frontside | 517 | R | 47kΩ |   |   |   |   |   |   |  
 Frontside | 518 | R | 1kΩ |   |   |   | InCircuitMeassure |   |   |  
 Frontside | 519 | R | 3.3kΩ |   |   |   |   |   |   |  
