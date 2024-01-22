@@ -1,8 +1,10 @@
 # PCB V1.4
 
 [The originals can be found on this Github page!](https://github.com/mentalDetector/Quansheng_UV-K5_PCB_R51-V1.4)
-<br><br>
-
+<br>
+**Attention, the components on the back are mirrored! The view goes from level1 (keyboard) to level4 (processor side)**
+<br>
+<br>
 <img width="220" alt="L1_Parts" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/c2e8d77e-542d-4cfb-b5b0-96df2ff981de">
 
 <img width="200" alt="L1_Sandet" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/22149e1b-cef0-4c19-9c5e-7af75c85c62c">
