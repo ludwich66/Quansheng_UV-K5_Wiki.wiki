@@ -17,14 +17,14 @@
 
 (Version 2023-09-11_QS_UV_K5_export_34.svg)
 
-https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/QS_UV_K5_export_34.svg
+HD Picture Frontside + Components: https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/UV-K5_1.4_PCB_2024-01-22_1900px/UV-K5_1.4_PCB_1%2BBT_1900.png
+HD Picture Backside + Components : https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/UV-K5_1.4_PCB_2024-01-22_1900px/UV-K5_1.4_PCB_4%2BBT_1900.png
 
 [All Datasheets are stored on Github from amnemonic](https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware)
 
 ***
 
-# Parts-List 
-
+# Parts-Lists
 
 Label | Part | Typ | Name | Pin | Case | Manufacturer | Datasheet-Link | Param1 | Param2 | Param3
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
