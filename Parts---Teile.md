@@ -5,6 +5,12 @@
 [More Infos to PCB V 1.4](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/PCB-V1.4)<br>
 [Schematics](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Schematic)<br>
 
+
+![](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/UV-K5_1.4_PCB_2024-01-22_1900px/UV-K5_1.4_PCB_1%2BBT_1900.png)
+
+
+
+
 ![](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/QS_UV_K5_export_34.png)<br>
 
 
