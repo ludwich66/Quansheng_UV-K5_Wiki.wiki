@@ -19,7 +19,7 @@
 
 <img width="200" alt="L4_Parts" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/510c7721-30c6-4acc-9be8-55c58153c76e">
 
-
+***
 X-Ray-Picture<br>
 Source: Gabriele, EN DEV Telegram Channel, 2023-09-04<br>
 
