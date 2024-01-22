@@ -1,11 +1,11 @@
 # PCB V1.4
 
-<img width="200" alt="L1_Parts" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/a4316922-ffb7-45cc-ac38-5f909f742cc6">
+<img width="230" alt="L1_Parts" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/a4316922-ffb7-45cc-ac38-5f909f742cc6">
 
 <img width="200" alt="L1_Sandet" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/22149e1b-cef0-4c19-9c5e-7af75c85c62c">
 
 <img width="200" alt="L2" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/2ecad9f8-ec6f-4e4b-ab60-e60bb927a237">
-
+<br>
 <img width="200" alt="L3" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/ae698005-e482-433c-9090-d20c5504479e">
 
 <img width="200" alt="L4_Sandet" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/b02b099b-6a1b-4074-b97b-a595a52d28e9">
