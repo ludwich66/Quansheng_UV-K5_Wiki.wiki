@@ -107,14 +107,14 @@ Nice Bug in Installer<br>
 ***
 # ICOM (facebookpage)
 
-<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/d67d7857-f635-48fe-8ae0-fec5abbcbe61">
+<img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/d67d7857-f635-48fe-8ae0-fec5abbcbe61">
 
 ***
 # KSUN UV60D
 
-<img width="300" alt="UV60D" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/bbece2a4-80da-4ced-9c12-61e45b9a4a74">
+<img width="200" alt="UV60D" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/bbece2a4-80da-4ced-9c12-61e45b9a4a74">
 
-<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/364d2212-013c-4f2a-8b00-e7e5de9f6c78">
+<img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/364d2212-013c-4f2a-8b00-e7e5de9f6c78">
 
 ***
 # DesignWonder Baofeng K5 Pro Max
