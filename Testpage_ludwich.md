@@ -145,4 +145,8 @@ Wireless Frequency Copy<br>
 # Quansheng UV-K5(99)
 <img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/87f665cd-3209-40a8-ac30-f5a1a218559b">
 
+***
+# Texas UV-K5
+Telegram EN, @Mr Chuya
+<img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/72ff82ca-ca47-4fbe-b3e8-3b0a78cf1f18">
 
