@@ -135,17 +135,17 @@ Wireless Frequency Copy<br>
 
 ***
 # secent UV-K10
-<img width="300" alt="UV-K10" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/fe760b2b-90e8-41d7-a10e-efe8ec249620">
+<img width="200" alt="UV-K10" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/fe760b2b-90e8-41d7-a10e-efe8ec249620">
 
 ***
 # Alafone UV-K5(8) "orange"
-<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/4d0c8f2f-bcd0-47b8-8765-93274dfb4e13">
+<img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/4d0c8f2f-bcd0-47b8-8765-93274dfb4e13">
 
 ***
 # Quansheng UV-K5(99)
-<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/87f665cd-3209-40a8-ac30-f5a1a218559b">
+<img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/87f665cd-3209-40a8-ac30-f5a1a218559b">
 
 ***
 # Texas UV-K5
 Telegram EN, @Mr Chuya<br>
-<img width="300" alt="Texas" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/df73b9dc-67e0-4e96-be50-0f87f06e7c82">
+<img width="200" alt="Texas" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/df73b9dc-67e0-4e96-be50-0f87f06e7c82">
