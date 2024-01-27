@@ -80,18 +80,18 @@ with UCB-C? NO!! see Servicemail:
 ***
 # POWERFUL UV-s5 (UV-K5) Armenia, 8W label
 <br>
-<img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/80df9d4d-5c65-4b9d-b6cf-b8bd954acf48">
+<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/80df9d4d-5c65-4b9d-b6cf-b8bd954acf48">
 
-<img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/b6fc6d11-6e96-4a10-92c8-bc1f47118319">
+<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/b6fc6d11-6e96-4a10-92c8-bc1f47118319">
 
 ***
 # RETEVIS RA-79 (UV-K5)
 
-<img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/1167e79a-229a-40fe-8644-3398f6d20b1e">
+<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/1167e79a-229a-40fe-8644-3398f6d20b1e">
 <br>
-<img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/ec46f589-dcaf-4258-ab32-3bb16bcdbbee">
+<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/ec46f589-dcaf-4258-ab32-3bb16bcdbbee">
 <br>
-<img width="400" alt="Akku" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/ec4e32ff-236c-4606-a4b6-f1c71b26206a">
+<img width="300" alt="Akku" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/ec4e32ff-236c-4606-a4b6-f1c71b26206a">
 
 Retevis CPS 1.0 2023-02-11 07:49:36 (Read in QS Device works)
 Nice Bug in Installer<br>
@@ -139,13 +139,13 @@ Wireless Frequency Copy<br>
 
 ***
 # Alafone UV-K5(8) "orange"
-<img width="236" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/4d0c8f2f-bcd0-47b8-8765-93274dfb4e13">
+<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/4d0c8f2f-bcd0-47b8-8765-93274dfb4e13">
 
 ***
 # Quansheng UV-K5(99)
-<img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/87f665cd-3209-40a8-ac30-f5a1a218559b">
+<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/87f665cd-3209-40a8-ac30-f5a1a218559b">
 
 ***
 # Texas UV-K5
-Telegram EN, @Mr Chuya
-<img width="400" alt="Texas" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/df73b9dc-67e0-4e96-be50-0f87f06e7c82">
+Telegram EN, @Mr Chuya<br>
+<img width="300" alt="Texas" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/df73b9dc-67e0-4e96-be50-0f87f06e7c82">
