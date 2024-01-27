@@ -100,7 +100,7 @@ Nice Bug in Installer<br>
 ***
 # WEIRCOM UV-5R (UV-K5)
 
-<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/70dd360c-9301-402d-9128-3af58670bffa">
+<img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/70dd360c-9301-402d-9128-3af58670bffa">
 
 <img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/2c9ce54f-1696-41c5-b9c5-863de90fd91f">
 
@@ -119,7 +119,7 @@ Nice Bug in Installer<br>
 ***
 # DesignWonder Baofeng K5 Pro Max
 
-<img width="300" alt="Baofeng K5 Pro Max" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/0be448a8-3d2f-4a29-a87c-44ba890c38f0">
+<img width="200" alt="Baofeng K5 Pro Max" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/0be448a8-3d2f-4a29-a87c-44ba890c38f0">
 
 Band 65-520MHz
 Frequency 1 136-174MHz(RX / TX)<br>
