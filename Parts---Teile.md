@@ -27,9 +27,8 @@ https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/UV-K5_1.4_P
 
 # Parts-Lists
 
-
 ***
-NEU
+NEU 28-01-2024 Thanks to Phil McAllen for the additional measurement!
 ***
 
 Label | Part | Typ | Name | Pin | Case | Manufacturer | Datasheet-Link | Param1 | Param2
