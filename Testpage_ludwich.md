@@ -149,3 +149,8 @@ Wireless Frequency Copy<br>
 # Texas UV-K5
 Telegram EN, @Mr Chuya<br>
 <img width="200" alt="Texas" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/df73b9dc-67e0-4e96-be50-0f87f06e7c82">
+
+***
+# Jucjet
+Telegram EN, User "." <br>
+<img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/4f3bf5a6-7ba4-4714-a35a-41b60b387719">
