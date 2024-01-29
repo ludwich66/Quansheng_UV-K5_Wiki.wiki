@@ -6,9 +6,11 @@
 [Schematics](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Schematic)<br>
 
 
-<img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/UV-K5_1.4_PCB_2024-01-22_1900px/UV-K5_1.4_PCB_Parts_Frontside_V37.png">
 
-<img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/UV-K5_1.4_PCB_2024-01-22_1900px/UV-K5_1.4_PCB_4%2BBT_1900.png">
+<img width="400" alt="Front" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/UV-K5_1.4_PCB_VIA_Front_BT_V38.png">
+
+<img width="400" alt="Back" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/UV-K5_1.4_PCB_VIA_Back_BT_V38.png">
+
 <br>
 **Attention, the components on the back are mirrored! The view goes from level1 (keyboard) to level4 (processor side)**
 <br>
