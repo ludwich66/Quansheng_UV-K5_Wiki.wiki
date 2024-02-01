@@ -60,7 +60,7 @@ LBF32G030 |   | MicControler |   |   |   |   |   |   |  
 LG |   | Transistor | 2SC3052 | 3 | SOT23 | Secos | https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/LG_2SC3052_%20Galaxy-Microelectronics_Datasheet.pdf |   |  
 LN4898 |   | AudioAmpl. | Natlinear LN4898 | 2 x 4 | SOP8 | Natlinear | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/LN4898_Datasheet.pdf | 1W |  
 MIC |   | Microphone |   |   |   |   |   |   |  
-N9 |   | Dual Switching Diode | DANN222 | 3 |   | ON |   |   |  
+N9 |   | Dual Switching Diode | DANN222 | 3 |   | ON |https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/N9_Dual-Diode_dan222_on.pdf   |   |  
 N9 |   | Power Mosfet P ch | AP2307GN-HF-3 | 3 | SOT-23 | Advanced Power Electronics Corp. |   |   |  
 N9 |   | P-Channel 60-V (D-S) MOSFET | Si2309CDS | 3 | SOT-24 | Vishay Siliconix |   |   |  
 NJ |   | Trans with Resistors | KRC109S | 3 | SOT-23 | KEC | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/NJ_KRC109S_KEC_Datasheet.pdf |   |  
