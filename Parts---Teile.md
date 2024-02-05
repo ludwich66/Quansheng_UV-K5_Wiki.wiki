@@ -125,7 +125,7 @@ UD | D20 |   | KDS114E |   |   |   |   |   |  
   | L21 | L | 100nH |   | 073 |   |   |   |  
   | L22 | L | 31nH |   | 077 |   |   |   |  
 XS5822 | U01 | Charge IC | 2-4 Cell Bat Charger | 2 x 4 + 1 | E SOP8 | ShenZen ChipSourceTek | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/XS5822_Datasheet_V1.0.pdf |   |  
-C4 | U02 | LDO TLV700 | TLV70031DSER | 5 | SC-70, SOT | TI | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/C4_TLV700_TI_Datasheet.pdf | 1,8 V |  
+C4 | U02 |  | EMC4 / UMC4N / FMC4A | 5 | SC-70, SOT | Rohm | https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/C4_UMC4N.PDF | SC-88A/SC-74A |  
 C4 | U03 | LDO TLV700 | TLV70031DSER | 5 | SC-70, SOT | TI | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/C4_TLV700_TI_Datasheet.pdf | 1,8 V |  
 C4 | U04 | LDO TLV700 | TLV70031DSER | 5 | SC-70, SOT | TI | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/C4_TLV700_TI_Datasheet.pdf | 1,8 V |  
 C4 | U05 | LDO TLV700 | TLV70031DSER | 5 | SC-70, SOT | TI | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/C4_TLV700_TI_Datasheet.pdf | 1,8 V |  
