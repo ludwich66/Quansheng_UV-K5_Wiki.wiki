@@ -50,7 +50,7 @@ BK1080 |   | FM Receiver IC V2.1 | Bk1080 Beken | 2x4 |   | Beken | https://gi
 BK4819 |   | Analog two Way Radio IC | Bk4819 Beken | QFN 4x4 32 Pin |   | Beken | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/BK4819_Datasheet_V1.0.pdf |   |  
 BL24C64 |   | EEPROM | Two-wire Serial EEPROM | 2x4 | JEDEC SOIC | Shanghai Belling Corp., Ltd | https://github.com/ludwich66/Quansheng_UV-K5_Firmware/blob/main/hardware/BL24C64_Datasheet.pdf | 64K 8192*8 |  
 C4 |   | UMC4N | DUAL COMPLEMENTARY PRE-BIASED TRANSISTORS |   |   |   | https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/C4_UMC4N.PDF |   |  
-C4 |   | LDO TLV700 | TLV70031DSEΩ | 5 | SC-70, SOT | TI | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/C4_TLV700_TI_Datasheet.pdf | 1,8 V |  
+C4 | WRONG!  | LDO TLV700 | TLV70031DSEΩ | 5 | SC-70, SOT | TI | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/C4_TLV700_TI_Datasheet.pdf | 1,8 V |  
 DP32G030 |   | Microcontroler |   |   |   | Action Dynamic Tech.(HK) Trading Co. |   |   |  
 FG12864390-FKFW |   | LCD | FG12864390-FkFW | 12 | Modul |   |   | Hardware 132x65 px | The Firmware uses only 128x64 px
 HC H3601 |   |   |   | 2x4 | SOP8 |   |   |   |  
