@@ -59,3 +59,8 @@ fork from egzumer
 [matoz](https://github.com/qshosfw/matoz)
 <br>
 https://github.com/qshosfw/matoz
+
+***
+[joaquimorg](https://github.com/joaquimorg)
+<br>
+[uv-k5-firmware-custom](https://github.com/joaquimorg/uv-k5-firmware-custom)
