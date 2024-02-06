@@ -41,7 +41,6 @@ Interesting extensions of the basic firmware .26
 
 ***
 [kamilsss655](https://github.com/kamilsss655)
-fork from egzumer
 <br>
 [uv-k5-firmware-custom](https://github.com/kamilsss655/uv-k5-firmware-custom)
 
