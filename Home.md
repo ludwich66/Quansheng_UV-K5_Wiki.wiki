@@ -19,7 +19,7 @@ I try to name sources as possible, but often I can't assign who was diligent. Co
 ## [Links to many people working on the UV-K5](https://github.com/ludwich66/Quansheng_UV-K5_Wiki)
 
 ## [🐸📝 UV-K5 Family Wiki-News]
-* [2024-02-07 Add improved Parts Picture V38](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Parts---Teile#overview-picture)
+* [2024-02-07 Add improved Parts Picture V39](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Parts---Teile#overview-picture)
 * [2024-01-27 Add improved Parts Picture V38](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Parts---Teile#overview-picture)
 * [2024-01-27 Add Pictures from UV-K5 Model "Texas"](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Testpage_ludwich#texas-uv-k5)
 * [2024-01-21 3D Print: Volume-Knob](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Hardware_Mods_3D#volume-knob)
