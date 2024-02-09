@@ -70,8 +70,8 @@ NJ |   | Trans with Resistors | KRC109S | 3 | SOT-23 | KEC | https://github.com
 NP6003 |   | NMOSFET | NP6003MR | 3 | SOT-23-3L | Natlinear | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/NP6003_NP6003MR_Datasheet.pdf |   |  
 04S |   | DualOpAmp | LM2904S | 2 x 4 |   | Diodes | https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/O4S_LM2904S_OPAMP_DIODES.pdf |   |  
 Q533 |   | LDO 3v3 | MD53U33 | 3 | SOT89 | Shanghai-Mingda-Microelectronics | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/Q533_Shanghai-Mingda-Microelectronics-MD53U33_C111686.pdf | 3,3V | 500mA
-R24 |   | Small | 2SC3356 |   | SOT-23 |   | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/R24_2SC4226_Datasheet.PDF |   |  
-R24 |   | Big | 2SC4226 |   | SOT-323 |   | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/R24_2SC4226_Datasheet.PDF |   |  
+R24 |   | Small NPN-RF | 2SC3356 |   | SOT-23 |   | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/R24_2SC4226_Datasheet.PDF |   |  
+R24 |   | Big NPN-RF | 2SC4226 |   | SOT-323 |   | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/R24_2SC4226_Datasheet.PDF |   |  
 SS14 |   | Schottkydiode | SS14 | 2 | DO-214AC |   |   | 40V | 1A
 ST7565P |   | Sitronix ST7565 | 65 x 132 Dot Matrix LCD Controller/Driver |   |   | Sitronix | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/ST7565P_Datasheet_V2.3.pdf |   |  
 ST7565R |   | Sitronix ST7566 | 65 x 132 Dot Matrix LCD Controller/Driver |   |   | Sitronix | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/ST7565R_Datasheet_V1.7.pdf |   |  
