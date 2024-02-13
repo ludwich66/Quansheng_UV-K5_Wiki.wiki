@@ -67,7 +67,7 @@ Source: Telegram RU, 2023-12-21<br>
 User: SochiFix, Erik S<br>
 Descryption: on many devices are soldering-blobs between connector and capacitor found<br>
 <img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/b28a66ef-e3dc-4fc4-bef6-713f0ea7dc99">
-<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/081157d4-3af1-4204-a3a1-b3f15b13db9c">
+<img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/081157d4-3af1-4204-a3a1-b3f15b13db9c">
 <img width="150" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/dc3dda70-b349-4798-874b-f11f3bed8276">
 <br>
 <img width="600" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/4790ffa7-fc27-4366-b0e5-59f4b61a3ca1">
@@ -78,7 +78,7 @@ Source: Phil McAllen<br>
 1.Step <br>
 Carefully lift the display frame<br>
 <img width="300" alt="image1" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/c6e33274-da76-43e6-9520-f623f301dacb">
-<img width="200" alt="image2" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/1332a5bf-f9f5-43d3-a526-b74b5d646287">
+<img width="300" alt="image2" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/1332a5bf-f9f5-43d3-a526-b74b5d646287">
 <img width="300" alt="image3" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/b3d8c4aa-ed2d-4d4d-8ea6-71ab69709814">
 <br>
 There is a Trace between Cap and Connector on PCB 1.4, Solder-Blob is in this Version not a Problem!<br>
