@@ -67,6 +67,8 @@ Source: Phil McAllen<br>
 <img width="200" alt="image1" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/c6e33274-da76-43e6-9520-f623f301dacb">
 <img width="200" alt="image2" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/1332a5bf-f9f5-43d3-a526-b74b5d646287">
 <img width="200" alt="image3" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/b3d8c4aa-ed2d-4d4d-8ea6-71ab69709814">
+<img width="200" alt="image4" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/b68ba22c-3bd9-40f9-9e4b-fe97394f0a93">
+
 <br>
 <br>
 2.Step: Check PCB and clean this Bridge (see next section too)<br>
