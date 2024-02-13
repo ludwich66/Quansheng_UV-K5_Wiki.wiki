@@ -59,10 +59,24 @@ Source: Telegram, 2023-09-11<br>
 User: Matt<br>
 <img width="600" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/e73ad10c-0d25-4bda-bcbf-4dd7bc76af3b">
 
+
+***
+# Fix Solder-Blob on PCB 1.4<br>
+Source: Phil McAllen<br>
+1.Step: Carefully lift the display frame<br>
+<img width="200" alt="image1" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/c6e33274-da76-43e6-9520-f623f301dacb">
+<img width="200" alt="image2" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/1332a5bf-f9f5-43d3-a526-b74b5d646287">
+<img width="200" alt="image3" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/b3d8c4aa-ed2d-4d4d-8ea6-71ab69709814">
+<br>
+<br>
+2.Step: Check PCB and clean this Bridge<br>
+On PCB 1.4 is a Trace between Cap and Connector, Solder-Blob is in this Version not a Problem!<br>
+<img width="270" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/264cbef6-2982-4494-9741-3474fcc22967">
+<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/6ea1a9f7-49de-4b7e-82e9-ad5d1ebee52d">
+
 ***
 
 # Fix Sound-Connector Soldering Blob
-
 Source: Telegram RU, 2023-12-21<br>
 User: SochiFix, Erik S<br>
 Descryption: on many devices are soldering-blobs between connector and capacitor found<br>
@@ -71,21 +85,5 @@ Descryption: on many devices are soldering-blobs between connector and capacitor
 <img width="150" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/dc3dda70-b349-4798-874b-f11f3bed8276">
 <br>
 <img width="600" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/4790ffa7-fc27-4366-b0e5-59f4b61a3ca1">
-
-***
-Fix Solder-Blob on PCB 1.4<br>
-Source: Phil McAllen<br>
-1.Step <br>
-Carefully lift the display frame<br>
-<img width="200" alt="image1" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/c6e33274-da76-43e6-9520-f623f301dacb">
-<img width="200" alt="image2" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/1332a5bf-f9f5-43d3-a526-b74b5d646287">
-<img width="200" alt="image3" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/b3d8c4aa-ed2d-4d4d-8ea6-71ab69709814">
-<br>
-<br>
-There is a Trace between Cap and Connector on PCB 1.4, Solder-Blob is in this Version not a Problem!<br>
-<img width="270" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/264cbef6-2982-4494-9741-3474fcc22967">
-<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/6ea1a9f7-49de-4b7e-82e9-ad5d1ebee52d">
--
-
 
 
