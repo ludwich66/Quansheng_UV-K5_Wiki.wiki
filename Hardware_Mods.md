@@ -98,8 +98,12 @@ Source: Telegram, 2023-12-21<br>
 <br>
 OR
 <br>
-1: On PCB 1.?, Cut Trace between Capacitor  (516 empty)<br>
+1: On PCB 1.?, Cut Trace between Capacitor (516 empty)<br>
 2: Mount a 100µF 16V Tantal Capacitor (Size: 6032-25)<br>
+<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/81036d27-7d06-41d5-a846-9507c671cecd">
+<br>
+<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/e18f8fa2-5729-4324-9031-51aeb6cd4521">
+<br>
 <img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/fdf8dd60-0e00-40ac-9571-3767aeca7eeb">
 <br>
 ***
