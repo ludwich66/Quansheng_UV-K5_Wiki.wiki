@@ -61,7 +61,7 @@ User: Matt<br>
 
 
 ***
-# Fix Solder-Blob on PCB 1.4<br>
+# 3. Fix Solder-Blob on PCB 1.4<br>
 Source: Phil McAllen<br>
 1.Step: Carefully lift the display frame<br>
 <img width="200" alt="image1" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/c6e33274-da76-43e6-9520-f623f301dacb">
@@ -78,7 +78,7 @@ On PCB 1.4 is a Trace between Cap and Connector, Solder-Blob is in this Version 
 
 ***
 
-# Fix Sound-Connector Soldering Blob
+# 4. Fix Sound-Connector Soldering Blob
 Source: Telegram RU, 2023-12-21<br>
 User: SochiFix, Erik S<br>
 Descryption: on many devices are soldering-blobs between connector and capacitor found<br>
@@ -88,4 +88,19 @@ Descryption: on many devices are soldering-blobs between connector and capacitor
 <br>
 <img width="600" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/4790ffa7-fc27-4366-b0e5-59f4b61a3ca1">
 
+***
+
+# 5. Fix Power failure with external Handset (warming Speaker with DC on Output)
+Source: Telegram, 2023-12-21<br>
+1: On PCB 1.4, desolder first resistor (510 0 Ohm)<br>
+2: Mount a 100µF 16V Tantal Capacitor (Size: 6032-25)<br>
+<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/f3e7e967-e66e-48ca-91d7-4f2cfba973b2">
+<br>
+OR
+<br>
+1: On PCB 1.?, Cut Trace between Capacitor  (516 empty)<br>
+2: Mount a 100µF 16V Tantal Capacitor (Size: 6032-25)<br>
+<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/fdf8dd60-0e00-40ac-9571-3767aeca7eeb">
+<br>
+***
 
