@@ -90,7 +90,8 @@ Descryption: on many devices are soldering-blobs between connector and capacitor
 
 ***
 
-# 5. Fix Power failure with external Handset (warming Speaker with DC on Output)
+# 5. Fix Power failure with external Handset (warming Speaker with DC on Output) or
+     Unwanted busy channel lockout effect on external PTT.
 Source: Telegram, 2024-02-15<br>
 User: .. / .... .-- . / .--.---.--.-.. .
 Thanks for  Comment from User EGZUMER:
