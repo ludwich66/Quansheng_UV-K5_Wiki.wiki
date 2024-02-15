@@ -93,6 +93,9 @@ Descryption: on many devices are soldering-blobs between connector and capacitor
 # 5. Fix Power failure with external Handset (warming Speaker with DC on Output)
 Source: Telegram, 2024-02-15<br>
 User: .. / .... .-- . / .--.---.--.-.. .
+Thanks for  Comment from User EGZUMER:
+"To be precise, the direct cause of heating is the shorting blob, no short - no heating, although the capacitor
+will fix it too. The actual issue that capacitor fixes is unwanted busy channel lockout effect on external PTT."
 <br>
 1: On PCB 1.4, desolder first resistor (510 0 Ohm)<br>
 2: Mount a 100µF 16V Tantal Capacitor (Size: 6032-25)<br>
