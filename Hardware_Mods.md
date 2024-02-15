@@ -91,20 +91,22 @@ Descryption: on many devices are soldering-blobs between connector and capacitor
 ***
 
 # 5. Fix Power failure with external Handset (warming Speaker with DC on Output)
-Source: Telegram, 2023-12-21<br>
+Source: Telegram, 2024-02-15<br>
+User: .. / .... .-- . / .--.---.--.-.. .
+<br>
 1: On PCB 1.4, desolder first resistor (510 0 Ohm)<br>
 2: Mount a 100µF 16V Tantal Capacitor (Size: 6032-25)<br>
 <img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/f3e7e967-e66e-48ca-91d7-4f2cfba973b2">
 <br>
+<br>
 OR
+<br>
 <br>
 1: On PCB 1.?, Cut Trace between Capacitor (516 empty)<br>
 2: Mount a 100µF 16V Tantal Capacitor (Size: 6032-25)<br>
 <img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/81036d27-7d06-41d5-a846-9507c671cecd">
-
 <img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/e18f8fa2-5729-4324-9031-51aeb6cd4521">
-
 <img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/fdf8dd60-0e00-40ac-9571-3767aeca7eeb">
-<br>
+
 ***
 
