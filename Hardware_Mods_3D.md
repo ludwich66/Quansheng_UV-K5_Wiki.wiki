@@ -61,7 +61,7 @@ https://www.thingiverse.com/thing:6162203
 
 ***
 # Volume-Knob
-@ Valentino Hesse
+@ Valentino Hesse<br>
 
 https://www.printables.com/de/model/593335-quansheng-uv-k5-knobs-knoflik-pro-quansheng-uv-k5/comments
 
@@ -69,7 +69,8 @@ https://www.printables.com/de/model/593335-quansheng-uv-k5-knobs-knoflik-pro-qua
 
 ***
 # Base Stand
-@ iw9hlv
+@ iw9hlv<br>
+
 https://www.thingiverse.com/iw9hlv
 
 <img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/cfc14c1b-c433-4dcf-a86b-4de4b38c5f22">
