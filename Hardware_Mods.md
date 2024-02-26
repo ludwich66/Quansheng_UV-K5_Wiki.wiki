@@ -118,7 +118,7 @@ Source: Telegram, 2024-02-26<br>
 User: Teda (Dario IV3NFC)<br>
 YT: https://www.youtube.com/shorts/vjpNC3NNJBk
 <br>
-https://de.aliexpress.com/item/1005006603092025.html?srcSns=sns_Copy&spreadType=socialShare&bizType=ProductDetail&social_params=21401225848&aff_fcid=a259fa3936054e09a9f210c6ff2b1350-1708982857586-00512-_mOkeTDs&tt=MG&aff_fsk=_mOkeTDs&aff_platform=default&sk=_mOkeTDs&aff_trace_key=a259fa3936054e09a9f210c6ff2b1350-1708982857586-00512-_mOkeTDs&shareId=21401225848&businessType=ProductDetail&platform=AE&terminal_id=758e48bf62c742c2af1adeac23c43bc8&afSmartRedirect=y&gatewayAdapt=4itemAdapt
+[ALI](https://de.aliexpress.com/item/1005006603092025.html?srcSns=sns_Copy&spreadType=socialShare&bizType=ProductDetail&social_params=21401225848&aff_fcid=a259fa3936054e09a9f210c6ff2b1350-1708982857586-00512-_mOkeTDs&tt=MG&aff_fsk=_mOkeTDs&aff_platform=default&sk=_mOkeTDs&aff_trace_key=a259fa3936054e09a9f210c6ff2b1350-1708982857586-00512-_mOkeTDs&shareId=21401225848&businessType=ProductDetail&platform=AE&terminal_id=758e48bf62c742c2af1adeac23c43bc8&afSmartRedirect=y&gatewayAdapt=4itemAdapt)
 <br>
 <img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/ca39893c-5ea9-4916-953c-8fd613a91fae">
 <img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/ec1d18cc-e58a-4326-b19a-33594c246a31">
