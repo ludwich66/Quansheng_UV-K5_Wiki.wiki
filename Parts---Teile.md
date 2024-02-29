@@ -40,7 +40,7 @@ Label | Part | Typ | Name | Pin | Case | Manufacturer | Datasheet-Link | Param1 
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 2301AA |   | P-Mosfet | Si2301DS | 3 | TO-236 (SOT-23) | Vishay | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/2301A_SI2301_Datasheet.pdf | 2,5V |  
 242330 | Accu! | Controlertyp? |   | DIP 2x3 |   |   |   |   |  
-14 |   | Transistor PNP | DTA114EEE | 3 | SOT23 |   |  |   |  
+14 |   | Transistor PNP | DTA114E | 3 | SOT23 |   |  |   |  
 24 |   | Transistor PNP | DTC114ECA | 3 | SOT23 |   | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/24_DTC114ECA_Galaxy%20Electrical.pdf |   |  
 2TY |   | PNP | S8550 | 3 |   |   | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/S8550-2TY-PNP_Datasheet.pdf |   |  
 3149A |   | Buck DC-DC | ME3149 | 2 x 4 |   | ChipSourceTek | https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/ME3149_Datasheet_Buck-DC-DC_ChipSourceTek.cn_en.pdf |   |  
