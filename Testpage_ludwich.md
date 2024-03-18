@@ -154,3 +154,9 @@ Telegram EN, @Mr Chuya<br>
 # Jucjet UV-K5
 Telegram EN, User "." <br>
 <img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/4f3bf5a6-7ba4-4714-a35a-41b60b387719">
+
+***
+# UV-K5 with transparent Case UV-K5
+Telegram RU, User "Roman Barinov" <br>
+
+<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/2eb63884-1ee1-44c7-a988-4d69bede940c">
