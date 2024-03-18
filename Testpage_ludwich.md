@@ -158,5 +158,4 @@ Telegram EN, User "." <br>
 ***
 # UV-K5 with transparent Case
 Telegram RU, User "Roman Barinov" <br>
-
 <img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/2eb63884-1ee1-44c7-a988-4d69bede940c">
