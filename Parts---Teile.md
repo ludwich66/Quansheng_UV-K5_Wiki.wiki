@@ -79,9 +79,9 @@ ST7565R |   | Sitronix ST7566 | 65 x 132 Dot Matrix LCD Controller/Driver |   
 TY |   | Switching Diode | 1SS241 | 2 |   | Toshiba | https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/TY_1SS241_Toshiba_Datasheet.pdf |   |  
 UD |   | Diode | KDS114E | 2 | SOD-323F | KEC | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/UD_KDS114E_Diode_KEC_Datasheet.pdf |   |  
 UW |   | N-Channel Fet | 2SK3078 | 3 | SOT89 | Toshiba | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/UW_2SK3078_Toshiba_Datasheet.pdf |   |  
-WA |   | Zenerdiode 1,0V |   | 2 |   | NXP |   | 1,0V |  
-WD |   | Zenerdiode 8,2V | BZT52C8V2 | 2 |   | NXP |   | 8,2V |  
-WL |   | Zenerdiode 1,2V | PZU12*A/DG | 2 |   | NXP |   | 1,2V |  
+WA |   | Zenerdiode 6,2V | BZT52C6V2   | 2 |   |  | changed 26-032024 | 6,2V |  
+WD |   | Zenerdiode 8,2V | BZT52C8V2 | 2 |   |  |   | 8,2V |  
+WL |   | Zenerdiode 18V | BZT52C18 | 2 |   |  | changed 26-032024 | 18V |  
 XS5822 |   | Charge IC | 2-4 Cell Bat Charger | 2 x 4 + 1 | E SOP8 | ShenZen ChipSourceTek | https://github.com/amnemonic/Quansheng_UV-K5_Firmware/blob/main/hardware/XS5822_Datasheet_V1.0.pdf |   |  
   |   |   |   |   |   |   |   |   |  
   |   |   |   |   |   |   |   |   |  
