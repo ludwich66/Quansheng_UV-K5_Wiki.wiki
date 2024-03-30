@@ -36,3 +36,37 @@ See Subpages
 * [Schematic_Power_USB](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Schematic_Power_USB)
 * [Schematic_Charger KiCad](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Schematic_Charger)
 * [Schematic_Akku](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Schematic_Akku)
+
+
+
+***
+DP32G030 MPU // PIN-Assignment
+
+PA03 Keypad C1
+PA04 Keypad C2
+PA05 Keypad C3
+PA06 Keypad C4
+PA07 K - UART1 TX
+PA08 K - UART1 RX
+PA09 Battery voltage        (opt: SPI0 SSN)
+PA10 Keypad R1 + EEPROM_SCL (opt: SPI0 CLK)
+PA11 Keypad R2 + EEPROM_SDA (opt: SPI0 MISO)
+PA12 Keypad R3 + VOICE_0    (opt: SPI0 MOSI)
+PA13 Keypad R4 + VOICE_1
+PA14 Battery Current
+
+PB06 BACKLIGHT
+PB07 ST7565_??? P10                  (opt: SPI0 SSN, I2C0 SCL, UART0 TX)
+PB08 ST7565_SCL P7                   (opt: SPI0 CLK, I2C0 SDA, UART0 RX)
+PB09 ST7565_A0  P8                   (opt: SPI0 MISO)
+PB10 ST7565_SI  P6                   (opt: SPI0 MOSI)
+PB11 ST7565_RES P12 + SWD_IO  + TP14
+PB14 BK4819_GPIO2   + SWD_CLK + TP13 (opt: UART2 TX)
+PB15 BK1080 RF On/Off                (opt: UART2 RX)
+
+PC0 BK4819_SCN
+PC1 BK4819_SCL
+PC2 BK4819_SDA
+PC3 FLASHLIGHT
+PC4 Speaker Amp On/Off
+PC5 PTT
