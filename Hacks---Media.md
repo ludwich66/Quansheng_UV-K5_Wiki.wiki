@@ -34,7 +34,9 @@ https://mikhail-yudin.ru/notes/quansheng-uv-k5-opyt-raboty/
 
 [YT "Ham Radio DX", Playlist](https://www.youtube.com/watch?v=uE2duF07CyU&list=PLSuX83ay4Ouh_qMAC79F92DNVaOtywmC5)
 
+
 **German Channel Funkwelle**
+
 [YT "Funkwelle" Arthur Konze, Quansheng UV-K5 📱, Sendebetrieb CB Funk, Kurzwelle & 6m Band? 04-2024](https://www.youtube.com/watch?v=cPrNtXESJCY)
 
 [YT "Funkwelle" Arthur Konze, Quansheng UV-K5 📱 IJV Mod V3 03-2024](https://www.youtube.com/watch?v=ZS6A6ivgkI4)
