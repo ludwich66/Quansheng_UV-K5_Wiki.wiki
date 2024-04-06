@@ -19,7 +19,7 @@ I try to name sources as possible, but often I can't assign who was diligent. Co
 ## [Links to many people working on the UV-K5](https://github.com/ludwich66/Quansheng_UV-K5_Wiki)
 
 ## [🐸📝 UV-K5 Family Wiki-News]
-* [2024-04-06 [YT-DE "Funkwelle" Arthur Konze, Quansheng UV-K5 📱, Sendebetrieb CB Funk, Kurzwelle & 6m Band?](https://www.youtube.com/watch?v=cPrNtXESJCY)](https://www.youtube.com/watch?v=cPrNtXESJCY)
+* [2024-04-06 YT-DE "Funkwelle" Arthur Konze, Quansheng UV-K5 📱, Sendebetrieb CB Funk, Kurzwelle & 6m Band?](https://www.youtube.com/watch?v=cPrNtXESJCY)
 * [2024-03-18 UV-K5 with transparent case](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Testpage_ludwich#uv-k5-with-transparent-case)
 * [2024-02-28 3D Print: New Base Stand](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Hardware_Mods_3D#base-stand)
 * [2024-02-15 Fix-power-failure-with-external-handset-warming-speaker](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Hardware_Mods#5-fix-power-failure-with-external-handset-warming-speaker-with-dc-on-output)
