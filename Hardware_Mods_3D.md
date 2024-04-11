@@ -79,7 +79,7 @@ https://www.thingiverse.com/iw9hlv
 # Quansheng UV-K5 and variants 18650 Battery pack
 @ LWC<br>
 
-https://www.printables.com/de/model/828152-quansheng-uv-k5-and-variants-18650-battery-pack
+https://www.printables.com/de/model/828152-quansheng-uv-k5-and-variants-18650-battery-pack<br>
 
 <img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/77472d50-d04e-4115-b7a4-656df8c4f58e">
 
