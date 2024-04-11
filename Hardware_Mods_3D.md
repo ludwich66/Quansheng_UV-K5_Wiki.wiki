@@ -76,12 +76,12 @@ https://www.thingiverse.com/iw9hlv
 <img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/cfc14c1b-c433-4dcf-a86b-4de4b38c5f22">
 
 ***
-# Base Stand
+# Quansheng UV-K5 and variants 18650 Battery pack
 @ LWC<br>
 
 https://www.printables.com/de/model/828152-quansheng-uv-k5-and-variants-18650-battery-pack
 
-<img width="276" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/77472d50-d04e-4115-b7a4-656df8c4f58e">
+<img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/77472d50-d04e-4115-b7a4-656df8c4f58e">
 
 
-<img width="423" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/345c7268-ed38-44d3-ba30-a10296699158">
+<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/345c7268-ed38-44d3-ba30-a10296699158">
