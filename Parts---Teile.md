@@ -515,7 +515,7 @@ Frontside | 593 |   | n.c. |   |   |   |   |   |  
 Frontside | 594 | C | 1.2nF |   |   |   |   |   |  
 Frontside | 595 | C | 120µF |   |   |   |   |   |  
 Frontside | 596 | R | 10kΩ |   |   |   |   |   |  
-Frontside | 597 |   | ? |   |   |   |   |   |  
+Frontside | 597 | C  | 47pF |   |   |   |   |   |  
 Frontside | 598 | R | 100kΩ |   |   |   |   |   |  
 Frontside | 599 | R | 2.2kΩ |   |   |   |   |   |  
 Frontside | 600 | R | 10kΩ |   |   |   |   |   |  
