@@ -122,3 +122,9 @@ YT: https://www.youtube.com/shorts/vjpNC3NNJBk
 <br>
 <img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/ca39893c-5ea9-4916-953c-8fd613a91fae">
 <img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/ec1d18cc-e58a-4326-b19a-33594c246a31">
+
+# 7. Implement Si4732 Daughter board to QS-Radio
+Source: Telegram, 2024-02-26<br>
+User: Teda (Dario IV3NFC)<br>
+YT: https://www.youtube.com/shorts/vjpNC3NNJBk
+<img width="285" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/2c1da015-1775-4bd6-ab18-fea2bd0afb52">
