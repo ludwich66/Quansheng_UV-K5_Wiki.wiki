@@ -5,8 +5,13 @@ The complete circuit diagram was created in the following steps.
 Desolder and measure components (Parts List).
 Grinding the four copper layers of the PCB with trace analysis.
 Creating the schematic as a network.
-Optimize the schematic structure of the functional groups.<br>
+Optimize the schematic structure of the functional groups.
+<br><br>
+<img width="600" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/b8c010d8-d9c7-40ee-bf95-8e70369bd27b">
+
 [mentalDetector ReversingPCB1.4 / Full Schematik](https://github.com/mentalDetector/Quansheng_UV-K5_PCB_R51-V1.4_PCB_Reversing_Rev._0.9)
+
+***
 
 Old Stuff
 <img width="600" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/97a4e0c8-1384-4390-810e-1628b1ee7f9b"><br>
