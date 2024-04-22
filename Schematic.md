@@ -12,8 +12,8 @@ Optimize the schematic structure of the functional groups.
 [mentalDetector ReversingPCB1.4 / Full Schematik](https://github.com/mentalDetector/Quansheng_UV-K5_PCB_R51-V1.4_PCB_Reversing_Rev._0.9)
 
 ***
+**Old Stuff**
 
-Old Stuff
 <img width="600" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/97a4e0c8-1384-4390-810e-1628b1ee7f9b"><br>
 [K5 - KiCad-Source-Path](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/tree/main/hardware/KiCad/Kicad_UVK5_reversing20230909)
 
