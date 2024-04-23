@@ -1,9 +1,8 @@
 BOM Quansheng_UV-K5_PCB_R51-V1.4.BOM 
+Data Version 0.9.01
 
-
-
- # | Reference | Value | Footprint | Datasheet
- -- | -- | -- | -- | --
+o | Reference | Value | Footprint | Datasheet
+-- | -- | -- | -- | --
 1 | C1 | 120n | Capacitor_SMD:C_0402_1005Metric | ~
 2 | C2 | 120n | Capacitor_SMD:C_0402_1005Metric | ~
 3 | C3 | 120n | Capacitor_SMD:C_0402_1005Metric | ~
@@ -480,4 +479,8 @@ BOM Quansheng_UV-K5_PCB_R51-V1.4.BOM
 474 | U8 | LM2904 | Package_SO:TSSOP-8_4.4x3mm_P0.65mm | http://www.ti.com/lit/ds/symlink/lm358.pdf
 475 | U9 | MD53U33 | Package_TO_SOT_SMD:SOT-89-3 |  
 476 | U10 | KC2520Z | Library:Oscillator_SMD_Kyocera_KC2520Z-4Pin_2.5x2.0mm | https://global.kyocera.com/prdct/electro/product/pdf/clock_z_xz_e.pdf
+  |   |   |   |  
+
+
+
 
