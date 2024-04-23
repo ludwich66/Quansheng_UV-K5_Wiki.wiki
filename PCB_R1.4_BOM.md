@@ -1,5 +1,5 @@
-BOM Quansheng_UV-K5_PCB_R51-V1.4.BOM 
-Data Version 0.9.01
+# BOM Quansheng_UV-K5_PCB_R51-V1.4.BOM
+# KiCad8 Data Version 0.9.01
 
 Nr | Reference | Value | Footprint | Datasheet
 -- | -- | -- | -- | --
