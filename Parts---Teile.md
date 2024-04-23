@@ -16,7 +16,7 @@
 
 <br>
 
-**Attention
+**Attention:<br>
 The components on the back are mirrored! The view goes from level1 (keyboard) to level4 (processor side)**
 
 <br>
@@ -33,7 +33,7 @@ https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/UV-K5_1.4_P
 
 ***
 
-**Attention:
+**Attention:<br>
 There are currently two different lists of part numbers! The new list ["BOM"](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/PCB_R1.4_BOM) is part of the [Complete circuit diagram](https://github.com/mentalDetector/Quansheng_UV-K5_PCB_R51-V1.4_PCB_Reversing_Rev._0.9). The "Parts-List"  belongs to the circuit board, components and VIA overview. The harmonization will continue for some time.**
 
 # Parts-Lists
