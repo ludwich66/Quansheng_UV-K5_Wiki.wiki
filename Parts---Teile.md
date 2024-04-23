@@ -15,7 +15,10 @@
 <img width="400" alt="Back" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/UV-K5_1.4_PCB_VIA_BACK_BT_V39.png">
 
 <br>
-**Attention, the components on the back are mirrored! The view goes from level1 (keyboard) to level4 (processor side)**
+
+**Attention
+The components on the back are mirrored! The view goes from level1 (keyboard) to level4 (processor side)**
+
 <br>
 <br>
 HD Picture Frontside + Components:<br>
