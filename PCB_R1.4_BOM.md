@@ -1,7 +1,7 @@
 BOM Quansheng_UV-K5_PCB_R51-V1.4.BOM 
 Data Version 0.9.01
 
-o | Reference | Value | Footprint | Datasheet
+Nr | Reference | Value | Footprint | Datasheet
 -- | -- | -- | -- | --
 1 | C1 | 120n | Capacitor_SMD:C_0402_1005Metric | ~
 2 | C2 | 120n | Capacitor_SMD:C_0402_1005Metric | ~
