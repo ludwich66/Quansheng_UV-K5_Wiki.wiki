@@ -30,6 +30,9 @@ https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/UV-K5_1.4_P
 
 ***
 
+**Attention:
+There are currently two different lists of part numbers! The new list "BOM" is part of the overall schematic (https://github.com/mentalDetector/Quansheng_UV-K5_PCB_R51-V1.4_PCB_Reversing_Rev._0.9). The "Parts" list belongs to the circuit board, components and VIA overview. The harmonization will continue for some time.**
+
 # Parts-Lists
 
 ***
