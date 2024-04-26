@@ -19,7 +19,7 @@ I try to name sources as possible, but often I can't assign who was diligent. Co
 ## [Links to many people working on the UV-K5](https://github.com/ludwich66/Quansheng_UV-K5_Wiki)
 
 ## [🐸📝 UV-K5 Family Wiki-News]
-*[2024-04-26 Display Replacement on Ali arrived](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Accesories/_edit#replacement-display-486-seen-on-ali)
+* [2024-04-26 Display Replacement on Ali arrived](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Accesories/_edit#replacement-display-486-seen-on-ali)
 * [2024-04-23 complete schematic BOM](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/PCB_R1.4_BOM)
 * [2024-04-22 mentalDetector ReversingPCB1.4 / complete schematic](https://github.com/mentalDetector/Quansheng_UV-K5_PCB_R51-V1.4_PCB_Reversing_Rev._0.9)
 * [2024-04-11 3D Print: Battery-Pack](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Hardware_Mods_3D#quansheng-uv-k5-and-variants-18650-battery-pack)
