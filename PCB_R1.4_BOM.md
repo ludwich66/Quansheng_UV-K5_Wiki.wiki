@@ -3,7 +3,6 @@
 
 **TESTPOINTS WRONG NUMBERING 27-04-2024**<br>
 [<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/UV-K5_1.4_PCB_VIA_BACK_PMA_0.9.png">](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/UV-K5_1.4_PCB_VIA_BACK_PMA_0.9.png)
-
 [<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/UV-K5_1.4_PCB_VIA_FRONT_PMA_0.9.png">](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/UV-K5_1.4_PCB_VIA_FRONT_PMA_0.9.png)
 
 
