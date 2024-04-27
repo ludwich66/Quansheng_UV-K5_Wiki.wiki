@@ -1,14 +1,12 @@
 # BOM Quansheng_UV-K5_PCB_R51-V1.4.BOM
 # KiCad8 Data Version 0.9.01 (2024-04-23)
 
+**TESTPOINTS WRONG NUMBERING 27-04-2024**<br>
+[<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/UV-K5_1.4_PCB_VIA_BACK_PMA_0.9.png">](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/UV-K5_1.4_PCB_VIA_BACK_PMA_0.9.png)
+
+[<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/UV-K5_1.4_PCB_VIA_FRONT_PMA_0.9.png">](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/UV-K5_1.4_PCB_VIA_FRONT_PMA_0.9.png)
 
 
-[<img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/UV-K5_1.4_PCB_VIA_BACK_PMA_0.9.png">](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/UV-K5_1.4_PCB_VIA_BACK_PMA_0.9.png)
-
-
-[<img width="400" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/UV-K5_1.4_PCB_VIA_FRONT_PMA_0.9.png">]https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/UV-K5_1.4_PCB_VIA_FRONT_PMA_0.9.png
-
-<br>**TESTPOINTS WRONG NUMBERING 27-04-2024**
 
 ***
 
