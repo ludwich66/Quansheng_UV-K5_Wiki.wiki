@@ -3,6 +3,10 @@
 
 
 
+![](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/UV-K5_1.4_PCB_VIA_BACK_PMA_0.9.png)
+
+![](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/UV-K5_1.4_PCB_VIA_FRONT_PMA_0.9.png)
+
 Nr | Reference | Value | Footprint | Datasheet
 -- | -- | -- | -- | --
 1 | C1 | 120n | Capacitor_SMD:C_0402_1005Metric | ~
