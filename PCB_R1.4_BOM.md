@@ -1,6 +1,8 @@
 # BOM Quansheng_UV-K5_PCB_R51-V1.4.BOM
 # KiCad8 Data Version 0.9.01 (2024-04-23)
 
+
+
 Nr | Reference | Value | Footprint | Datasheet
 -- | -- | -- | -- | --
 1 | C1 | 120n | Capacitor_SMD:C_0402_1005Metric | ~
