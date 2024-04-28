@@ -1,4 +1,4 @@
-http://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/ibom.html
+file://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/ibom.html
 
 [IBOM](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/ibom.html)
 
