@@ -20,7 +20,7 @@
 * [KiCad Symbol for UV-K5 Family](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Schematic_Kicad_sym)
 * [Schematic's](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Schematic)
   * [Complete Schematic PCB 1.4 V0.9](https://github.com/mentalDetector/Quansheng_UV-K5_PCB_R51-V1.4_PCB_Reversing_Rev._0.9)
-  * [Complete Schematic PCB 1.4 V0.9 BOM](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/PCB_R1.4_BOM)
+  * [Complete Schematic PCB 1.4  BOM](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/PCB_R1.4_BOM)
   * [Schematic_Charger KiCad](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Schematic_Charger)
     * [Schematic's from Gabi](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Schematics)
     * [Schematic_RX](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Schematic_RX)
