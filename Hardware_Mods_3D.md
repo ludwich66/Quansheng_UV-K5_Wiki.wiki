@@ -85,3 +85,4 @@ https://www.printables.com/de/model/828152-quansheng-uv-k5-and-variants-18650-ba
 
 
 <img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/345c7268-ed38-44d3-ba30-a10296699158">
+
