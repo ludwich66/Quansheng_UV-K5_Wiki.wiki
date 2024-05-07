@@ -1,5 +1,5 @@
 ## 
-[Please look for the new circuit diagram under "Schematic" - These overview images have been replaced, but are still available until all the data is correct.](hh)
+[Please look for the new circuit diagram under "Schematic" - These overview images have been replaced, but are still available until all the data is correct.](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Schematic)
 
 ***
 # Overview Picture
