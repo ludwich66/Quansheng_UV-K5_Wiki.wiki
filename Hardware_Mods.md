@@ -130,7 +130,7 @@ ALI: https://de.aliexpress.com/item/1005006850820263.html
 ALI:https://a.aliexpress.com/_EzYzHeF
 <img width="285" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/2c1da015-1775-4bd6-ab18-fea2bd0afb52">
 
-# 8. 27Mhz (11m Band) Mod Manual
+# 8. 27Mhz / 11m Band Modification Manual
 Source: Telegram EN DEV, 2024-09-29<br>
 User: N5SIM<br>
 
