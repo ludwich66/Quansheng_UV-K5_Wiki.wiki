@@ -19,7 +19,7 @@ I try to name sources as possible, but often I can't assign who was diligent. Co
 ## [Links to many people working on the UV-K5](https://github.com/ludwich66/Quansheng_UV-K5_Wiki)
 
 ## [🐸📝 UV-K5 Family Wiki-News]
-* [2024-06-29 Datasheet Update: BK4829 Datasheet_26-05-2023](BK4829 Datasheet_26-05-2023)
+* [2024-06-29 Datasheet Update: BK4829 Datasheet_26-05-2023](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/BK4829%20Datasheet_26-05-2023_DS-BK4829-E01%20V1.0.pdf)
 * [2024-06-02 27mhz-11m-band-modification-manual](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Hardware_Mods#8-27mhz--11m-band-modification-manual)
 * [2024-04-28 BOM addet Overview-Pics](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/PCB_R1.4_BOM)
 * [2024-04-26 Display Replacement on Ali arrived](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Accesories/_edit#replacement-display-486-seen-on-ali)
