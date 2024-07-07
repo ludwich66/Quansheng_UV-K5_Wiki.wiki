@@ -1,4 +1,4 @@
-# 8. 27Mhz / 11m Band Modification Manual
+# 1. 27Mhz / 11m Band Modification Manual
 Source: Telegram EN DEV, 2024-09-29<br>
 User: N5SIM<br>
 
@@ -10,6 +10,7 @@ User: N5SIM<br>
 
 
 ***
+# 2. 27Mhz Mod
 Source: Telegram EN DEV, <br>
 User: Wander Lucio Gomes; Info from OWL4ce<br>
 YT: @WanderLucioGomes
