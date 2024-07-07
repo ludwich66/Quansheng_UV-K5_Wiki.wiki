@@ -9,4 +9,9 @@ User: N5SIM<br>
 [Firmware Manual](https://www.dropbox.com/scl/fi/2cer713dzszrggxdhkpf9/Quansheng_UV-K5_-_Manual_Firmware_IJV_-_Eng-Vertical.pdf?rlkey=qugnkw7ygtlctr68zhg68bwsu&dl=0)
 
 
-https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/(ENG)Mod-UV-K5-27MHz.pt.en.pdf
+***
+Source: Telegram EN DEV, <br>
+User: Wander Lucio Gomes; Info from OWL4ce<br>
+YT: @WanderLucioGomes
+
+[Another 27 Mhz Manual from @WanderLucioGomes](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/(ENG)Mod-UV-K5-27MHz.pt.en.pdf)
