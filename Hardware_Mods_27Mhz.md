@@ -10,7 +10,7 @@ User: N5SIM<br>
 
 
 ***
-# 2. 27Mhz Mod
+# 2. UV-K5 Chinese Radio Modification to operate at 27MHz
 Source: Telegram EN DEV, <br>
 User: Wander Lucio Gomes; Info from OWL4ce<br>
 YT: @WanderLucioGomes
