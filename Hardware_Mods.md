@@ -130,13 +130,5 @@ ALI: https://de.aliexpress.com/item/1005006850820263.html
 ALI:https://a.aliexpress.com/_EzYzHeF
 <img width="285" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/2c1da015-1775-4bd6-ab18-fea2bd0afb52">
 
-# 8. 27Mhz / 11m Band Modification Manual
-Source: Telegram EN DEV, 2024-09-29<br>
-User: N5SIM<br>
 
-[Complete Hardware Modification Manual for 27MHz/11m Modification](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/Quangsheng%2027Mhz%20mod%205_6_24%20V2C.pdf)
-
-[Needed Firmware](https://www.dropbox.com/scl/fi/ot82e4blfsyyk7rttcya9/27MHz_IJV3.14.zip?rlkey=kljbtkpgicjlkvf3hwr4h0wdd&dl=0)
-
-[Firmware Manual](https://www.dropbox.com/scl/fi/2cer713dzszrggxdhkpf9/Quansheng_UV-K5_-_Manual_Firmware_IJV_-_Eng-Vertical.pdf?rlkey=qugnkw7ygtlctr68zhg68bwsu&dl=0)
 
