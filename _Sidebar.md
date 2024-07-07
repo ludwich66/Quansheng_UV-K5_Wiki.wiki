@@ -36,6 +36,7 @@
 * [Measurements](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Measurements)
 * [Hardware_Mods](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Hardware_Mods)
   * [Hardware_Mods_3D](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Hardware_Mods_3D)
+  * [Hardware_Mods_27-Mhz](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Hardware_Mods_27Mhz)
 * [Accesories](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Accesories)
   * [Programming-Cable](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Accesories#Programming-Cable)
   * [Car-Charge Battery-Eliminator](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Accesories#car-charger--battery-eliminator)
