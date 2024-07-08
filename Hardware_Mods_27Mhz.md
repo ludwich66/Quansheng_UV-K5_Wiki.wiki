@@ -12,7 +12,7 @@ User: N5SIM<br>
 ***
 # 2. UV-K5 Chinese Radio Modification to operate at 27MHz
 Source: Telegram EN DEV, <br>
-User: Wander Lucio Gomes; Info from OWL4ce<br>
+User: Wander Lucio Gomes (PU4WLG); Info from OWL4ce<br>
 YT: [@WanderLucioGomes](https://www.youtube.com/@WanderLucioGomes)
 
 [Another 27 Mhz Manual from @WanderLucioGomes](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/(ENG)Mod-UV-K5-27MHz.pt.en.pdf)
