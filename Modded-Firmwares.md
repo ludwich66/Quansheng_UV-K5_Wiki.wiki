@@ -23,8 +23,6 @@ Interesting extensions of the basic firmware .26
 ***
 # Fagci Spectrum Mod
 
-![ES_Source_fagci_spectrum_ayuda_20230925-0017_esp.pdf](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/files/12715117/fagci_spectrum_ayuda_20230925-0017_esp.pdf)
-
 [ES_Source_fagci_spectrum_ayuda_20230925-0017_esp.pdf](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/files/12715117/fagci_spectrum_ayuda_20230925-0017_esp.pdf)
 
 [EN_fagci_spectrum_ayuda_20230925-0017_esp.es.en.pdf](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/files/12715126/fagci_spectrum_ayuda_20230925-0017_esp.es.en.pdf)
