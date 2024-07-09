@@ -63,3 +63,8 @@ https://github.com/qshosfw/matoz
 [joaquimorg](https://github.com/joaquimorg)
 <br>
 [uv-k5-firmware-custom](https://github.com/joaquimorg/uv-k5-firmware-custom)
+
+***
+[armel F4HWN](https://github.com/armel)
+<br>
+[uv-k5-firmware-custom](https://github.com/armel/uv-k5-firmware-custom)
