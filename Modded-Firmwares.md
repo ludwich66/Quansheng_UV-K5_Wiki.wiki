@@ -1,6 +1,7 @@
 # The information is outdated and incomplete due to the large number of MODS!
 
-[Modded-Firmwares from Tunas](https://github.com/Tunas1337/UV-K5-Modded-Firmwares)
+[Tunas1337](https://github.com/Tunas1337)
+[UV-K5-Modded-Firmwares](https://github.com/Tunas1337/UV-K5-Modded-Firmwares)
 
 ***
 
@@ -17,8 +18,7 @@ Interesting extensions of the basic firmware .26
 ***
 # Modify your Own Firmware<br>
 [Jump to Matt's OnlineModding Tool UVMOD](https://whosmatt.github.io/uvmod/)<br>
-[<img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/38f4287e-0919-4e9f-b41b-00dc416ba046">](https://whosmatt.github.io/uvmod/)
-
+[<img width="200" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/38f4287e-0919-4e9f-b41b-00dc416ba046">](https://whosmatt.github.io/uvmod/)
 
 ***
 # Fagci Spectrum Mod
@@ -30,7 +30,6 @@ Interesting extensions of the basic firmware .26
 [EN_fagci_spectrum_ayuda_20230925-0017_esp.es.en.pdf](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/files/12715126/fagci_spectrum_ayuda_20230925-0017_esp.es.en.pdf)
 
 [DE_fagci_spectrum_ayuda_20230925-0017_esp.es.de.pdf](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/files/12715133/fagci_spectrum_ayuda_20230925-0017_esp.es.de.pdf)
-
 
 [IT_fagci_spectrum_ayuda_20230925-0017_esp.es.it.pdf](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/files/12718880/fagci_spectrum_ayuda_20230925-0017_esp.es.it.pdf)
 
