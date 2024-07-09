@@ -1,15 +1,15 @@
-# The information is outdated and incomplete due to the large number of MODS!
+# Please let me know about any changes or additions!
 
-[Tunas1337](https://github.com/Tunas1337)
+***
+# [Tunas1337](https://github.com/Tunas1337)
 [UV-K5-Modded-Firmwares](https://github.com/Tunas1337/UV-K5-Modded-Firmwares)
 
 ***
-
+# UV-ModKitchen from amnemonic
 [UV-ModKitchen from amnemonic](https://github.com/amnemonic/Quansheng_UV-K5_Firmware/tree/main/uvmod_kitchen)
 
 ***
-
-[UV_K5_playground from piotr](https://github.com/piotr022/UV_K5_playground)<br>
+# [UV_K5_playground from piotr](https://github.com/piotr022/UV_K5_playground)<br>
 Interesting extensions of the basic firmware .26
 * rssi_sbar
 * rssi_printer
@@ -32,30 +32,30 @@ Interesting extensions of the basic firmware .26
 [IT_fagci_spectrum_ayuda_20230925-0017_esp.es.it.pdf](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/files/12718880/fagci_spectrum_ayuda_20230925-0017_esp.es.it.pdf)
 
 ***
-[egzumer](https://github.com/egzumer)<br>
+# [egzumer](https://github.com/egzumer)<br>
 [uv-k5-firmware-custom](https://github.com/egzumer/uv-k5-firmware-custom)
 
 ***
-[kamilsss655](https://github.com/kamilsss655)<br>
+# [kamilsss655](https://github.com/kamilsss655)<br>
 [uv-k5-firmware-custom](https://github.com/kamilsss655/uv-k5-firmware-custom)
 
 ***
-[OneOfEleven](https://github.com/OneOfEleven)<br>
+# [OneOfEleven](https://github.com/OneOfEleven)<br>
 [uv-k5-firmware-custom](https://github.com/OneOfEleven/uv-k5-firmware-custom)
 
 ***
-[DualTachyon](https://github.com/DualTachyon)<br>
+# [DualTachyon](https://github.com/DualTachyon)<br>
 [uv-k5-firmware](https://github.com/DualTachyon/uv-k5-firmware)
 
 ***
-[matoz](https://github.com/qshosfw/matoz)<br>
+# [matoz](https://github.com/qshosfw/matoz)<br>
 https://github.com/qshosfw/matoz
 
 ***
-[joaquimorg](https://github.com/joaquimorg)<br>
+# [joaquimorg](https://github.com/joaquimorg)<br>
 [joaquimorg uv-k5-firmware-custom](https://github.com/joaquimorg/uv-k5-firmware-custom)
 
 ***
-[armel F4HWN](https://github.com/armel)<br>
+# [armel F4HWN](https://github.com/armel)<br>
 [F4HWN uv-k5-firmware-custom](https://github.com/armel/uv-k5-firmware-custom)<br>
 [F4HWN uv-k5-chirp-driver ](https://github.com/armel/uv-k5-chirp-driver)
