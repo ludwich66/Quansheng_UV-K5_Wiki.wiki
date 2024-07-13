@@ -128,4 +128,7 @@ Source:
 
 <img width="300" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/6240cf3f-054c-4bfd-aa7c-8e00061e5d4b">
 
+# Details: RealityCapture of Quansheng UV-K5(8) Metal Body
+Source: mdlougheed, 2024-07-06
 
+[More Stuff on github.com/mdlougheed/Quansheng_UV_K5-8-_Metal_Body](https://github.com/mdlougheed/Quansheng_UV_K5-8-_Metal_Body)
