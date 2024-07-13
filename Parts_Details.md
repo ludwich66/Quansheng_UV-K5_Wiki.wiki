@@ -133,4 +133,4 @@ Source: mdlougheed, 2024-07-06
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/8787c614-c335-48ae-bab0-df612f8ee85c">
 
-[More Stuff on github.com/mdlougheed/Quansheng_UV_K5-8-_Metal_Body](https://github.com/mdlougheed/Quansheng_UV_K5-8-_Metal_Body)
+[Project-Page on github.com/mdlougheed/Quansheng_UV_K5-8-_Metal_Body](https://github.com/mdlougheed/Quansheng_UV_K5-8-_Metal_Body)
