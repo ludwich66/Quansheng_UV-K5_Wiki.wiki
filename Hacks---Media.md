@@ -10,12 +10,15 @@ https://hackaday.com/2024/04/23/reverse-engineering-the-quansheng-hardware/
 **HACKADAY**
 <img width="15" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/1887fc9a-7fd5-44b0-a93e-a5bf27b24a69">
 
+https://hackaday.com/2024/07/09/hackable-ham-radio-gives-up-its-mechanical-secrets/
 
 https://hackaday.com/2023/08/13/update-your-chinese-radio-without-the-pain/
 
 https://hackaday.com/2023/07/06/inexpensive-ham-radio-gets-upgrades-thanks-to-a-trojan/
 
 https://hackaday.com/2023/06/23/easy-modifications-for-inexpensive-radios/
+
+
 
 **Other**
 
