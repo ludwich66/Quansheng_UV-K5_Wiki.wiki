@@ -19,6 +19,7 @@ I try to name sources as possible, but often I can't assign who was diligent. Co
 ## [Links to many people working on the UV-K5](https://github.com/ludwich66/Quansheng_UV-K5_Wiki)
 
 ## [🐸📝 UV-K5 Family Wiki-News]
+* [2024-12-15 Add DirektLink to IJV Firmware]()
 * [2024-07-06 RealityCapture of Quansheng UV-K5(8) Metal Body](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Parts_Details#details-realitycapture-of-quansheng-uv-k58-metal-body)
 * [2024-07-07 More 27 Mhz Stuff moved on a separate Page](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Hardware_Mods_27Mhz)
 * [2024-06-29 Datasheet Update: BK4829 Datasheet_26-05-2023](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/BK4829%20Datasheet_26-05-2023_DS-BK4829-E01%20V1.0.pdf)
