@@ -59,3 +59,6 @@ https://github.com/qshosfw/matoz
 # [armel F4HWN](https://github.com/armel)<br>
 [F4HWN uv-k5-firmware-custom](https://github.com/armel/uv-k5-firmware-custom)<br>
 [F4HWN uv-k5-chirp-driver ](https://github.com/armel/uv-k5-chirp-driver)
+
+***
+# [IJV] (https://www.universirius.com/preppers/quansheng-uv-k5-manuale-del-firmware-ijv_v3/)
