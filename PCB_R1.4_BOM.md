@@ -479,7 +479,7 @@ Nr | Reference | Value | Footprint | Datasheet
 469 | U3 | AT24CS64-SSHM | Package_SO:SO-8_3.9x4.9mm_P1.27mm | http://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-8870-SEEPROM-AT24CS64-Datasheet.pdf
 470 | U4 | LN4898 | Library:LN4898 |  
 471 | U5 | XS5822 | Package_SO:HTSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.4x3.2mm |  
-472 | U6 | H3601 | Package_SO:SSOP-8_3.9x5.05mm_P1.27mm |  
+472 | U6 | H3601 = AUDIO-K 2404 | Package_SO:SSOP-8_3.9x5.05mm_P1.27mm |  
 473 | U7 | BK1080 | Library:HTSOP-8-1EP_3.9x4.9mm_P1.27mm |  
 474 | U8 | LM2904 | Package_SO:TSSOP-8_4.4x3mm_P0.65mm | http://www.ti.com/lit/ds/symlink/lm358.pdf
 475 | U9 | MD53U33 | Package_TO_SOT_SMD:SOT-89-3 |  
