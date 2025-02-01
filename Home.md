@@ -19,6 +19,7 @@ I try to name sources as possible, but often I can't assign who was diligent. Co
 ## [Links to many people working on the UV-K5](https://github.com/ludwich66/Quansheng_UV-K5_Wiki)
 
 ## [🐸📝 UV-K5 Family Wiki-News]
+* [2025-02-01 UV-K5 Brand "SIEMENSRADIO"](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Testpage_ludwich#siemensradio-uv-k5)
 * [2025-01-18 New PCB V1.8](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/PCB-V1.8)
 * [2024-12-15 Add DirektLink to IJV Firmware](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Modded-Firmwares)
 * [2024-07-06 RealityCapture of Quansheng UV-K5(8) Metal Body](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Parts_Details#details-realitycapture-of-quansheng-uv-k58-metal-body)
