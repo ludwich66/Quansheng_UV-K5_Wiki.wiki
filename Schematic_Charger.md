@@ -6,3 +6,6 @@ Charger
 
 KiCad File:<br>
 https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/Charger.kicad_sch
+
+![IMG_9824](https://github.com/user-attachments/assets/97e99201-b818-4215-b6a7-e493618de412)
+![IMG_9825](https://github.com/user-attachments/assets/f9b79433-e679-4f38-9f6e-99c4cb4ff8fc)
