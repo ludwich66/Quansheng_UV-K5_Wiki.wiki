@@ -21,7 +21,7 @@ UVK5_reversing_06-02-2024
 **Old Stuff**
 
 <img width="600" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/97a4e0c8-1384-4390-810e-1628b1ee7f9b"><br>
-[K5 - KiCad-Source-Path](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/tree/main/hardware/KiCad/Kicad_UVK5_reversing20230909)
+[K5 - KiCad-Source-Path](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/tree/main/hardware/KiCad/UVK5_reversing_06-02-2024)
 
 [Akku.kicad_sch](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/UVK5_reversing_06-02-2024/Akku.kicad_sch)
 <br>
