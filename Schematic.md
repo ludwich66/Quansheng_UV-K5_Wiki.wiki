@@ -43,7 +43,8 @@ UVK5_reversing_06-02-2024
 <br>
 [USB2SERIAL.kicad_sch](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/UVK5_reversing_06-02-2024/USB2SERIAL.kicad_sch)
 <br>
-[UVK5_reversing.kicad_sch](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/UVK5_reversing_06-02-2024/UVK5_reversing.kicad_sch)
+[UVK5_reversing.kicad_sch](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/UVK5_reversing_06-02-2024/UVK5_reversing_06-02-2024.kicad_sch)
+
 <br>
 [audio.kicad_sch](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/UVK5_reversing_06-02-2024/audio.kicad_sch)
 
