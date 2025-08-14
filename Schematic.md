@@ -15,7 +15,7 @@ Optimize the schematic structure of the functional groups.
 
 
 ***
-
+UVK5_reversing_06-02-2024
 ***
 
 **Old Stuff**
@@ -23,27 +23,27 @@ Optimize the schematic structure of the functional groups.
 <img width="600" alt="image" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/97a4e0c8-1384-4390-810e-1628b1ee7f9b"><br>
 [K5 - KiCad-Source-Path](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/tree/main/hardware/KiCad/Kicad_UVK5_reversing20230909)
 
-[Akku.kicad_sch](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/Kicad_UVK5_reversing20230909/Akku.kicad_sch)
+[Akku.kicad_sch](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/UVK5_reversing_06-02-2024/Akku.kicad_sch)
 <br>
-[CPU.kicad_sch](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/Kicad_UVK5_reversing20230909/CPU.kicad_sch)
+[CPU.kicad_sch](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/UVK5_reversing_06-02-2024/CPU.kicad_sch)
 <br>
-[FM_BK1080.kicad_sch](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/Kicad_UVK5_reversing20230909/FM_BK1080.kicad_sch)
+[FM_BK1080.kicad_sch](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/UVK5_reversing_06-02-2024/FM_BK1080.kicad_sch)
 <br>
-[Gabiz_ro.kicad_sch](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/Kicad_UVK5_reversing20230909/Gabiz_ro.kicad_sch)
+[Gabiz_ro.kicad_sch](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/UVK5_reversing_06-02-2024/Gabiz_ro.kicad_sch)
 <br>
-[Keypad.kicad_sch](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/Kicad_UVK5_reversing20230909/Keypad.kicad_sch)
+[Keypad.kicad_sch](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/UVK5_reversing_06-02-2024/Keypad.kicad_sch)
 <br>
-[Logic.kicad_sch](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/Kicad_UVK5_reversing20230909/Logic.kicad_sch)
+[Logic.kicad_sch](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/UVK5_reversing_06-02-2024/Logic.kicad_sch)
 <br>
-[RX_path_sch.kicad_sch](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/Kicad_UVK5_reversing20230909/RX_path_sch.kicad_sch)
+[RX_path_sch.kicad_sch](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/UVK5_reversing_06-02-2024/RX_path_sch.kicad_sch)
 <br>
-[TX_chain_sch.kicad_sch](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/Kicad_UVK5_reversing20230909/TX_chain_sch.kicad_sch)
+[TX_chain_sch.kicad_sch](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/UVK5_reversing_06-02-2024/TX_chain_sch.kicad_sch)
 <br>
-[USB-Charge.kicad_sch](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/Kicad_UVK5_reversing20230909/USB-Charge.kicad_sch)
+[USB-Charge.kicad_sch](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/UVK5_reversing_06-02-2024/USB-Charge.kicad_sch)
 <br>
-[USB2SERIAL.kicad_sch](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/Kicad_UVK5_reversing20230909/USB2SERIAL.kicad_sch)
+[USB2SERIAL.kicad_sch](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/UVK5_reversing_06-02-2024/USB2SERIAL.kicad_sch)
 <br>
-[UVK5_reversing.kicad_sch](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/Kicad_UVK5_reversing20230909/UVK5_reversing.kicad_sch)
+[UVK5_reversing.kicad_sch](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/UVK5_reversing_06-02-2024/UVK5_reversing.kicad_sch)
 <br>
-[audio.kicad_sch](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/Kicad_UVK5_reversing20230909/audio.kicad_sch)
+[audio.kicad_sch](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/blob/main/hardware/KiCad/UVK5_reversing_06-02-2024/audio.kicad_sch)
 
