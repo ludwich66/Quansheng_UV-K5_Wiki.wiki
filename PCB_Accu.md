@@ -17,5 +17,5 @@ User: Red Cat<br>
 <img width="400" alt="BS" src="https://github.com/ludwich66/Quansheng_UV-K5_Wiki/assets/12202733/56c614f9-7fcc-4718-9745-619daccfa081">
 <br>
 SMD: <br>
-3JJ1<br>
+3JJ1, www.nisshinbo-microdevices.co.jp ,Li-ION/POLYMER 2-CELL PROTECTOR, R5460N208AA <br>
 AO8814
