@@ -20,6 +20,7 @@ I try to name sources as possible, but often I can't assign who was diligent. Co
 
 ## [🐸📝 UV-K5 Family Wiki-News]
 
+* [2026-04-22 K1 Pictures](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/UV%E2%80%90K1-PCB)
 * [2025-08-14 Schematic_Charger completed](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Schematic_Charger)
 * [2025-02-18 Manual Custom Bootloader for Multi FW](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Custom-BL-Multi-FW)
 * [2025-02-01 UV-K5 Brand "SIEMENSRADIO"](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Testpage_ludwich#siemensradio-uv-k5)
