@@ -14,6 +14,7 @@
   * [Manual_Appendix_Voice-Inversion-Frequencies](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Manual_Appendix_Voice-Inversion-Frequencies)
 * [Approvals & Certificates](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Approvals-and-Certificates)
 # [Hardware](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Hardware)
+* [Hardwareversions]()
 * [Antenna](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Antenna)
 * [Battery](https://github.com/ludwich66/Quansheng_UV-K5_Firmware/wiki/Battery)
 * [KiCad Symbol for UV-K5 Family](https://github.com/ludwich66/Quansheng_UV-K5_Wiki/wiki/Schematic_Kicad_sym)
